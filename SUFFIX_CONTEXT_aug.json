@@ -1,0 +1,832 @@
+﻿[
+    {
+        "id": "0006-0012-0002_aug1",
+        "is_answerable": true,
+        "answer": "mảng Thái Bình Dương đang dịch chuyển về phía mảng Âu-Á và lún xuống bên dưới mảng này",
+        "GES": "S2",
+        "OES": [
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Nhật Bản tọa lạc trên ranh giới của bốn mảng kiến tạo địa chất trên Trái Đất. S2: Đáng chú ý nhất là mảng Thái Bình Dương đang dịch chuyển về phía mảng Âu-Á và lún xuống bên dưới mảng này. S3: Quá trình chuyển động này không diễn ra êm đềm và có thể gây ra những rung chấn bất ngờ, dẫn đến động đất. S4: Khi mảng Thái Bình Dương chìm xuống, các lớp trầm tích trên bề mặt bị phá vỡ và biến dạng. S5: Thậm chí, lớp vỏ đại dương cũng tan chảy thành dung nham và dâng lên bề mặt, tạo nên nhiều núi lửa phun trào. S6: Sự phun trào núi lửa cùng với sự tích tụ trầm tích hình thành nên một chuỗi đảo nhiều núi – một dải đảo có dạng vòng cung.",
+        "question": "Vì sao các trận động đất lại xảy ra ở Nhật Bản?"
+    },
+    {
+        "id": "0006-0012-0002_aug2",
+        "is_answerable": true,
+        "answer": "mảng Thái Bình Dương đang tiến dần về phía mảng Âu-Á và chìm xuống dưới mảng này",
+        "GES": "S2",
+        "OES": [
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Nhật Bản nằm tại ranh giới của bốn mảng kiến tạo trên Trái Đất. S2: Trong đó quan trọng nhất là mảng Thái Bình Dương đang tiến dần về phía mảng Âu-Á và chìm xuống dưới mảng này. S3: Sự chuyển động này diễn ra không ổn định và có thể gây ra những chấn động đột ngột, từ đó tạo ra động đất. S4: Khi mảng Thái Bình Dương hạ xuống, các lớp trầm tích trên bề mặt bị nứt vỡ và biến dạng. S5: Thậm chí, lớp vỏ đại dương bị nóng chảy thành dung nham và trồi lên bề mặt, gây ra nhiều vụ phun trào núi lửa. S6: Hoạt động núi lửa kết hợp với quá trình trầm tích đã hình thành nên một chuỗi đảo nhiều núi – một dải đảo hình cung.",
+        "question": "Nguyên nhân nào khiến Nhật Bản thường xảy ra động đất?"
+    },
+    {
+        "id": "0013-0007-0001_aug1",
+        "is_answerable": true,
+        "answer": "Việc Bayezid bị bắt đã khiến đất nước rơi vào tình trạng hỗn loạn",
+        "GES": "S1",
+        "OES": [
+            "S1",
+            "S3"
+        ],
+        "context": "S1: Việc Bayezid bị bắt đã khiến đất nước rơi vào tình trạng hỗn loạn. S2: Trong khoảng thời gian từ năm 1402 đến 1413, nội chiến nổ ra giữa các con trai của Bayezit. S3: Cuộc xung đột này chấm dứt khi Mehmed I lên ngôi và tiến hành tái thiết đất nước, qua đó kết thúc giai đoạn gián đoạn của Đế quốc Ottoman. S4: Cháu nội của ông, Mehmed II, đã tiến hành cải tổ cả nhà nước lẫn quân đội, đồng thời thể hiện tài năng quân sự trong cuộc chiếm đóng Constantinople vào ngày 29 tháng 5 năm 1453 khi mới 21 tuổi. S5: Thành phố này trở thành thủ đô mới của Đế quốc Ottoman, và Mehmed II tự xưng là Kayser-i Rum (Hoàng đế La Mã). S6: Tuy nhiên, danh hiệu này không được người Hy Lạp và các quốc gia phương Tây công nhận, và các Nga hoàng cũng tự nhận danh xưng này. S7: Để củng cố danh hiệu Hoàng đế La Mã, Mehmed II mong muốn chiếm Roma và đã đưa quân xâm lược bán đảo Ý, chiếm Otranto và Apulia vào ngày 28 tháng 7 năm 1480. S8: Nhưng sau khi ông bị ám sát vào ngày 5 tháng 3 năm 1481, chiến dịch tại Ý thất bại và quân Ottoman rút lui.",
+        "question": "Vì sao Đế quốc Ottoman rơi vào tình trạng loạn lạc?"
+    },
+    {
+        "id": "0013-0007-0001_aug2",
+        "is_answerable": true,
+        "answer": "Việc Bayezid bị bắt giữ đã làm cho đất nước rơi vào cảnh bất ổn",
+        "GES": "S1",
+        "OES": [
+            "S1",
+            "S3"
+        ],
+        "context": "S1: Việc Bayezid bị bắt giữ đã làm cho đất nước rơi vào cảnh bất ổn. S2: Từ năm 1402 đến 1413, các con trai của Bayezit đã tiến hành nội chiến. S3: Cuộc chiến kết thúc khi Mehmed I lên ngôi và xây dựng lại quốc gia, qua đó chấm dứt thời kỳ gián đoạn của Đế quốc Ottoman. S4: Cháu nội của ông là Mehmed II đã cải tổ cả bộ máy nhà nước và quân đội, đồng thời thể hiện năng lực quân sự trong cuộc chiếm Constantinople vào ngày 29 tháng 5 năm 1453 khi mới 21 tuổi. S5: Thành phố này trở thành kinh đô mới của Đế quốc Ottoman, và Mehmed II tự xưng là Kayser-i Rum (Hoàng đế La Mã). S6: Tuy vậy, danh hiệu này không được người Hy Lạp và các nước phương Tây công nhận, và các Nga hoàng cũng tự phong cho mình danh hiệu này. S7: Để củng cố ngôi vị Hoàng đế La Mã, Mehmed II mong muốn chiếm Roma và đã cho quân xâm lược bán đảo Ý, chiếm Otranto và Apulia vào ngày 28 tháng 7 năm 1480. S8: Nhưng sau khi ông bị ám sát vào ngày 5 tháng 3 năm 1481, chiến dịch tại Ý thất bại và quân Ottoman rút lui.",
+        "question": "Ottoman rơi vào loạn lạc là do lí do nào?"
+    },
+    {
+        "id": "0014-0002-0005_aug1",
+        "is_answerable": true,
+        "answer": "thiếu không gian lưu trữ",
+        "GES": "S5",
+        "OES": [
+            "S5",
+            "S6"
+        ],
+        "context": "S1: Thư viện Quốc gia Pháp có nguồn gốc từ năm 1368, khi vua Charles V thành lập một thư viện cá nhân đặt tại cung điện Louvre. S2: Đến năm 1537, François I đã tạo dấu mốc quan trọng khi ban hành chiếu dụ Montpellier, yêu cầu mọi ấn phẩm xuất bản tại Pháp phải có một bản lưu tại thư viện hoàng gia ở lâu đài Blois. S3: Sang thế kỷ 17, dưới sự hỗ trợ của Jean-Baptiste Colbert, thư viện phát triển mạnh mẽ và đạt đến thời kỳ hoàng kim trong suốt thế kỷ 18. S4: Khi trở thành thư viện quốc gia trong thời kỳ Cách mạng, thư viện liên tục tiếp nhận các bộ sưu tập sách từ khắp Paris, nước Pháp và cả các quốc gia lân cận. S5: Sự phát triển không ngừng của kho tài liệu đã đưa thư viện vào giai đoạn khó khăn do thiếu không gian lưu trữ. S6: Năm 1988, sau nhiều cuộc tranh luận kéo dài, Tổng thống François Mitterrand quyết định xây dựng một thư viện mới. S7: Sau 5 năm xây dựng, thư viện François-Mitterrand được khánh thành vào năm 1996, mang tên vị tổng thống đã khởi xướng công trình.",
+        "question": "Vì lý do gì Tổng thống François Mitterrand quyết định xây dựng thư viện mới?"
+    },
+    {
+        "id": "0014-0002-0005_aug2",
+        "is_answerable": true,
+        "answer": "thiếu không gian lưu trữ",
+        "GES": "S5",
+        "OES": [
+            "S5",
+            "S6"
+        ],
+        "context": "S1: Thư viện Quốc gia Pháp bắt đầu từ năm 1368, khi vua Charles V lập nên một thư viện cá nhân trong cung điện Louvre. S2: Năm 1537, François I đã để lại dấu ấn quan trọng bằng việc ban hành chiếu dụ Montpellier, yêu cầu tất cả các ấn phẩm xuất bản tại Pháp phải nộp một bản lưu tại thư viện hoàng gia ở lâu đài Blois. S3: Vào thế kỷ 17, nhờ Jean-Baptiste Colbert, thư viện phát triển mạnh và đạt đến thời kỳ thịnh vượng trong thế kỷ 18. S4: Khi trở thành thư viện quốc gia trong thời kỳ Cách mạng, thư viện liên tục tiếp nhận các bộ sưu tập sách từ Paris, toàn nước Pháp và cả các quốc gia láng giềng. S5: Sự mở rộng liên tục của kho tài liệu đã khiến thư viện gặp khó khăn do thiếu không gian lưu trữ. S6: Năm 1988, sau nhiều cuộc tranh luận, Tổng thống François Mitterrand đã quyết định xây dựng một thư viện mới. S7: Sau 5 năm thi công, thư viện François-Mitterrand được khánh thành vào năm 1996, mang tên vị tổng thống đã sáng lập công trình.",
+        "question": "Tại sao Tổng thống François Mitterrand lại quyết định xây dựng thư viện mới?"
+    },
+    {
+        "id": "0015-0002-0008_aug1",
+        "is_answerable": true,
+        "answer": "toàn bộ tài sản vàng và bạc của mình sẽ mất giá nếu người dân bắt đầu sản xuất kim loại sáng này từ đất sét",
+        "GES": "S6",
+        "OES": [
+            "S6",
+            "S7"
+        ],
+        "context": "S1: Có một lần, một người thợ vàng tại Roma được phép trình cho hoàng đế Tiberius xem một chiếc đĩa ăn làm từ một kim loại mới. S2: Chiếc đĩa này rất nhẹ và có màu sáng giống như bạc. S3: Người thợ vàng nói với hoàng đế rằng ông đã tạo ra kim loại này từ đất sét thô. S4: Ông cũng khẳng định rằng chỉ có mình ông và chúa Trời biết cách sản xuất kim loại này từ đất sét. S5: Hoàng đế tỏ ra rất thích thú và với tư cách là một chuyên gia tài chính, ông đã chú ý đến điều này. S6: Tuy nhiên, ông nhanh chóng nhận ra rằng toàn bộ tài sản vàng và bạc của mình sẽ mất giá nếu người dân bắt đầu sản xuất kim loại sáng này từ đất sét. S7: Vì vậy, thay vì thưởng công cho người thợ vàng, ông đã ra lệnh chặt đầu ông ta.",
+        "question": "Vì sao hoàng đế Tiberius ra lệnh xử tử người thợ vàng?"
+    },
+    {
+        "id": "0015-0002-0008_aug2",
+        "is_answerable": true,
+        "answer": "tất cả tài sản vàng và bạc của mình sẽ mất giá trị nếu người dân bắt đầu sản xuất kim loại sáng này từ đất sét",
+        "GES": "S6",
+        "OES": [
+            "S6",
+            "S7"
+        ],
+        "context": "S1: Một ngày nọ, một người thợ vàng ở Roma được phép trình lên hoàng đế Tiberius một chiếc đĩa ăn làm từ một kim loại mới. S2: Chiếc đĩa này rất nhẹ và có màu sáng như bạc. S3: Người thợ vàng cho biết ông đã sản xuất kim loại này từ đất sét thô. S4: Ông cũng cam đoan rằng chỉ có ông và chúa Trời biết cách tạo ra kim loại này từ đất sét. S5: Hoàng đế rất thích thú và với tư cách là một chuyên gia tài chính, ông đặc biệt quan tâm đến nó. S6: Tuy nhiên, ông nhanh chóng nhận ra rằng tất cả tài sản vàng và bạc của mình sẽ mất giá trị nếu người dân bắt đầu sản xuất kim loại sáng này từ đất sét. S7: Vì thế, thay vì ban thưởng cho người thợ vàng, ông đã ra lệnh chặt đầu ông ta.",
+        "question": "Nguyên nhân nào khiến hoàng đế Tiberius ra lệnh chặt đầu người thợ vàng?"
+    },
+    {
+        "id": "0017-0008-0004_aug1",
+        "is_answerable": true,
+        "answer": "Đàn ông chịu trách nhiệm về ngoại giao, giao thương với cộng đồng bên ngoài, đồng thời các vấn đề tôn giáo và chính trị cũng do đàn ông đảm nhiệm",
+        "GES": "S3",
+        "OES": [
+            "S4",
+            "S3"
+        ],
+        "context": "S1: Trong gia đình người Ê Đê, người phụ nữ là chủ nhà, theo đó tài sản và đất đai được truyền từ mẹ sang con gái, theo chế độ mẫu hệ có nhiều điểm tương đồng với chế độ mẫu hệ của người Minangkabau ở đảo Sumatra của Indonesia, con cái mang họ mẹ, trước đây con trai không được thừa kế nhưng hiện nay đã có sự bình đẳng trong gia đình. S2: Phụ nữ đảm nhận việc quản lý gia đình, chăm sóc con cái, mồ mả tổ tiên và tài sản để lại cho con cháu. S3: Đàn ông chịu trách nhiệm về ngoại giao, giao thương với cộng đồng bên ngoài, đồng thời các vấn đề tôn giáo và chính trị cũng do đàn ông đảm nhiệm. S4: Vì vậy vai trò và vị thế của đàn ông Ê Đê ngoài xã hội là rất lớn. S5: Đàn ông sống trong nhà vợ. S6: Nếu vợ mất và gia đình bên vợ không còn người thay thế theo tục nối dây thì người chồng phải quay về với chị em gái của mình. S7: Khi qua đời, họ được chôn cất bên người thân của gia đình mẹ đẻ. S8: Chỉ con gái được quyền thừa kế tài sản, người con gái út nhận nhà của ông bà và có trách nhiệm nuôi dưỡng cha mẹ già. S9: Đây là dấu ấn từ các quy định xã hội thời phong kiến Chămpa mà người Ê Đê chịu ảnh hưởng lâu dài trong lịch sử.",
+        "question": "Vì sao đàn ông Ê Đê vẫn có vị thế xã hội cao?"
+    },
+    {
+        "id": "0017-0008-0004_aug2",
+        "is_answerable": true,
+        "answer": "Đàn ông đảm nhận việc ngoại giao, buôn bán với cộng đồng bên ngoài, đồng thời các vấn đề về tôn giáo và chính trị cũng thuộc trách nhiệm của họ",
+        "GES": "S3",
+        "OES": [
+            "S4",
+            "S3"
+        ],
+        "context": "S1: Trong gia đình của người Ê Đê, phụ nữ giữ vai trò chủ nhà, theo đó tài sản và đất đai được truyền từ mẹ sang con gái, theo chế độ mẫu hệ có nhiều nét tương đồng với chế độ mẫu hệ của người Minangkabau ở đảo Sumatra của Indonesia, con cái mang họ mẹ, trước đây con trai không được hưởng thừa kế nhưng hiện nay đã có sự bình đẳng trong gia đình. S2: Phụ nữ chịu trách nhiệm quản lý gia đình, chăm lo con cái, mồ mả tổ tiên và tài sản để lại cho con cháu. S3: Đàn ông đảm nhận việc ngoại giao, buôn bán với cộng đồng bên ngoài, đồng thời các vấn đề về tôn giáo và chính trị cũng thuộc trách nhiệm của họ. S4: Do đó vai trò và vị trí của đàn ông Ê Đê trong xã hội là rất lớn. S5: Đàn ông cư trú tại nhà vợ. S6: Nếu vợ qua đời và gia đình bên vợ không còn người thay thế theo tục nối dây thì người chồng phải trở về với chị em gái của mình. S7: Khi chết, họ được chôn cất cùng người thân bên gia đình mẹ đẻ. S8: Chỉ con gái được thừa kế tài sản, người con gái út nhận nhà của ông bà và có trách nhiệm chăm sóc cha mẹ già. S9: Đây là ảnh hưởng từ các quy định xã hội thời phong kiến Chămpa mà người Ê Đê chịu tác động trong suốt lịch sử.",
+        "question": "Nguyên nhân nào khiến đàn ông Ê Đê vẫn có địa vị cao trong xã hội?"
+    },
+    {
+        "id": "0019-0010-0001_aug1",
+        "is_answerable": true,
+        "answer": "vì nó là một nhóm cận ngành không có đặc điểm riêng biệt rõ ràng ngoài những đặc điểm nguyên thủy chung",
+        "GES": "S1",
+        "OES": [
+            "S1",
+            "S3"
+        ],
+        "context": "S1: Theo phân loại phát sinh loài, đơn vị Labyrinthodontia đã bị loại bỏ vì nó là một nhóm cận ngành không có đặc điểm riêng biệt rõ ràng ngoài những đặc điểm nguyên thủy chung. S2: Việc phân loại thay đổi tùy theo quan điểm phát sinh loài của từng tác giả, dù họ sử dụng phân loại dựa trên gốc hay dựa trên nút. S3: Theo truyền thống, động vật lưỡng cư được xem là một lớp bao gồm tất cả động vật bốn chân có giai đoạn ấu trùng, trong khi nhóm bao gồm tổ tiên chung của tất cả các loài lưỡng cư hiện còn (ếch, kỳ giông và các loài không chân) cùng toàn bộ phân hệ của chúng được gọi là Lissamphibia. S4: Phát sinh loài của động vật lưỡng cư Paleozoi vẫn chưa chắc chắn, và Lissamphibia có thể thuộc về các nhóm đã tuyệt chủng như Temnospondyli (truyền thống xếp vào lớp con Labyrinthodontia) hoặc Lepospondyli. S5: Điều này khiến những người ủng hộ danh pháp phát sinh loài loại bỏ nhiều nhóm lưỡng cư tetrapod trong kỷ Devon và kỷ Cacbon khỏi phân loại cũ của Linnaeus và đưa vào các vị trí khác trong phân loại tiến hóa. S6: Nếu tổ tiên chung của lưỡng cư và động vật có màng ối được tính vào Amphibia thì nhóm này sẽ trở thành cận ngành.",
+        "question": "Vì sao Labyrinthodontia bị loại khỏi phân loại phát sinh lưỡng cư?"
+    },
+    {
+        "id": "0019-0010-0001_aug2",
+        "is_answerable": true,
+        "answer": "do đây là một nhóm cận ngành không sở hữu đặc điểm độc đáo rõ rệt ngoài các đặc điểm nguyên thủy được chia sẻ",
+        "GES": "S1",
+        "OES": [
+            "S1",
+            "S3"
+        ],
+        "context": "S1: Trong phân loại phát sinh loài, Labyrinthodontia đã bị loại bỏ do đây là một nhóm cận ngành không sở hữu đặc điểm độc đáo rõ rệt ngoài các đặc điểm nguyên thủy được chia sẻ. S2: Việc phân loại thay đổi tùy thuộc vào cách tiếp cận phát sinh loài của từng tác giả, चाहे dựa trên gốc hay dựa trên nút. S3: Theo cách hiểu truyền thống, động vật lưỡng cư là một lớp gồm tất cả động vật bốn chân có giai đoạn ấu trùng, trong khi nhóm bao gồm tổ tiên chung của tất cả các loài lưỡng cư hiện còn (ếch, kỳ giông và các loài không chân) cùng toàn bộ phân hệ của chúng được gọi là Lissamphibia. S4: Phát sinh loài của lưỡng cư Paleozoi vẫn chưa rõ ràng, và Lissamphibia có thể thuộc các nhóm đã tuyệt chủng như Temnospondyli (thường xếp trong lớp con Labyrinthodontia) hoặc Lepospondyli. S5: Điều này khiến những người theo danh pháp phát sinh loài loại bỏ nhiều nhóm lưỡng cư tetrapod trong kỷ Devon và kỷ Cacbon khỏi hệ thống phân loại của Linnaeus và sắp xếp lại trong phân loại tiến hóa. S6: Nếu tổ tiên chung của lưỡng cư và động vật có màng ối được tính vào Amphibia thì nhóm này sẽ trở thành cận ngành.",
+        "question": "Do đâu Labyrinthodontia không còn được xếp trong phân loại phát sinh lưỡng cư?"
+    },
+    {
+        "id": "0022-0016-0004_aug1",
+        "is_answerable": true,
+        "answer": "các cải cách của ông bị dân chúng phản đối",
+        "GES": "S8",
+        "OES": [
+            "S8",
+            "S9"
+        ],
+        "context": "S1: Giáo hoàng Bonifacio VIII là vị giáo hoàng cuối cùng đấu tranh cho quyền lực lãnh thổ toàn diện của giáo hội, ông phát động một cuộc thập tự chinh chống lại Colonna, và đến năm 1300 đã kêu gọi Năm Thánh đầu tiên, thu hút hàng triệu người hành hương đến Roma. S2: Tuy nhiên, kỳ vọng của ông bị dập tắt bởi Quốc vương Pháp Philippe IV và khiến ông mất mạng. S3: Sau đó, một giáo hoàng mới trung thành với người Pháp được bầu lên, và chế độ giáo hoàng được chuyển đến Avignon trong giai đoạn 1309–1377. S4: Trong thời gian này, thành phố bị bỏ bê cho đến khi quyền lực rơi vào tay một nhân vật bình dân là Cola di Rienzo. S5: Ông là người theo chủ nghĩa lý tưởng và say mê Roma cổ đại, mong muốn tái lập Đế quốc La Mã. S6: Sau khi lên nắm quyền với tư cách Tribuno, các cải cách của ông bị dân chúng phản đối. S7: Cola buộc phải bỏ trốn và sau đó quay lại cùng đoàn tùy tùng của hồng y Albornoz, người chịu trách nhiệm khôi phục quyền lực giáo hội tại Ý. S8: Sau khi trở lại nắm quyền trong thời gian ngắn, ông bị dân chúng xử tử, và Albornoz giành quyền kiểm soát thành phố, rồi đến năm 1377 dưới thời Gregorius XI Roma lại trở thành trung tâm của chế độ giáo hoàng. S9: Việc giáo hoàng quay lại Roma đã mở đầu cho Ly giáo Tây phương (1377–1418), và trong bốn thập kỷ tiếp theo, thành phố chịu nhiều cuộc xung đột làm chia rẽ giáo hội.",
+        "question": "Vì sao Cola di Rienzo phải chạy trốn?"
+    },
+    {
+        "id": "0022-0016-0004_aug2",
+        "is_answerable": true,
+        "answer": "các cải cách của ông bị dân chúng bác bỏ",
+        "GES": "S8",
+        "OES": [
+            "S8",
+            "S9"
+        ],
+        "context": "S1: Giáo hoàng Bonifacio VIII là vị giáo hoàng cuối cùng đấu tranh cho quyền lực lãnh thổ toàn diện của giáo hội, ông phát động thập tự chinh chống lại Colonna và đến năm 1300 đã kêu gọi Năm Thánh đầu tiên, thu hút đông đảo người hành hương đến Roma. S2: Tuy nhiên, hy vọng của ông bị phá vỡ bởi Quốc vương Pháp Philippe IV và khiến ông thiệt mạng. S3: Sau đó, một giáo hoàng thân Pháp được bầu, và chế độ giáo hoàng chuyển đến Avignon trong giai đoạn 1309–1377. S4: Trong thời gian này, thành phố bị bỏ mặc cho đến khi quyền lực rơi vào tay Cola di Rienzo, một nhân vật bình dân. S5: Ông là người theo chủ nghĩa lý tưởng, yêu thích Roma cổ đại và mong muốn khôi phục Đế quốc La Mã. S6: Sau khi nắm quyền với tư cách Tribuno, các cải cách của ông bị dân chúng bác bỏ. S7: Cola phải chạy trốn và sau đó quay trở lại cùng đoàn tùy tùng của hồng y Albornoz, người chịu trách nhiệm khôi phục quyền lực giáo hội tại Ý. S8: Sau khi trở lại nắm quyền trong thời gian ngắn, ông bị dân chúng hành hình, và Albornoz kiểm soát thành phố, rồi đến năm 1377 dưới thời Gregorius XI Roma lại trở thành trung tâm của chế độ giáo hoàng. S9: Sự trở lại của giáo hoàng đã mở đường cho Ly giáo Tây phương (1377–1418), và trong bốn mươi năm sau đó, thành phố trải qua nhiều cuộc xung đột làm chia rẽ giáo hội.",
+        "question": "Nguyên nhân nào khiến Cola di Rienzo buộc phải chạy trốn?"
+    },
+    {
+        "id": "0022-0026-0002_aug1",
+        "is_answerable": true,
+        "answer": "bao gồm những khu vực đầm lầy rộng lớn bị bỏ hoang, không phù hợp cho phát triển nông nghiệp cũng như đô thị",
+        "GES": "S2",
+        "OES": [
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Commune Roma có diện tích gần gấp ba lần tổng diện tích bên trong đường vành đai Raccordo và có thể so sánh với toàn bộ diện tích của các thành phố trung tâm như Milano và Napoli, đồng thời lớn gấp sáu lần địa giới của các thành phố này. S2: Nó cũng bao gồm những khu vực đầm lầy rộng lớn bị bỏ hoang, không phù hợp cho phát triển nông nghiệp cũng như đô thị. S3: Vì vậy, mật độ dân số của commune không cao, và địa giới của nó được chia thành các khu vực đô thị hóa cao cùng với các khu vực là công viên, khu bảo tồn tự nhiên và đất nông nghiệp.",
+        "question": "Vì sao mật độ dân số của commune không cao?"
+    },
+    {
+        "id": "0022-0026-0002_aug2",
+        "is_answerable": true,
+        "answer": "bao gồm các vùng đầm lầy rộng lớn bị bỏ hoang, không thích hợp cho phát triển nông nghiệp cũng như đô thị",
+        "GES": "S2",
+        "OES": [
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Commune Roma có diện tích gần gấp ba lần khu vực bên trong đường vành đai Raccordo và có thể so sánh với toàn bộ diện tích của các thành phố trung tâm như Milano và Napoli, đồng thời lớn gấp sáu lần ranh giới của các thành phố này. S2: Nó còn bao gồm các vùng đầm lầy rộng lớn bị bỏ hoang, không thích hợp cho phát triển nông nghiệp cũng như đô thị. S3: Do đó, mật độ dân số của commune không cao, và lãnh thổ của nó được chia giữa các khu vực đô thị hóa mạnh và các khu vực là công viên, khu bảo tồn tự nhiên và đất nông nghiệp.",
+        "question": "Do đâu mật độ dân số của commune lại thấp?"
+    },
+    {
+        "id": "0024-0002-0003_aug1",
+        "is_answerable": true,
+        "answer": "Trong những năm gần đây, số lượng người nhập cư từ Đông Nam Á, Trung Đông, Đông Âu và đặc biệt là từ châu Phi đã tăng nhanh chóng",
+        "GES": "S5",
+        "OES": [
+            "S5",
+            "S6"
+        ],
+        "context": "S1: Quảng Châu tọa lạc tại trung tâm của khu đô thị có dân số đông nhất ở Trung Hoa đại lục, một khu vực mở rộng sang các thành phố lân cận như Phật Sơn, Đông Quan và Thâm Quyến, tạo thành một trong những vùng đô thị lớn nhất thế giới. S2: Về mặt hành chính, đây là thủ phủ của tỉnh và là một trong năm thành phố trực thuộc trung ương của Trung Quốc. S3: Năm 2015, khu vực hành chính của thành phố được ước tính có dân số 13.501.100 người. S4: Quảng Châu được xếp vào nhóm các thành phố toàn cầu. S5: Trong những năm gần đây, số lượng người nhập cư từ Đông Nam Á, Trung Đông, Đông Âu và đặc biệt là từ châu Phi đã tăng nhanh chóng. S6: Điều này khiến thành phố được gọi là \"Thủ đô của thế giới thứ ba\". S7: Dân số nhập cư từ các tỉnh khác của Trung Quốc tại Quảng Châu chiếm 40% tổng dân số thành phố vào năm 2008. S8: Cùng với Thượng Hải, Bắc Kinh và Thâm Quyến, Quảng Châu là một trong những thị trường bất động sản đắt đỏ nhất Trung Quốc.",
+        "question": "Vì sao Quảng Châu được gọi là \"Thủ đô của thế giới thứ ba\"?"
+    },
+    {
+        "id": "0024-0002-0003_aug2",
+        "is_answerable": true,
+        "answer": "Trong những năm gần đây, lượng người nhập cư từ Đông Nam Á, Trung Đông, Đông Âu và đặc biệt từ châu Phi đã gia tăng nhanh chóng",
+        "GES": "S5",
+        "OES": [
+            "S5",
+            "S6"
+        ],
+        "context": "S1: Quảng Châu nằm ở trung tâm của khu đô thị đông dân nhất tại Trung Hoa đại lục, một khu vực mở rộng tới các thành phố lân cận như Phật Sơn, Đông Quan và Thâm Quyến, hình thành nên một trong những vùng đô thị lớn nhất hành tinh. S2: Về hành chính, thành phố là thủ phủ của tỉnh và thuộc nhóm năm thành phố trực thuộc trung ương của Trung Quốc. S3: Vào năm 2015, dân số khu vực hành chính của thành phố ước tính đạt 13.501.100 người. S4: Quảng Châu được xếp hạng là một thành phố toàn cầu. S5: Trong những năm gần đây, lượng người nhập cư từ Đông Nam Á, Trung Đông, Đông Âu và đặc biệt từ châu Phi đã gia tăng nhanh chóng. S6: Điều này khiến thành phố được mệnh danh là \"Thủ đô của thế giới thứ ba\". S7: Dân nhập cư từ các tỉnh khác của Trung Quốc tại Quảng Châu chiếm khoảng 40% tổng dân số vào năm 2008. S8: Cùng với Thượng Hải, Bắc Kinh và Thâm Quyến, Quảng Châu nằm trong số những thị trường bất động sản đắt đỏ nhất Trung Quốc.",
+        "question": "Nguyên nhân nào khiến Quảng Châu được gọi là \"Thủ đô của thế giới thứ ba\"?"
+    },
+    {
+        "id": "0027-0004-0003_aug1",
+        "is_answerable": true,
+        "answer": "Trong giai đoạn từ 1833 đến 1835, Lê Văn Khôi nổi dậy chống lại triều Nguyễn, và Thành Bát Quái trở thành căn cứ của cuộc khởi nghĩa",
+        "GES": "S7",
+        "OES": [
+            "S7",
+            "S8"
+        ],
+        "context": "S1: Năm 1788, Nguyễn Ánh chiếm lại Sài Gòn và sử dụng nơi này làm căn cứ để chống lại Tây Sơn. S2: Đến năm 1790, với sự hỗ trợ của hai sĩ quan công binh người Pháp là kỹ sư Theodore Lebrun và Victor Olivier de Puymanel (1768 - 1799), Nguyễn Ánh cho xây dựng Thành Bát Quái làm trung tâm hành chính của chính quyền mới. S3: Khi đó, \"Gia Định thành\" được đổi tên thành \"Gia Định kinh\". S4: Năm 1802, sau khi đánh bại Tây Sơn, Nguyễn Ánh lên ngôi và đẩy mạnh việc khai phá miền Nam. S5: Khu vực này được chia thành 5 trấn, gọi là \"Gia Định ngũ trấn\". S6: Các công trình kênh đào như Rạch Giá - Hà Tiên, Vĩnh Tế... được xây dựng. S7: Trải qua 300 năm, các vùng nông nghiệp phát triển bao quanh các đô thị sầm uất được hình thành. S8: Sáu năm sau, vào năm 1808, \"Gia Định trấn\" lại được đổi tên thành \"Gia Định thành\". S9: Trong giai đoạn từ 1833 đến 1835, Lê Văn Khôi nổi dậy chống lại triều Nguyễn, và Thành Bát Quái trở thành căn cứ của cuộc khởi nghĩa. S10: Sau khi dập tắt cuộc nổi dậy, vào năm 1835, vua Minh Mạng đã cho phá bỏ Thành Bát Quái và xây dựng Phụng Thành thay thế.",
+        "question": "Vì sao vua Minh Mạng cho phá Thành Bát Quái?"
+    },
+    {
+        "id": "0027-0004-0003_aug2",
+        "is_answerable": true,
+        "answer": "Trong thời gian 1833 đến 1835, Lê Văn Khôi khởi nghĩa chống lại triều Nguyễn và Thành Bát Quái trở thành căn cứ của lực lượng này",
+        "GES": "S7",
+        "OES": [
+            "S7",
+            "S8"
+        ],
+        "context": "S1: Năm 1788, Nguyễn Ánh tái chiếm Sài Gòn và chọn nơi đây làm căn cứ để chống lại Tây Sơn. S2: Năm 1790, với sự giúp đỡ của hai sĩ quan công binh người Pháp là kỹ sư Theodore Lebrun và Victor Olivier de Puymanel (1768 - 1799), ông cho xây dựng Thành Bát Quái làm trung tâm của chính quyền mới. S3: Khi đó, \"Gia Định thành\" được đổi thành \"Gia Định kinh\". S4: Đến năm 1802, sau khi đánh bại Tây Sơn, Nguyễn Ánh lên ngôi và thúc đẩy việc khai khẩn miền Nam. S5: Vùng này được chia thành 5 trấn, gọi là \"Gia Định ngũ trấn\". S6: Các công trình kênh đào như Rạch Giá - Hà Tiên, Vĩnh Tế... được thực hiện. S7: Sau 300 năm, các khu nông nghiệp phát triển bao quanh các đô thị sầm uất. S8: Sáu năm sau, vào năm 1808, \"Gia Định trấn\" lại được đổi thành \"Gia Định thành\". S9: Trong thời gian 1833 đến 1835, Lê Văn Khôi khởi nghĩa chống lại triều Nguyễn và Thành Bát Quái trở thành căn cứ của lực lượng này. S10: Sau khi đàn áp cuộc nổi dậy, năm 1835, vua Minh Mạng cho phá bỏ Thành Bát Quái và xây dựng Phụng Thành thay thế.",
+        "question": "Nguyên nhân nào khiến vua Minh Mạng phá Thành Bát Quái?"
+    },
+    {
+        "id": "0027-0011-0005_aug1",
+        "is_answerable": true,
+        "answer": "Quy mô công nghiệp của Pháp tại Việt Nam rất nhỏ",
+        "GES": "S3",
+        "OES": [
+            "S3",
+            "S4"
+        ],
+        "context": "S1: So với các thuộc địa của Nhật Bản hoặc một số nước thực dân khác như Anh, Mỹ, Hà Lan,... các thuộc địa của Pháp tại Đông Dương chỉ tồn tại trong trạng thái yếu ớt. S2: Thực dân Pháp tại Việt Nam chủ yếu khai thác lợi nhuận từ tài nguyên thuộc địa, do đó không cần xây dựng một bộ máy hành chính hiệu quả để nâng cao năng suất, cũng không cần tiến hành công nghiệp hóa trên quy mô lớn. S3: Quy mô công nghiệp của Pháp tại Việt Nam rất nhỏ, và nền kinh tế khi đó vẫn chủ yếu dựa vào nông nghiệp. S4: Điều này dẫn đến quy mô các đô thị do Pháp xây dựng ở Đông Dương, tiêu biểu là Sài Gòn, cũng khá nhỏ, ngay cả khi so sánh với các thành phố thuộc địa của Anh, Mỹ và Hà Lan.",
+        "question": "Vì sao Pháp chỉ quy hoạch Sài Gòn với quy mô nhỏ?"
+    },
+    {
+        "id": "0027-0011-0005_aug2",
+        "is_answerable": true,
+        "answer": "Quy mô nền công nghiệp của Pháp tại Việt Nam rất nhỏ",
+        "GES": "S3",
+        "OES": [
+            "S3",
+            "S4"
+        ],
+        "context": "S1: So với các thuộc địa của Nhật Bản hoặc các nước thực dân khác như Anh, Mỹ, Hà Lan,... các thuộc địa của Pháp tại Đông Dương tồn tại trong tình trạng yếu kém. S2: Thực dân Pháp ở Việt Nam chủ yếu thu lợi từ việc khai thác tài nguyên thuộc địa, vì vậy họ không cần thiết lập một bộ máy hành chính hiệu quả nhằm nâng cao năng suất, cũng không cần tiến hành công nghiệp hóa trên diện rộng. S3: Quy mô nền công nghiệp của Pháp tại Việt Nam rất nhỏ, và nền kinh tế lúc đó vẫn chủ yếu là nông nghiệp. S4: Điều này khiến các đô thị do Pháp xây dựng tại Đông Dương, điển hình là Sài Gòn, có quy mô khá nhỏ, ngay cả khi so sánh với các thành phố thuộc địa của Anh, Mỹ và Hà Lan.",
+        "question": "Do đâu Pháp quy hoạch Sài Gòn ở quy mô nhỏ?"
+    },
+    {
+        "id": "0027-0017-0002_aug1",
+        "is_answerable": true,
+        "answer": "Do giá dầu nhập khẩu tăng cao trong khi Mỹ giảm viện trợ kinh tế, xăng dầu trở nên khan hiếm, nhiều phương tiện phải ngừng hoạt động vì chủ không đủ tiền mua xăng",
+        "GES": "S7",
+        "OES": [
+            "S7",
+            "S8"
+        ],
+        "context": "S1: Mặc dù số lượng xe máy và ô tô tăng nhanh nhờ viện trợ từ Mỹ, nhưng xét theo tỷ lệ dân số thì vẫn còn khá ít. S2: Đầu những năm 1970, toàn thành phố Sài Gòn có khoảng 250.000 xe gắn máy hai bánh, 800 xe buýt và khoảng 20.000 xe ô tô trên tổng dân số 2,5 triệu người, trung bình cứ 10 người mới có 1 xe máy. S3: Phần lớn người dân không có phương tiện di chuyển ngoài việc đi bộ hoặc đi xe đạp, người nghèo ở các khu ổ chuột ngoại ô thường phải đi bộ 2 giờ để đến nơi làm việc tại trung tâm thành phố. S4: Khi Mỹ dần rút quân, các phương tiện giao thông cũng suy giảm do thiếu kinh phí. S5: Đến cuối năm 1969, khi Mỹ ngừng thuê lao động Việt Nam và giảm viện trợ, kinh tế Việt Nam Cộng hòa suy thoái, lạm phát gia tăng, chính phủ phải ban hành lệnh cấm nhập khẩu ô tô từ nước ngoài. S6: Cuộc khủng hoảng dầu mỏ năm 1973 tiếp tục gây ảnh hưởng nghiêm trọng đến hệ thống giao thông Sài Gòn. S7: Do giá dầu nhập khẩu tăng cao trong khi Mỹ giảm viện trợ kinh tế, xăng dầu trở nên khan hiếm, nhiều phương tiện phải ngừng hoạt động vì chủ không đủ tiền mua xăng. S8: Ngay tại Sài Gòn, số người sử dụng xe đạp để đi làm tăng nhanh từ năm 1973.",
+        "question": "Vì sao xe đạp được sử dụng nhiều thay cho xe máy và ô tô từ năm 1973?"
+    },
+    {
+        "id": "0027-0017-0002_aug2",
+        "is_answerable": true,
+        "answer": "Do giá dầu nhập khẩu tăng cao trong khi Mỹ giảm viện trợ kinh tế, xăng dầu trở nên khan hiếm, nhiều phương tiện bị bỏ không vì chủ không đủ tiền mua xăng",
+        "GES": "S7",
+        "OES": [
+            "S7",
+            "S8"
+        ],
+        "context": "S1: Dù số lượng xe máy và ô tô tăng nhanh nhờ viện trợ của Mỹ, nhưng xét theo tỷ lệ dân số thì vẫn còn thấp. S2: Vào đầu thập niên 1970, toàn thành phố Sài Gòn có khoảng 250.000 xe máy hai bánh, 800 xe buýt và khoảng 20.000 xe ô tô trên tổng dân số 2,5 triệu người, trung bình 10 người mới có 1 xe máy. S3: Phần lớn người dân không có phương tiện di chuyển nào khác ngoài đi bộ hoặc xe đạp, người nghèo ở khu ổ chuột ngoại ô thường phải đi bộ 2 giờ để đến nơi làm việc tại trung tâm. S4: Khi Mỹ dần rút quân, các phương tiện giao thông suy giảm do thiếu nguồn tài chính. S5: Đến cuối năm 1969, khi Mỹ ngừng thuê lao động Việt Nam và giảm viện trợ, kinh tế Việt Nam Cộng hòa suy thoái, lạm phát tăng cao, chính phủ phải cấm nhập khẩu ô tô. S6: Cuộc khủng hoảng dầu mỏ năm 1973 tiếp tục tác động mạnh đến giao thông Sài Gòn. S7: Do giá dầu nhập khẩu tăng cao trong khi Mỹ giảm viện trợ kinh tế, xăng dầu trở nên khan hiếm, nhiều phương tiện bị bỏ không vì chủ không đủ tiền mua xăng. S8: Ngay tại Sài Gòn, số người sử dụng xe đạp đi làm tăng nhanh từ năm 1973.",
+        "question": "Nguyên nhân nào khiến xe đạp được dùng nhiều hơn từ năm 1973?"
+    },
+    {
+        "id": "0027-0020-0004_aug1",
+        "is_answerable": true,
+        "answer": "Một lượng lớn người lao động làm việc trong các “sở Mỹ” (các văn phòng và trụ sở quân sự của Mỹ) cũng mất việc làm",
+        "GES": "S2",
+        "OES": [
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Việc rút đi của hơn nửa triệu quân Mỹ đã để lại một khoảng trống rất lớn trong nền kinh tế: trước đây, hàng tỷ đôla mỗi năm được lính viễn chinh Mỹ đưa vào xã hội thông qua các dịch vụ mua sắm tại thành phố, nhưng nay không còn nữa. S2: Một lượng lớn người lao động làm việc trong các “sở Mỹ” (các văn phòng và trụ sở quân sự của Mỹ) cũng mất việc làm. S3: Số công nhân làm việc tại các cơ sở của Mỹ năm 1971 là 100.000 người, đến tháng 12 năm 1972 chỉ còn 10.000 người, gây ra tình trạng thất nghiệp hàng loạt. S4: Theo báo cáo của VECCO công bố tháng 1/1975: Sài Gòn năm 1974 có 3 triệu dân thì có tới 600.000 người thất nghiệp. S5: Khoảng cách giàu nghèo rất lớn khi thu nhập của tầng lớp trên chiếm 43,5% GDP, trong khi tầng lớp dưới chỉ đạt 1,8%.",
+        "question": "Vì sao xảy ra tình trạng thất nghiệp hàng loạt ở Sài Gòn?"
+    },
+    {
+        "id": "0027-0020-0004_aug2",
+        "is_answerable": true,
+        "answer": "Một khối lượng lớn người lao động làm việc tại các “sở Mỹ” (các văn phòng, trụ sở quân sự của Mỹ) cũng không còn việc làm",
+        "GES": "S2",
+        "OES": [
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Việc hơn nửa triệu quân Mỹ rút đi đã để lại một khoảng trống lớn trong nền kinh tế: trước đây mỗi năm có hàng tỷ đôla được lính viễn chinh Mỹ đưa vào xã hội qua các hoạt động mua sắm tại thành phố, nhưng nay không còn nữa. S2: Một khối lượng lớn người lao động làm việc tại các “sở Mỹ” (các văn phòng, trụ sở quân sự của Mỹ) cũng không còn việc làm. S3: Số công nhân làm tại các cơ sở của Mỹ năm 1971 là 100.000 người, đến tháng 12 năm 1972 chỉ còn 10.000 người, dẫn đến thất nghiệp hàng loạt. S4: Theo báo cáo của VECCO công bố tháng 1/1975: Sài Gòn năm 1974 có 3 triệu dân thì có đến 600.000 người thất nghiệp. S5: Sự chênh lệch giàu nghèo rất lớn khi thu nhập của tầng lớp trên chiếm 43,5% GDP, còn tầng lớp dưới chỉ đạt 1,8%.",
+        "question": "Nguyên nhân nào dẫn đến thất nghiệp hàng loạt tại Sài Gòn?"
+    },
+    {
+        "id": "0027-0033-0003_aug1",
+        "is_answerable": true,
+        "answer": "lượng mưa phân bố không đều, có xu hướng tăng theo trục Tây Nam – Đông Bắc",
+        "GES": "S8",
+        "OES": [
+            "S8",
+            "S9"
+        ],
+        "context": "S1: Nằm trong vùng nhiệt đới xavan, tương tự một số tỉnh Nam Bộ khác, Thành phố Hồ Chí Minh không có bốn mùa xuân, hạ, thu, đông mà có nhiệt độ cao ổn định và mưa quanh năm (mùa khô ít mưa). S2: Trong năm, thành phố có hai mùa là biến thể của mùa hè: mùa mưa và mùa khô rõ rệt. S3: Mùa mưa kéo dài từ tháng 5 đến tháng 11 (khí hậu nóng ẩm, mưa nhiều), còn mùa khô từ tháng 12 đến tháng 4 năm sau (khí hậu khô, nhiệt độ cao và ít mưa). S4: Trung bình mỗi tháng, thành phố có từ 160 đến 270 giờ nắng, nhiệt độ trung bình 27 °C, cao nhất lên tới 40 °C, thấp nhất xuống 13,8 °C. S5: Hàng năm có khoảng 330 ngày nhiệt độ trung bình từ 25 đến 28 °C. S6: Lượng mưa trung bình đạt 1.949 mm/năm, trong đó cao nhất là 2.718 mm vào năm 1908 và thấp nhất là 1.392 mm vào năm 1958. S7: Một năm có trung bình 159 ngày mưa, tập trung chủ yếu từ tháng 5 đến tháng 11, chiếm khoảng 90%, đặc biệt là tháng 6 và tháng 9. S8: Trên phạm vi toàn thành phố, lượng mưa phân bố không đều, có xu hướng tăng theo trục Tây Nam – Đông Bắc. S9: Các quận nội thành và các huyện phía Bắc có lượng mưa cao hơn các khu vực khác.",
+        "question": "Vì sao các quận nội thành và khu vực phía Bắc có lượng mưa cao hơn?"
+    },
+    {
+        "id": "0027-0033-0003_aug2",
+        "is_answerable": true,
+        "answer": "lượng mưa phân bố không đồng đều, có xu hướng tăng dần theo trục Tây Nam – Đông Bắc",
+        "GES": "S8",
+        "OES": [
+            "S8",
+            "S9"
+        ],
+        "context": "S1: Thuộc vùng nhiệt đới xavan, giống như nhiều tỉnh Nam Bộ khác, Thành phố Hồ Chí Minh không có bốn mùa rõ rệt mà có nhiệt độ cao ổn định và mưa quanh năm (mùa khô ít mưa). S2: Trong năm, thành phố có hai mùa chính là mùa mưa và mùa khô. S3: Mùa mưa kéo dài từ tháng 5 đến tháng 11 với khí hậu nóng ẩm và lượng mưa lớn, còn mùa khô từ tháng 12 đến tháng 4 năm sau với khí hậu khô và ít mưa. S4: Trung bình mỗi tháng có từ 160 đến 270 giờ nắng, nhiệt độ trung bình khoảng 27 °C, cao nhất lên tới 40 °C và thấp nhất khoảng 13,8 °C. S5: Hàng năm có khoảng 330 ngày có nhiệt độ trung bình từ 25 đến 28 °C. S6: Lượng mưa trung bình đạt 1.949 mm mỗi năm, cao nhất là 2.718 mm vào năm 1908 và thấp nhất là 1.392 mm vào năm 1958. S7: Một năm có trung bình 159 ngày mưa, tập trung chủ yếu từ tháng 5 đến tháng 11, chiếm khoảng 90%, đặc biệt là tháng 6 và tháng 9. S8: Trong không gian toàn thành phố, lượng mưa phân bố không đồng đều, có xu hướng tăng dần theo trục Tây Nam – Đông Bắc. S9: Các quận nội thành và khu vực phía Bắc có lượng mưa cao hơn những nơi khác.",
+        "question": "Nguyên nhân nào khiến các quận nội thành và phía Bắc có lượng mưa cao hơn?"
+    },
+    {
+        "id": "0028-0001-0010_aug1",
+        "is_answerable": true,
+        "answer": "Thực vật là những sinh vật có khả năng tự tạo ra chất dinh dưỡng từ các hợp chất vô cơ đơn giản và xây dựng thành các phân tử phức tạp thông qua quá trình quang hợp",
+        "GES": "S1",
+        "OES": [
+            "S1",
+            "S2"
+        ],
+        "context": "S1: Thực vật là những sinh vật có khả năng tự tạo ra chất dinh dưỡng từ các hợp chất vô cơ đơn giản và xây dựng thành các phân tử phức tạp thông qua quá trình quang hợp diễn ra trong lục lạp. S2: Do đó, thực vật chủ yếu là các sinh vật tự dưỡng. S3: Quá trình quang hợp sử dụng năng lượng ánh sáng được hấp thụ bởi sắc tố màu lục là diệp lục, có mặt ở tất cả các loài thực vật (không có ở động vật), trong khi nấm là một ngoại lệ vì không có diệp lục nhưng vẫn thu nhận chất dinh dưỡng từ các chất hữu cơ lấy từ sinh vật khác hoặc mô chết. S4: Thực vật còn có đặc điểm là thành tế bào được cấu tạo từ xenluloza (không có ở động vật). S5: Thực vật không có khả năng di chuyển tự do, ngoại trừ một số loài vi mô có thể chuyển động. S6: Ngoài ra, thực vật phản ứng rất chậm với các kích thích và thường cần thời gian dài để phản ứng khi có kích thích kéo dài.",
+        "question": "Vì sao thực vật được xem là sinh vật tự dưỡng?"
+    },
+    {
+        "id": "0028-0001-0010_aug2",
+        "is_answerable": true,
+        "answer": "Thực vật là những sinh vật có khả năng tạo ra chất dinh dưỡng cho mình từ các hợp chất vô cơ đơn giản và chuyển hóa thành các phân tử phức tạp nhờ quá trình quang hợp",
+        "GES": "S1",
+        "OES": [
+            "S1",
+            "S2"
+        ],
+        "context": "S1: Thực vật là những sinh vật có khả năng tạo ra chất dinh dưỡng cho mình từ các hợp chất vô cơ đơn giản và chuyển hóa thành các phân tử phức tạp nhờ quá trình quang hợp diễn ra trong lục lạp. S2: Vì vậy, thực vật chủ yếu là sinh vật tự dưỡng. S3: Quá trình quang hợp sử dụng năng lượng ánh sáng được hấp thụ bởi sắc tố màu lục là diệp lục, có ở tất cả các loài thực vật (không có ở động vật), trong khi nấm là một ngoại lệ do không có diệp lục nhưng vẫn thu nhận chất dinh dưỡng từ các chất hữu cơ của sinh vật khác hoặc mô chết. S4: Thực vật còn có đặc điểm là thành tế bào cấu tạo từ xenluloza (không có ở động vật). S5: Thực vật không có khả năng di chuyển tự do ngoại trừ một số loài vi mô có thể di chuyển. S6: Ngoài ra, thực vật phản ứng chậm với kích thích và thường cần thời gian dài khi có kích thích kéo dài.",
+        "question": "Nguyên nhân nào khiến thực vật được xem là sinh vật tự dưỡng?"
+    },
+    {
+        "id": "0034-0026-0004_aug1",
+        "is_answerable": true,
+        "answer": "Chiến tranh sẽ kết thúc, dù Darius vẫn có đủ tiền bạc và quân lính để duy trì một cuộc chiến lâu dài",
+        "GES": "S4",
+        "OES": [
+            "S4",
+            "S5"
+        ],
+        "context": "S1: Một số người có thể cho rằng câu trả lời này thể hiện sự non nớt và kiêu ngạo, nhưng thực chất đây lại là một mưu kế khôn ngoan. S2: Nếu Darius thất bại trong trận đánh này vào ban ngày, trên chiến trường do chính ông ta lựa chọn, ông sẽ không còn lý do nào để biện minh cho thất bại như trước đó ở Issus. S3: Khi đã rơi vào tuyệt vọng hoàn toàn, ông sẽ không còn ý chí chống cự. S4: Chiến tranh sẽ kết thúc, dù Darius vẫn có đủ tiền bạc và quân lính để duy trì một cuộc chiến lâu dài. S5: Đó là lý do Alexandros cho binh lính của mình nghỉ ngơi cho đến sáng hôm sau. S6: Khi kiểm tra đội hình trước trận đánh, Alexandros cưỡi một con ngựa khác vì Bucephalus khi đó đã già. S7: Nhưng khi trận chiến thực sự bắt đầu, chàng lại cưỡi Bucephalus và phát động tấn công. S8: Ngày hôm đó, Alexandros đã diễn thuyết rất lâu trước những người Thessaly và các chiến binh Hy Lạp khác, họ đồng thanh đáp lại. S9: Sau đó Alexandros cầm lao bằng tay trái, tay phải giơ cao cầu nguyện các vị thần chiến thắng. S10: Đúng lúc ấy, một con chim ưng bay qua đầu chàng hướng về phía kẻ thù. S11: Điềm báo này đã khơi dậy tinh thần chiến đấu của các chiến binh Macedonia. S12: Kị binh bắt đầu phi nước đại, tiếp theo là đội hình phalanx. S13: Darius buộc phải bỏ chạy khi người lái xe chiến xa của ông bị giết, và Alexandros truy đuổi ông đến tận Arbela. S14: Trong khi Darius chạy về vùng núi gần Ecbatana (nay là Hamadan), Alexandros tiến vào Babylon. S15: Thành phố này nhanh chóng đầu hàng.",
+        "question": "Vì sao Alexandros cho binh lính nghỉ ngơi đến sáng hôm sau?"
+    },
+    {
+        "id": "0034-0026-0004_aug2",
+        "is_answerable": true,
+        "answer": "Chiến tranh sẽ kết thúc, dù Darius có đủ tiền bạc và quân lính để kéo dài cuộc chiến",
+        "GES": "S4",
+        "OES": [
+            "S4",
+            "S5"
+        ],
+        "context": "S1: Một số người có thể nghĩ rằng câu trả lời này mang tính non nớt và kiêu ngạo, nhưng thực ra đó là một chiến lược khôn ngoan. S2: Nếu Darius thất bại trong trận chiến này vào ban ngày, trên chiến trường do ông lựa chọn, ông sẽ không còn lý do nào để biện minh cho thất bại như ở Issus. S3: Khi hoàn toàn tuyệt vọng, ông sẽ không còn muốn tiếp tục chống cự. S4: Chiến tranh sẽ kết thúc, dù Darius có đủ tiền bạc và quân lính để kéo dài cuộc chiến. S5: Đó là lý do Alexandros cho các chiến binh nghỉ ngơi đến sáng hôm sau. S6: Khi kiểm tra đội hình trước trận chiến, Alexandros cưỡi một con ngựa khác vì Bucephalus đã già. S7: Nhưng khi trận chiến bắt đầu, chàng lại cưỡi Bucephalus và phát động tấn công. S8: Ngày hôm đó, Alexandros diễn thuyết rất lâu trước những người Thessaly và các chiến binh Hy Lạp khác, họ đồng thanh hưởng ứng. S9: Sau đó Alexandros cầm lao bằng tay trái, tay phải giơ cao cầu nguyện các vị thần chiến thắng. S10: Đúng lúc đó, một con chim ưng bay qua đầu chàng hướng về phía đối phương. S11: Điềm báo này làm bùng lên tinh thần chiến đấu của các chiến binh Macedonia. S12: Kị binh xông lên trước, tiếp theo là đội hình phalanx. S13: Darius phải bỏ chạy khi người điều khiển xe chiến xa của ông bị giết, và Alexandros truy đuổi đến Arbela. S14: Trong khi Darius chạy về vùng núi gần Ecbatana, Alexandros tiến vào Babylon, và thành phố nhanh chóng đầu hàng.",
+        "question": "Nguyên nhân nào khiến Alexandros cho quân nghỉ ngơi đến sáng?"
+    },
+    {
+        "id": "0034-0027-0003_aug1",
+        "is_answerable": true,
+        "answer": "Zopyrion nhận ra rằng ông cần phải hành động, không thể ngồi yên khi nhà vua đang chiến đấu ở nơi xa",
+        "GES": "S4",
+        "OES": [
+            "S3",
+            "S4"
+        ],
+        "context": "S1: Trong khi vua Alexandros Đại Đế đang chinh chiến chống lại Đế quốc Ba Tư, Zopyrion giữ chức Tổng đốc quân sự vùng Thrace. S2: Ông huy động một đội quân tinh nhuệ, có thể gồm khoảng 30.000 chiến binh, để tấn công người Scythia. S3: Zopyrion nhận ra rằng ông cần phải hành động, không thể ngồi yên khi nhà vua đang chiến đấu ở nơi xa. S4: Ông tiến hành vây hãm Olbia nhưng không thành công, và do thời tiết xấu, quân Macedonia bị đánh bại còn Zopyrion thì tử trận. S5: Trong khi đó, từ Babylon, Alexandros tiến đến Susa, một trong những kinh đô của đế quốc Achaemenes, và chiếm được ngân khố Ba Tư. S6: Sau đó ông gửi quân đến Persepolis qua Đại lộ Hoàng gia, chiếm được Cổng Ba Tư (Persian Gate) ở vùng nay là dãy núi Zagros, rồi tiến đánh Persepolis trước khi kho báu bị cướp phá. S7: Alexandros ra lệnh cho quân đội cướp phá thành phố. S8: Một đám cháy lớn bùng lên tại cung điện phía Đông của Hoàng đế Xerxes I và lan ra toàn thành phố. S9: Theo Cleitarchus, Alexandros đã ra lệnh đốt Persepolis do bị một kỹ nữ xinh đẹp tên Thais người Athena xúi giục. S10: Nhiều nhà văn sau này tin vào câu chuyện này và tiếp tục kể lại. S11: Một số tài liệu khác cũng nói về việc các thư viện chứa \"tất cả Avesta và Zand\" bị thiêu hủy, nhưng nhiều học giả nghi ngờ vì Avesta chủ yếu được truyền miệng qua nhiều thế kỷ.",
+        "question": "Vì sao Zopyrion tiến hành vây hãm Olbia?"
+    },
+    {
+        "id": "0034-0027-0003_aug2",
+        "is_answerable": true,
+        "answer": "Zopyrion cho rằng mình cần phải làm điều gì đó, không thể đứng yên trong khi nhà vua chiến đấu ở xa",
+        "GES": "S4",
+        "OES": [
+            "S3",
+            "S4"
+        ],
+        "context": "S1: Trong lúc vua Alexandros Đại Đế đang tiến hành chiến tranh với Đế quốc Ba Tư, Zopyrion nắm giữ chức Tổng đốc quân sự tại Thrace. S2: Ông huy động một lực lượng tinh nhuệ, có thể khoảng 30.000 binh sĩ, để tấn công người Scythia. S3: Zopyrion cho rằng mình cần phải làm điều gì đó, không thể đứng yên trong khi nhà vua chiến đấu ở xa. S4: Ông bao vây Olbia nhưng thất bại, và do thời tiết xấu, quân Macedonia bị đánh bại còn Zopyrion thì thiệt mạng. S5: Trong khi đó, Alexandros từ Babylon tiến đến Susa, một trong những kinh đô của đế quốc Achaemenes, và chiếm được kho báu Ba Tư. S6: Sau đó ông điều quân đến Persepolis qua Đại lộ Hoàng gia, chiếm Cổng Ba Tư tại vùng nay là dãy núi Zagros, rồi tấn công Persepolis trước khi kho báu bị cướp phá. S7: Alexandros ra lệnh cướp phá thành phố. S8: Một đám cháy lớn bùng lên tại cung điện phía Đông của Xerxes I và lan ra toàn thành phố. S9: Theo Cleitarchus, Alexandros ra lệnh đốt Persepolis vì bị kỹ nữ Thais người Athena xúi giục. S10: Nhiều nhà văn sau này tin vào câu chuyện này và tiếp tục kể lại, dù một số học giả nghi ngờ tính xác thực.",
+        "question": "Nguyên nhân nào khiến Zopyrion vây hãm Olbia?"
+    },
+    {
+        "id": "0034-0036-0005_aug1",
+        "is_answerable": true,
+        "answer": "Điều này làm giảm sút đáng kể sự yêu mến của người Hy Lạp đối với vị vua trẻ",
+        "GES": "S3",
+        "OES": [
+            "S3",
+            "S4"
+        ],
+        "context": "S1: Trong giai đoạn này, Alexandros Đại Đế đã đưa vào triều đình của mình một số trang phục và phong tục Ba Tư, đáng chú ý là phong tục proskynesis, một hình thức hôn tay để thể hiện sự kính trọng đối với người có địa vị cao hơn. S2: Tuy nhiên, phong tục này không được người Hy Lạp chấp nhận. S3: Người Hy Lạp cho rằng hành động này chỉ dành cho các vị thần và tin rằng Alexandros đang tự thần thánh hóa bản thân bằng cách yêu cầu thực hiện nghi lễ đó. S4: Điều này làm giảm sút đáng kể sự yêu mến của người Hy Lạp đối với vị vua trẻ. S5: Trong thời gian này cũng xảy ra một âm mưu ám sát ông nhưng bị phát hiện, và viên sĩ quan Macedonia Philotas bị xử tử vì không báo cáo kịp thời. S6: Cha của ông, Parmenion, cũng bị ám sát theo lệnh Alexandros vì nhà vua lo ngại ông sẽ trả thù. S7: Sau đó còn nhiều vụ xét xử về tội phản nghịch và nhiều người Macedonia bị xử tử. S8: Trong một lần say rượu tại Maracanda, Alexandros đã giết Clitus Đen, người từng cứu mạng ông tại Granicus. S9: Sau đó, một âm mưu ám sát khác bị phát hiện, và sử gia Callisthenes bị buộc tội liên quan.",
+        "question": "Vì sao các vụ mưu sát Alexandros xảy ra?"
+    },
+    {
+        "id": "0034-0036-0005_aug2",
+        "is_answerable": true,
+        "answer": "Điều này khiến sự yêu quý của người Hy Lạp đối với vị vua trẻ giảm sút đáng kể",
+        "GES": "S3",
+        "OES": [
+            "S3",
+            "S4"
+        ],
+        "context": "S1: Trong thời gian này, Alexandros Đại Đế đã đưa vào triều đình nhiều trang phục và phong tục Ba Tư, đặc biệt là nghi thức proskynesis, một hình thức hôn tay để bày tỏ sự kính trọng đối với người có địa vị cao hơn. S2: Tuy nhiên, phong tục này không được người Hy Lạp chấp nhận. S3: Họ cho rằng hành động này chỉ dành cho thần linh và tin rằng Alexandros đang tự thần thánh hóa bản thân bằng cách yêu cầu nghi thức đó. S4: Điều này khiến sự yêu quý của người Hy Lạp đối với vị vua trẻ giảm sút đáng kể. S5: Trong thời gian này cũng xảy ra một âm mưu ám sát ông nhưng bị phát hiện, và sĩ quan Macedonia Philotas bị xử tử vì không báo cáo kịp thời. S6: Cha ông là Parmenion cũng bị ám sát theo lệnh Alexandros do nhà vua lo sợ bị trả thù. S7: Sau đó tiếp tục có nhiều vụ xét xử về tội phản nghịch và nhiều người Macedonia bị xử tử. S8: Trong một cuộc cãi vã khi say rượu tại Maracanda, Alexandros đã giết Clitus Đen, người từng cứu mạng ông tại Granicus. S9: Sau đó, một âm mưu ám sát khác bị phát hiện và sử gia Callisthenes bị cho là có liên quan.",
+        "question": "Nguyên nhân nào dẫn đến các vụ mưu sát Alexandros?"
+    },
+    {
+        "id": "0035-0004-0009_aug1",
+        "is_answerable": true,
+        "answer": "họ phải bỏ thêm công sức mà không được đền bù, đồng thời cho rằng điều đó làm giảm uy tín học thuật của trường",
+        "GES": "S7",
+        "OES": [
+            "S7",
+            "S8"
+        ],
+        "context": "S1: Trong thập niên 1890, do lo ngại nguồn lực lớn của mình sẽ gây bất lợi cho các trường nhỏ hơn vì thu hút hết sinh viên giỏi, Viện Đại học Chicago đã liên kết với một số trường trong khu vực như Đại học Des Moines, Đại học Kalamazoo, Đại học Butler và Đại học Stetson. S2: Theo thỏa thuận, các trường này phải cung cấp các khóa học tương đương với Viện Đại học Chicago, thông báo trước về việc bổ nhiệm hoặc sa thải giảng viên, không được tuyển giảng viên nếu chưa được chấp thuận và phải gửi bài thi để được góp ý. S3: Viện Đại học Chicago đồng ý cấp bằng cho sinh viên đủ điều kiện và hỗ trợ tài liệu, thiết bị, giảng viên biệt phái. S4: Sinh viên và giảng viên được miễn học phí và được công nhận tín chỉ khi học tập giữa các trường. S5: Tuy nhiên, một số giáo sư tại Viện Đại học Chicago không ủng hộ chương trình này vì họ phải bỏ thêm công sức mà không được đền bù, đồng thời cho rằng điều đó làm giảm uy tín học thuật của trường. S6: Chương trình này kết thúc vào năm 1910.",
+        "question": "Vì sao chương trình liên kết kết thúc vào năm 1910?"
+    },
+    {
+        "id": "0035-0004-0009_aug2",
+        "is_answerable": true,
+        "answer": "họ phải làm thêm mà không được trả công và cho rằng điều này làm giảm uy tín học thuật của trường",
+        "GES": "S7",
+        "OES": [
+            "S7",
+            "S8"
+        ],
+        "context": "S1: Trong những năm 1890, vì lo ngại nguồn lực lớn của mình có thể gây ảnh hưởng tiêu cực đến các trường nhỏ hơn do thu hút sinh viên giỏi, Viện Đại học Chicago đã thiết lập liên kết với một số trường trong khu vực như Đại học Des Moines, Đại học Kalamazoo, Đại học Butler và Đại học Stetson. S2: Theo thỏa thuận, các trường phải cung cấp chương trình học tương đương, báo trước về việc tuyển dụng hoặc sa thải giảng viên, không được tuyển giảng viên nếu chưa có sự chấp thuận và phải gửi bài thi để nhận góp ý. S3: Viện Đại học Chicago đồng ý cấp bằng, hỗ trợ tài liệu, thiết bị và giảng viên biệt phái. S4: Sinh viên và giảng viên được hưởng quyền miễn học phí và công nhận tín chỉ khi học tập giữa các trường. S5: Tuy nhiên, một số giáo sư tại Viện Đại học Chicago phản đối chương trình vì họ phải làm thêm mà không được trả công và cho rằng điều này làm giảm uy tín học thuật của trường. S6: Chương trình kết thúc vào năm 1910.",
+        "question": "Nguyên nhân nào khiến chương trình liên kết chấm dứt vào năm 1910?"
+    },
+    {
+        "id": "0039-0018-0005_aug1",
+        "is_answerable": true,
+        "answer": "lực lượng quân đội cách mạng thiếu tổ chức và không đủ năng lực để thực hiện chiến dịch quân sự này",
+        "GES": "S3",
+        "OES": [
+            "S3",
+            "S4"
+        ],
+        "context": "S1: Ngày 20 tháng 4 năm 1792, Nghị viện Lập pháp (được thành lập từ ngày 1 tháng 10 năm 1791 đến tháng 9 năm 1792 trong cuộc Cách mạng Pháp, giữ vai trò lập pháp trong giai đoạn chuyển tiếp từ Quốc hội Lập hiến sang Quốc hội Pháp), với sự ủng hộ của Louis, đã biểu quyết tuyên chiến với Đế quốc La Mã Thần thánh sau khi bộ trưởng ngoại giao Charles François Dumouriez trình bày một danh sách dài các bất bình. S2: Dumouriez ngay lập tức chuẩn bị kế hoạch chiếm đóng Hà Lan thuộc Áo, tin rằng người dân tại đó sẽ nổi dậy chống lại sự cai trị của Áo. S3: Tuy nhiên, lực lượng quân đội cách mạng thiếu tổ chức và không đủ năng lực để thực hiện chiến dịch quân sự này. S4: Các cuộc đào ngũ tập thể đã xảy ra ngay khi tiếng súng đầu tiên vang lên.",
+        "question": "Vì sao các cuộc đào ngũ tập thể xảy ra?"
+    },
+    {
+        "id": "0039-0018-0005_aug2",
+        "is_answerable": true,
+        "answer": "quân đội cách mạng thiếu tổ chức và không đủ sức thực hiện chiến dịch này",
+        "GES": "S3",
+        "OES": [
+            "S3",
+            "S4"
+        ],
+        "context": "S1: Ngày 20 tháng 4 năm 1792, Nghị viện Lập pháp (tồn tại từ ngày 1 tháng 10 năm 1791 đến tháng 9 năm 1792 trong thời kỳ Cách mạng Pháp, đảm nhiệm vai trò lập pháp trong giai đoạn chuyển tiếp từ Quốc hội Lập hiến sang Quốc hội Pháp), với sự ủng hộ của Louis, đã bỏ phiếu tuyên chiến với Đế quốc La Mã Thần thánh sau khi bộ trưởng ngoại giao Charles François Dumouriez trình lên một danh sách dài các bất mãn. S2: Dumouriez lập tức lên kế hoạch chiếm Hà Lan thuộc Áo, tin rằng người dân tại đây sẽ nổi dậy chống lại sự cai trị của Áo. S3: Tuy nhiên, quân đội cách mạng thiếu tổ chức và không đủ sức thực hiện chiến dịch này. S4: Các cuộc đào ngũ hàng loạt đã diễn ra ngay khi tiếng súng vừa nổ ra.",
+        "question": "Nguyên nhân nào dẫn đến các cuộc đào ngũ hàng loạt?"
+    },
+    {
+        "id": "0041-0002-0004_aug1",
+        "is_answerable": true,
+        "answer": "Ông cũng thực hiện thí nghiệm bắn thorium và uranium bằng neutron chậm và thu được các nguyên tố hóa học mới",
+        "GES": "S8",
+        "OES": [
+            "S8",
+            "S9"
+        ],
+        "context": "S1: Đóng góp lớn đầu tiên của Fermi nằm trong lĩnh vực cơ học thống kê. S2: Sau khi Wolfgang Pauli đưa ra nguyên lý loại trừ vào năm 1925, Fermi đã viết một bài báo áp dụng nguyên lý này cho chất khí lý tưởng, mở ra một lý thuyết thống kê mới được gọi là thống kê Fermi–Dirac. S3: Các hạt tuân theo nguyên lý loại trừ được gọi là fermion, trong khi các hạt khác thuộc nhóm boson. S4: Pauli cũng đề xuất giả thuyết về sự tồn tại của một hạt trung hòa điện chưa quan sát được, phát ra cùng với electron trong phân rã beta nhằm bảo toàn năng lượng. S5: Fermi nhanh chóng phát triển ý tưởng này thành một mô hình mới với sự tham gia của hạt mà ông đặt tên là neutrino. S6: Lý thuyết này sau đó trở thành cơ sở cho thuyết tương tác yếu. S7: Thông qua các thí nghiệm về phóng xạ cảm ứng với neutron, Fermi phát hiện ra rằng neutron chậm dễ bị bắt hơn so với neutron nhanh. S8: Ông cũng thực hiện thí nghiệm bắn thorium và uranium bằng neutron chậm và thu được các nguyên tố hóa học mới. S9: Chính nhờ phát hiện này, ông đã được trao giải Nobel Vật lý.",
+        "question": "Vì sao Fermi được trao giải Nobel Vật lý?"
+    },
+    {
+        "id": "0041-0002-0004_aug2",
+        "is_answerable": true,
+        "answer": "Ông tiến hành bắn thorium và uranium bằng neutron chậm và thu được các nguyên tố hóa học mới",
+        "GES": "S8",
+        "OES": [
+            "S8",
+            "S9"
+        ],
+        "context": "S1: Đóng góp đầu tiên quan trọng của Fermi thuộc lĩnh vực cơ học thống kê. S2: Sau khi Wolfgang Pauli đưa ra nguyên lý loại trừ năm 1925, Fermi đã áp dụng nguyên lý này vào chất khí lý tưởng và xây dựng nên lý thuyết thống kê mới gọi là thống kê Fermi–Dirac. S3: Những hạt tuân theo nguyên lý này được gọi là fermion, còn những hạt khác thuộc nhóm boson. S4: Pauli cũng đưa ra giả thuyết về một hạt trung hòa điện chưa được quan sát, phát ra cùng electron trong phân rã beta để bảo toàn năng lượng. S5: Fermi nhanh chóng phát triển mô hình với hạt này và đặt tên là neutrino. S6: Lý thuyết của ông sau đó góp phần vào thuyết tương tác yếu. S7: Qua các thí nghiệm về neutron, ông phát hiện neutron chậm dễ bị bắt hơn neutron nhanh. S8: Ông tiến hành bắn thorium và uranium bằng neutron chậm và thu được các nguyên tố hóa học mới, nhờ đó ông nhận được giải Nobel Vật lý.",
+        "question": "Nguyên nhân nào khiến Fermi nhận được giải Nobel Vật lý?"
+    },
+    {
+        "id": "0045-0008-0004_aug1",
+        "is_answerable": true,
+        "answer": "Ikhwan dần thất vọng với các chính sách đối nội của Ibn Saud",
+        "GES": "S3",
+        "OES": [
+            "S3",
+            "S4"
+        ],
+        "context": "S1: Sau khi chinh phục Hejaz, giới lãnh đạo Ikhwan hướng mục tiêu mở rộng lãnh thổ Wahhabi sang các vùng bảo hộ của Anh như Ngoại Jordan, Iraq và Kuwait, và bắt đầu tấn công các khu vực này. S2: Tuy nhiên, Ibn Saud phản đối vì nhận thấy nguy cơ xảy ra xung đột trực tiếp với Anh. S3: Trong khi đó, Ikhwan dần thất vọng với các chính sách đối nội của Ibn Saud, vốn ủng hộ hiện đại hóa và gia tăng số lượng người ngoại quốc phi Hồi giáo trong nước. S4: Do vậy, họ quay sang chống lại Ibn Saud và sau hai năm giao tranh, họ bị đánh bại trong trận Sabilla năm 1929. S5: Đến năm 1932, hai vương quốc Hejaz và Nejd hợp nhất thành Vương quốc Ả Rập Xê Út.",
+        "question": "Vì sao Ikhwan chống lại Ibn Saud?"
+    },
+    {
+        "id": "0045-0008-0004_aug2",
+        "is_answerable": true,
+        "answer": "Ikhwan ngày càng vỡ mộng với các chính sách đối nội của Ibn Saud",
+        "GES": "S3",
+        "OES": [
+            "S3",
+            "S4"
+        ],
+        "context": "S1: Sau khi chinh phục Hejaz, lãnh đạo Ikhwan chuyển sang mục tiêu mở rộng lãnh thổ Wahhabi đến các vùng bảo hộ của Anh như Ngoại Jordan, Iraq và Kuwait, và tiến hành tấn công các khu vực này. S2: Tuy nhiên, Ibn Saud phản đối vì nhận ra nguy cơ xung đột trực tiếp với Anh. S3: Trong khi đó, Ikhwan ngày càng vỡ mộng với các chính sách đối nội của Ibn Saud, khi ông ủng hộ hiện đại hóa và tăng số lượng người ngoại quốc không theo Hồi giáo. S4: Vì vậy, họ quay sang chống lại Ibn Saud và sau hai năm chiến đấu, họ bị đánh bại tại trận Sabilla năm 1929. S5: Năm 1932, hai vương quốc Hejaz và Nejd được hợp nhất thành Vương quốc Ả Rập Xê Út.",
+        "question": "Nguyên nhân nào khiến Ikhwan quay sang chống lại Ibn Saud?"
+    },
+    {
+        "id": "0048-0006-0001_aug1",
+        "is_answerable": true,
+        "answer": "Các hệ thống nhúng thường được tích hợp trong các thiết bị được kỳ vọng hoạt động liên tục trong nhiều năm mà không xảy ra lỗi, hoặc có khả năng tự phục hồi khi gặp sự cố",
+        "GES": "S1",
+        "OES": [
+            "S1",
+            "S2"
+        ],
+        "context": "S1: Các hệ thống nhúng thường được tích hợp trong các thiết bị được kỳ vọng hoạt động liên tục trong nhiều năm mà không xảy ra lỗi, hoặc có khả năng tự phục hồi khi gặp sự cố. S2: Vì vậy, phần mềm cho hệ thống nhúng được phát triển và kiểm thử cẩn thận hơn so với phần mềm trên máy tính cá nhân. S3: Ngoài ra, các thiết bị rời không đáng tin cậy như ổ đĩa, công tắc hoặc nút bấm thường bị hạn chế sử dụng. S4: Việc phục hồi hệ thống khi xảy ra lỗi có thể thực hiện bằng các kỹ thuật như watchdog timer, trong đó nếu phần mềm không nhận được tín hiệu định kỳ thì hệ thống sẽ tự động khởi động lại.",
+        "question": "Vì sao phần mềm hệ thống nhúng cần được phát triển cẩn thận hơn?"
+    },
+    {
+        "id": "0048-0006-0001_aug2",
+        "is_answerable": true,
+        "answer": "Các hệ thống nhúng thường nằm trong những thiết bị được mong đợi vận hành liên tục trong nhiều năm mà không gặp lỗi, hoặc có thể tự khôi phục khi xảy ra sự cố",
+        "GES": "S1",
+        "OES": [
+            "S1",
+            "S2"
+        ],
+        "context": "S1: Các hệ thống nhúng thường nằm trong những thiết bị được mong đợi vận hành liên tục trong nhiều năm mà không gặp lỗi, hoặc có thể tự khôi phục khi xảy ra sự cố. S2: Do đó, phần mềm hệ thống nhúng được phát triển và kiểm thử kỹ lưỡng hơn so với phần mềm trên máy tính cá nhân. S3: Ngoài ra, các thiết bị rời không đáng tin cậy như ổ đĩa, công tắc hay nút bấm thường bị hạn chế sử dụng. S4: Việc khôi phục hệ thống khi có lỗi có thể được thực hiện bằng các kỹ thuật như watchdog timer, khi phần mềm không nhận được tín hiệu định kỳ thì hệ thống sẽ tự động khởi động lại.",
+        "question": "Nguyên nhân nào khiến phần mềm hệ thống nhúng phải được kiểm thử kỹ lưỡng hơn?"
+    },
+    {
+        "id": "0053-0020-0001_aug1",
+        "is_answerable": true,
+        "answer": "Làn da của Jackson có màu nâu trung bình trong suốt thời thơ ấu, nhưng từ giữa những năm 1980, da của ông bắt đầu trở nên sáng màu hơn",
+        "GES": "S1",
+        "OES": [
+            "S1",
+            "S2"
+        ],
+        "context": "S1: Làn da của Jackson có màu nâu trung bình trong suốt thời thơ ấu, nhưng từ giữa những năm 1980, da của ông bắt đầu trở nên sáng màu hơn. S2: Sự thay đổi này đã gây ra nhiều nghi ngờ trong công chúng, trong đó có tin đồn rằng ông tẩy trắng da. S3: Theo tiểu sử của J. Randy Taraborrelli, vào năm 1984, Jackson được chẩn đoán mắc bệnh bạch biến và lupus, khiến màu da của ông dần trở nên trắng hơn và nhạy cảm với ánh sáng Mặt trời. S4: Việc điều trị càng làm da ông sáng hơn, và việc sử dụng trang điểm để che các vùng da không đều trên khuôn mặt khiến ông trông rất trắng. S5: Jackson khẳng định ông chỉ phẫu thuật nâng mũi hai lần và không có chỉnh sửa nào khác trên khuôn mặt. S6: Ông giảm cân đáng kể vào đầu những năm 1980 do thay đổi chế độ ăn và mong muốn có \"thân hình của vũ công\". S7: Nhiều nhân chứng cho biết Jackson thường xuyên bị chóng mặt và biếng ăn. S8: Việc giảm cân sau này trở thành một vấn đề lặp lại trong cuộc đời ông.",
+        "question": "Vì sao công chúng cho rằng Jackson đã tẩy trắng da?"
+    },
+    {
+        "id": "0053-0020-0001_aug2",
+        "is_answerable": true,
+        "answer": "Làn da của Jackson vốn có màu nâu trung bình trong thời thơ ấu, nhưng bắt đầu từ giữa thập niên 1980 thì trở nên sáng hơn rõ rệt",
+        "GES": "S1",
+        "OES": [
+            "S1",
+            "S2"
+        ],
+        "context": "S1: Làn da của Jackson vốn có màu nâu trung bình trong thời thơ ấu, nhưng bắt đầu từ giữa thập niên 1980 thì trở nên sáng hơn rõ rệt. S2: Sự thay đổi này khiến công chúng hoài nghi, trong đó xuất hiện tin đồn rằng ông đang tẩy trắng da. S3: Theo tiểu sử của J. Randy Taraborrelli, vào năm 1984, Jackson được chẩn đoán mắc bệnh bạch biến và lupus, khiến màu da dần chuyển trắng và trở nên nhạy cảm với ánh sáng Mặt trời. S4: Quá trình điều trị càng khiến da ông nhạt màu hơn, và việc dùng trang điểm để che các vùng da không đều trên khuôn mặt khiến ông trông rất trắng. S5: Jackson khẳng định ông chỉ phẫu thuật mũi hai lần và không có thay đổi nào khác trên khuôn mặt. S6: Ông giảm cân mạnh vào đầu những năm 1980 do thay đổi chế độ ăn và mong muốn có \"thân hình của vũ công\". S7: Nhiều nhân chứng cho biết ông thường xuyên bị hoa mắt và biếng ăn. S8: Việc giảm cân sau đó trở thành một vấn đề lặp lại trong cuộc đời ông.",
+        "question": "Nguyên nhân nào khiến nhiều người cho rằng Jackson đã tẩy trắng da?"
+    },
+    {
+        "id": "0054-0005-0008_aug1",
+        "is_answerable": true,
+        "answer": "do các vấn đề kinh tế hoặc sự thất vọng với các điều kiện chính trị và xung đột giữa người Ả Rập và người Do Thái",
+        "GES": "S2",
+        "OES": [
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Một số người nhập cư từ các cộng đồng khác cũng đã di cư đến, bao gồm người Do Thái Ấn Độ và các nhóm sắc tộc Do Thái khác, cũng như con cháu của những người Do Thái Ashkenazi sống sót sau thảm họa Holocaust, những người này định cư tại các quốc gia như Hoa Kỳ, Argentina, Úc, Chile và Nam Phi. S2: Một số người Do Thái đã rời Israel để đến sống ở nơi khác do các vấn đề kinh tế hoặc sự thất vọng với các điều kiện chính trị và xung đột giữa người Ả Rập và người Do Thái. S3: Những người Do Thái Israel di cư ra khỏi quốc gia Israel được gọi là yordim.",
+        "question": "Vì sao xuất hiện những người yordim?"
+    },
+    {
+        "id": "0054-0005-0008_aug2",
+        "is_answerable": true,
+        "answer": "vì những vấn đề kinh tế hoặc sự vỡ mộng với các điều kiện chính trị và xung đột giữa người Ả Rập và người Do Thái",
+        "GES": "S2",
+        "OES": [
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Một số người nhập cư từ các cộng đồng khác cũng đã di chuyển đến, bao gồm người Do Thái Ấn Độ và các nhóm Do Thái khác, cũng như con cháu của những người Do Thái Ashkenazi sống sót sau Holocaust, họ định cư tại các nước như Hoa Kỳ, Argentina, Úc, Chile và Nam Phi. S2: Một số người Do Thái rời Israel để sinh sống ở nơi khác vì những vấn đề kinh tế hoặc sự vỡ mộng với các điều kiện chính trị và xung đột giữa người Ả Rập và người Do Thái. S3: Những người Do Thái Israel di cư khỏi Israel được gọi là yordim.",
+        "question": "Nguyên nhân nào dẫn đến sự xuất hiện của những người yordim?"
+    },
+    {
+        "id": "0055-0037-0001_aug1",
+        "is_answerable": true,
+        "answer": "Năm 1755, Anh đã bắt giữ 300 tàu buôn của Pháp",
+        "GES": "S2",
+        "OES": [
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Tiếp theo là Chiến tranh Pháp - Ấn Độ (không tuyên chiến), người Anh coi các thuộc địa của Pháp là kẻ thù. S2: Năm 1755, Anh đã bắt giữ 300 tàu buôn của Pháp. S3: Vào tháng 1 năm 1756, Louis gửi tối hậu thư tới Luân Đôn về sự việc này, nhưng chính phủ Anh đã bác bỏ. S4: Vài tháng sau, vào ngày 16 tháng 1 năm 1756, Friedrich Đại đế của Phổ ký Hiệp ước Westminster, liên minh với Anh. S5: Louis lập tức đáp lại vào ngày 1 tháng 5 năm 1756 bằng việc ký hiệp ước phòng thủ với Áo, được gọi là Hiệp ước Versailles. S6: Điều này khiến triều đình Pháp bất ngờ vì Pháp và Áo vốn là kẻ thù truyền kiếp suốt 200 năm.",
+        "question": "Vì sao vua Pháp gửi tối hậu thư cho Luân Đôn vào năm 1756?"
+    },
+    {
+        "id": "0055-0037-0001_aug2",
+        "is_answerable": true,
+        "answer": "Năm 1755, Anh đã bắt giữ 300 tàu buôn của Pháp",
+        "GES": "S2",
+        "OES": [
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Tiếp đó là Chiến tranh Pháp - Ấn Độ (không tuyên chiến), trong đó người Anh xem các thuộc địa Pháp là đối thủ. S2: Năm 1755, Anh đã bắt giữ 300 tàu buôn của Pháp. S3: Tháng 1 năm 1756, Louis gửi một tối hậu thư tới Luân Đôn về sự việc này nhưng bị chính phủ Anh từ chối. S4: Vài tháng sau, vào ngày 16 tháng 1 năm 1756, Friedrich Đại đế của Phổ ký Hiệp ước Westminster và liên minh với Anh. S5: Louis lập tức phản ứng vào ngày 1 tháng 5 năm 1756 bằng cách ký hiệp ước phòng thủ với Áo, gọi là Hiệp ước Versailles. S6: Điều này khiến triều đình Pháp bất ngờ vì Pháp và Áo đã là kẻ thù suốt 200 năm.",
+        "question": "Nguyên nhân nào khiến vua Pháp phải gửi tối hậu thư tới Luân Đôn?"
+    },
+    {
+        "id": "0055-0047-0001_aug1",
+        "is_answerable": true,
+        "answer": "Nghị viện Franche-Comté tại Besançon từ chối thu thuế vingtieme do nhà vua ban hành để tài trợ cho chiến tranh, và tuyên bố rằng chỉ có Nghị viện mới có quyền áp thuế",
+        "GES": "S2",
+        "OES": [
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Dưới thời Choiseul, nhiều Nghị viện địa phương vẫn tuyên thệ trung thành với vương quyền nhưng từ chối thực hiện các yêu cầu của chính quyền hoặc các loại thuế mới. S2: Nghị viện Franche-Comté tại Besançon từ chối thu thuế vingtieme do nhà vua ban hành để tài trợ cho chiến tranh, và tuyên bố rằng chỉ có Nghị viện mới có quyền áp thuế. S3: Triều đình lập tức cách chức Chủ tịch Nghị viện và áp dụng biện pháp quản thúc tại gia đối với họ. S4: Nghị viện Normandy ủng hộ Nghị viện Besançon bằng cách công bố những văn bản mang tính châm biếm nhà vua vào ngày 5 tháng 7 năm 1760, tuyên bố rằng Nghị viện đại diện cho tất cả các giai cấp. S5: Nhà vua phản ứng mạnh mẽ và bác bỏ các khiếu nại này, cho rằng chúng chứa đựng những nguyên tắc sai lầm và đi ngược lại thẩm quyền của ông.",
+        "question": "Vì sao Chủ tịch Nghị viện Franche-Comté bị tước chức?"
+    },
+    {
+        "id": "0055-0047-0001_aug2",
+        "is_answerable": true,
+        "answer": "Nghị viện Franche-Comté ở Besançon đã từ chối thu thuế vingtieme do nhà vua ban hành để tài trợ cho chiến tranh, đồng thời tuyên bố rằng chỉ có Nghị viện mới có quyền áp thuế",
+        "GES": "S2",
+        "OES": [
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Dưới thời Choiseul, nhiều Nghị viện địa phương vẫn trung thành với vương quyền nhưng không tuân theo các yêu cầu của chính quyền hoặc các loại thuế mới. S2: Nghị viện Franche-Comté ở Besançon đã từ chối thu thuế vingtieme do nhà vua ban hành để tài trợ cho chiến tranh, đồng thời tuyên bố rằng chỉ có Nghị viện mới có quyền áp thuế. S3: Triều đình ngay lập tức cách chức Chủ tịch Nghị viện và áp dụng biện pháp quản thúc tại gia. S4: Nghị viện Normandy đã ủng hộ Nghị viện Besançon bằng cách công bố các văn bản mang tính châm biếm nhà vua vào ngày 5 tháng 7 năm 1760, cho rằng Nghị viện đại diện cho tất cả các giai cấp. S5: Nhà vua phản ứng gay gắt và bác bỏ các khiếu nại này.",
+        "question": "Nguyên nhân nào dẫn đến việc Chủ tịch Nghị viện Franche-Comté bị cách chức?"
+    },
+    {
+        "id": "0055-0048-0002_aug1",
+        "is_answerable": true,
+        "answer": "Étienne de Silhouette, đã áp dụng các loại thuế mới nhắm vào tầng lớp giàu có; bao gồm thuế ngựa, xe, lụa, tranh vẽ, cà phê và các mặt hàng xa xỉ khác",
+        "GES": "S2",
+        "OES": [
+            "S1",
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Cuộc chiến kéo dài đã làm cạn kiệt Ngân khố; Pháp không chỉ phải duy trì quân đội của mình mà còn phải tài trợ cho các đồng minh; năm 1759 Pháp chi 19 triệu livres cho các đồng minh, khi Choiseul nắm quyền thì giảm xuống còn 1/3 vào năm 1761. S2: Thượng thư Tài chính mới, Étienne de Silhouette, đã áp dụng các loại thuế mới nhắm vào tầng lớp giàu có; bao gồm thuế ngựa, xe, lụa, tranh vẽ, cà phê và các mặt hàng xa xỉ khác. S3: Các loại thuế này khiến tầng lớp giàu có bất mãn; Silhouette bị cách chức sau 8 tháng. S4: Nhà vua tuyên bố rằng ông đã đưa tài sản của mình vào ngân khố, làm nó tan chảy và biến thành tiền.",
+        "question": "Vì sao tầng lớp giàu có không ủng hộ Thượng thư Tài chính mới của Pháp?"
+    },
+    {
+        "id": "0055-0048-0002_aug2",
+        "is_answerable": true,
+        "answer": "Étienne de Silhouette, đã áp đặt các loại thuế mới nhằm vào tầng lớp giàu có; như thuế ngựa, xe, lụa, tranh vẽ, cà phê và những hàng hóa xa xỉ khác",
+        "GES": "S2",
+        "OES": [
+            "S1",
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Cuộc chiến tranh kéo dài khiến Ngân khố bị cạn kiệt; Pháp không chỉ phải lo cho quân đội của mình mà còn phải tài trợ cho các đồng minh; vào năm 1759 Pháp chi 19 triệu livres cho các đồng minh, và khi Choiseul lên nắm quyền thì con số này giảm xuống 1/3 vào năm 1761. S2: Thượng thư Bộ Tài chính mới, Étienne de Silhouette, đã áp đặt các loại thuế mới nhằm vào tầng lớp giàu có; như thuế ngựa, xe, lụa, tranh vẽ, cà phê và những hàng hóa xa xỉ khác. S3: Những loại thuế này khiến tầng lớp giàu có bất mãn; Silhouette bị sa thải sau 8 tháng. S4: Nhà vua tuyên bố rằng ông đã đưa tài sản của mình vào Ngân khố, làm nó tan chảy và biến thành tiền.",
+        "question": "Nguyên nhân nào khiến tầng lớp giàu có phản đối vị Thượng thư Tài chính mới?"
+    },
+    {
+        "id": "0056-0048-0001_aug1",
+        "is_answerable": true,
+        "answer": "Ukraina hưởng lợi đáng kể từ các chính sách nhấn mạnh vào giáo dục thể chất trong thời kỳ Liên Xô",
+        "GES": "S1",
+        "OES": [
+            "S1",
+            "S2"
+        ],
+        "context": "S1: Ukraina hưởng lợi đáng kể từ các chính sách nhấn mạnh vào giáo dục thể chất trong thời kỳ Liên Xô. S2: Những chính sách này đã giúp Ukraina có hàng trăm sân vận động, bể bơi, phòng tập thể dục và nhiều cơ sở thể thao khác. S3: Môn thể thao phổ biến nhất là bóng đá. S4: Giải đấu chuyên nghiệp hàng đầu là Vyscha Liha, còn gọi là Ukrainian Premier League. S5: Hai đội thành công nhất là FC Dynamo Kyiv và FC Shakhtar Donetsk. S6: Dù Shakhtar là đương kim vô địch, Dynamo Kyiv có lịch sử lâu đời hơn với nhiều danh hiệu lớn.",
+        "question": "Tại sao Ukraina lại có hàng trăm sân vận động?"
+    },
+    {
+        "id": "0056-0048-0001_aug2",
+        "is_answerable": true,
+        "answer": "Ukraina đã được hưởng lợi rất nhiều từ các chính sách tập trung vào giáo dục thể chất dưới thời Liên Xô",
+        "GES": "S1",
+        "OES": [
+            "S1",
+            "S2"
+        ],
+        "context": "S1: Ukraina đã được hưởng lợi rất nhiều từ các chính sách tập trung vào giáo dục thể chất dưới thời Liên Xô. S2: Chính những chính sách này đã giúp Ukraina sở hữu hàng trăm sân vận động, bể bơi, phòng tập thể dục và nhiều cơ sở thể thao khác. S3: Môn thể thao được ưa chuộng nhất là bóng đá. S4: Giải đấu chuyên nghiệp hàng đầu là Vyscha Liha, còn được gọi là Ukrainian Premier League. S5: Hai câu lạc bộ thành công nhất là FC Dynamo Kyiv và FC Shakhtar Donetsk.",
+        "question": "Nguyên nhân nào giúp Ukraina có được nhiều sân vận động như vậy?"
+    },
+    {
+        "id": "0057-0020-0005_aug1",
+        "is_answerable": true,
+        "answer": "áp đặt luật pháp nghiêm ngặt lên mọi tầng lớp và cải tổ hệ thống thuế",
+        "GES": "S5",
+        "OES": [
+            "S5",
+            "S6"
+        ],
+        "context": "S1: José I lên ngôi vào năm 1750 và do tin tưởng Sebastião de Melo, ông đã giao cho Melo nhiều quyền kiểm soát quốc gia. S2: Ấn tượng với thành công kinh tế của Anh, Melo đã thực hiện các chính sách tương tự tại Bồ Đào Nha. S3: Ông bãi bỏ chế độ nô lệ tại Bồ Đào Nha và các thuộc địa tại Ấn Độ; tái tổ chức quân đội và hải quân; cải tổ Đại học Coimbra và chấm dứt sự kỳ thị tôn giáo. S4: Cải cách lớn nhất của ông là về kinh tế và tài chính, khi ông áp đặt luật pháp nghiêm ngặt lên mọi tầng lớp và cải tổ hệ thống thuế. S5: Những cải cách này khiến ông trở thành đối thủ của tầng lớp thượng lưu.",
+        "question": "Tại sao Melo trở thành đối thủ của tầng lớp thượng lưu?"
+    },
+    {
+        "id": "0057-0020-0005_aug2",
+        "is_answerable": true,
+        "answer": "áp dụng luật nghiêm ngặt với mọi tầng lớp và xem xét lại hệ thống thuế quốc gia",
+        "GES": "S5",
+        "OES": [
+            "S5",
+            "S6"
+        ],
+        "context": "S1: José I kế vị vào năm 1750 và vì tin tưởng Sebastião de Melo, ông giao cho Melo nhiều quyền kiểm soát đất nước. S2: Sau khi ấn tượng với thành công kinh tế của Anh, Melo đã áp dụng các chính sách tương tự tại Bồ Đào Nha. S3: Ông bãi bỏ chế độ nô lệ trong nước và tại các thuộc địa ở Ấn Độ; tổ chức lại quân đội và hải quân; cải tổ Đại học Coimbra và chấm dứt sự phân biệt đối xử tôn giáo. S4: Cải cách quan trọng nhất của ông là trong lĩnh vực kinh tế và tài chính, khi ông áp dụng luật nghiêm ngặt với mọi tầng lớp và xem xét lại hệ thống thuế quốc gia. S5: Những cải cách này khiến ông trở thành đối thủ của tầng lớp thượng lưu.",
+        "question": "Vì sao Melo lại trở thành đối thủ của tầng lớp thượng lưu?"
+    },
+    {
+        "id": "0059-0003-0009_aug1",
+        "is_answerable": true,
+        "answer": "Ngày 3 tháng 7, hơn 500.000 người dân Petrograd đã xuống đường biểu tình đòi chuyển giao chính quyền cho Xô viết",
+        "GES": "S1",
+        "OES": [
+            "S1",
+            "S4"
+        ],
+        "context": "S1: Ngày 3 tháng 7, hơn 500.000 người dân Petrograd đã xuống đường biểu tình đòi chuyển giao chính quyền cho Xô viết, nhưng Chính phủ lâm thời từ chối và ra lệnh cho binh lính nổ súng vào đoàn biểu tình, khiến hơn 1000 người thiệt mạng và 2000 người bị thương. S2: Sau đó, Chính phủ lâm thời tiến hành đàn áp và bắt giữ các đảng viên Bolshevik. S3: Các nhà in bị phá hủy và báo chí bị cấm xuất bản. S4: Chính phủ ra lệnh truy nã Lenin để đưa ra xét xử, các đơn vị cách mạng bị tước vũ khí hoặc bị điều ra mặt trận.",
+        "question": "Vì sao Lenin bị truy nã để đưa ra tòa?"
+    },
+    {
+        "id": "0059-0003-0009_aug2",
+        "is_answerable": true,
+        "answer": "Ngày 3 tháng 7, hơn 500.000 người dân tại Petrograd đã xuống đường biểu tình yêu cầu chuyển giao chính quyền cho Xô viết",
+        "GES": "S1",
+        "OES": [
+            "S1",
+            "S4"
+        ],
+        "context": "S1: Ngày 3 tháng 7, hơn 500.000 người dân tại Petrograd đã xuống đường biểu tình yêu cầu chuyển giao chính quyền cho Xô viết, nhưng Chính phủ lâm thời đã từ chối và ra lệnh cho binh lính bắn vào đoàn biểu tình, làm hơn 1000 người chết và 2000 người bị thương. S2: Sau đó, Chính phủ lâm thời tiến hành đàn áp và bắt giữ các đảng viên Bolshevik. S3: Các nhà in bị phá hủy và báo chí bị cấm xuất bản. S4: Chính phủ ban lệnh truy nã Lenin để đưa ra xét xử, và các đơn vị cách mạng bị tước vũ khí hoặc điều ra mặt trận.",
+        "question": "Nguyên nhân nào dẫn đến việc Lenin bị truy nã?"
+    },
+    {
+        "id": "0059-0005-0008_aug1",
+        "is_answerable": true,
+        "answer": "Nhờ sự tuyên truyền và giải thích của những người Bolshevik và công nhân, các đơn vị quân đội của Kornilov đã kháng lệnh, từ chối tiến về thủ đô và bắt giữ các sĩ quan",
+        "GES": "S6",
+        "OES": [
+            "S6",
+            "S7"
+        ],
+        "context": "S1: Ngày 25 tháng 8, Kornilov tuyên bố thiết quân luật tại Petrograd, giải tán chính phủ Kerensky và lập nên chính phủ do ông ta đứng đầu. S2: Dưới sự lãnh đạo của Lenin, Đảng Bolshevik đã kêu gọi và tổ chức công nhân cùng nhân dân bảo vệ thủ đô Petrograd. S3: Công nhân đường sắt phá hoại ngầm các đoàn tàu chở quân của Kornilov. S4: Các đội Cận vệ đỏ – lực lượng vũ trang của công nhân – nhanh chóng được thành lập ở nhiều nơi. S5: Công nhân vũ trang canh gác bảo vệ các nhà máy và nhà ga. S6: Nhờ sự tuyên truyền và giải thích của những người Bolshevik và công nhân, các đơn vị quân đội của Kornilov đã kháng lệnh, từ chối tiến về thủ đô và bắt giữ các sĩ quan. S7: Tướng Kornilov bị bắt giam.",
+        "question": "Vì sao tướng Kornilov bị bắt giam?"
+    },
+    {
+        "id": "0059-0005-0008_aug2",
+        "is_answerable": true,
+        "answer": "Nhờ sự tuyên truyền giải thích của những người Bolshevik và công nhân, các đơn vị quân đội của Kornilov đã không tuân lệnh, từ chối tiến về thủ đô và bắt giữ các sĩ quan",
+        "GES": "S6",
+        "OES": [
+            "S6",
+            "S7"
+        ],
+        "context": "S1: Ngày 25 tháng 8, Kornilov tuyên bố áp đặt thiết quân luật ở Petrograd, giải tán chính phủ Kerensky và thành lập chính phủ do mình lãnh đạo. S2: Dưới sự chỉ đạo của Lenin, Đảng Bolshevik đã kêu gọi và tổ chức công nhân cùng nhân dân bảo vệ thủ đô Petrograd. S3: Công nhân đường sắt tiến hành phá hoại các đoàn tàu chở quân của Kornilov. S4: Các đội Cận vệ đỏ, lực lượng vũ trang của công nhân, nhanh chóng được thành lập tại nhiều nơi. S5: Công nhân có vũ trang bảo vệ các nhà máy và nhà ga xe lửa. S6: Nhờ sự tuyên truyền giải thích của những người Bolshevik và công nhân, các đơn vị quân đội của Kornilov đã không tuân lệnh, từ chối tiến về thủ đô và bắt giữ các sĩ quan. S7: Tướng Kornilov bị bắt giam.",
+        "question": "Nguyên nhân nào khiến tướng Kornilov bị bắt giam?"
+    },
+    {
+        "id": "0062-0007-0005_aug1",
+        "is_answerable": true,
+        "answer": "Kim Ngao quay thuyền trở lại để tránh mũi nhọn của đối phương",
+        "GES": "S5",
+        "OES": [
+            "S5",
+            "S6"
+        ],
+        "context": "S1: Đầu năm 1380, vua Chăm Pa đưa quân đánh vào Thanh Hóa và Nghệ An. S2: Tháng 3 năm đó, Lê Quý Ly được lệnh chỉ huy quân thủy, còn Đỗ Tử Bình chỉ huy quân bộ tiến vào Thanh Hóa để phòng thủ. S3: Quý Ly đưa quân đến sông Ngu (nay là sông Lạch Trường ở huyện Hoằng Hóa, Thanh Hóa), và ra lệnh cho binh sĩ đóng cọc gỗ giữa lòng sông. S4: Đến tháng 5 cùng năm, Quý Ly dẫn tướng Nguyễn Kim Ngao chỉ huy quân Thần Vũ và Đỗ Dã Kha chỉ huy quân Thị vệ ra giao chiến. S5: Kim Ngao quay thuyền trở lại để tránh mũi nhọn của đối phương. S6: Quý Ly chém Ngao để răn đe trước ba quân, rồi ra lệnh cho binh sĩ đánh trống tiến lên. S7: Vua Chiêm Chế Bồng Nga không chống cự được, phải rút chạy về phía nam. S8: Từ đó, Đỗ Tử Bình cáo ốm và không còn nắm binh quyền, chỉ còn Quý Ly giữ chức Nguyên Nhung hành Hải Tây đô thống chế.",
+        "question": "Tại sao Kim Ngao bị chém?"
+    },
+    {
+        "id": "0062-0007-0005_aug2",
+        "is_answerable": true,
+        "answer": "Kim Ngao quay thuyền lại để tránh mũi nhọn của giặc",
+        "GES": "S5",
+        "OES": [
+            "S5",
+            "S6"
+        ],
+        "context": "S1: Đầu năm 1380, vua Chăm Pa phát động quân tấn công vào Thanh Hóa và Nghệ An. S2: Tháng 3 năm đó, Lê Quý Ly được giao chỉ huy quân thủy, còn Đỗ Tử Bình chỉ huy quân bộ tiến vào Thanh Hóa để phòng thủ. S3: Quý Ly đưa quân tới sông Ngu (nay là sông Lạch Trường ở huyện Hoằng Hóa, Thanh Hóa), và ra lệnh cho binh sĩ đóng cọc gỗ giữa lòng sông. S4: Đến tháng 5 cùng năm, Quý Ly dẫn tướng Nguyễn Kim Ngao chỉ huy quân Thần Vũ và Đỗ Dã Kha chỉ huy quân Thị vệ ra giao chiến. S5: Kim Ngao quay thuyền lại để tránh mũi nhọn của giặc. S6: Quý Ly chém Ngao để thị uy trước ba quân, rồi ra lệnh cho binh sĩ đánh trống tiến lên. S7: Vua Chiêm Chế Bồng Nga không chống cự được và phải rút chạy về phía nam. S8: Từ đó, Đỗ Tử Bình cáo bệnh và không còn giữ binh quyền, chỉ còn Quý Ly giữ chức Nguyên Nhung hành Hải Tây đô thống chế.",
+        "question": "Vì sao Kim Ngao bị chém?"
+    },
+    {
+        "id": "0062-0009-0005_aug1",
+        "is_answerable": true,
+        "answer": "Trần Nghệ Tông sai tướng Mật Ôn đi đánh, nhưng bị quân Chiêm bắt",
+        "GES": "S4",
+        "OES": [
+            "S4",
+            "S5"
+        ],
+        "context": "S1: Sau khi giành thắng lợi trong các trận ở sông Ngu và cửa Thần Đầu, thế lực quân Đại Việt trở nên mạnh hơn nhiều. S2: Vì vậy, vào tháng 1 năm 1383, Trần Nghệ Tông ra lệnh cho Lê Quý Ly đem quân tiến vào đến Lại Bộ Nương Loan (thuộc huyện Kỳ Anh, Hà Tĩnh ngày nay), nhưng gặp bão làm hư hại nhiều thuyền chiến nên phải rút quân. S3: Đến tháng 6, Chế Bồng Nga cùng đại tướng La Khải dẫn quân theo đường núi ra đóng ở đất Quảng Oai (nay thuộc Ba Vì, Hà Nội). S4: Trần Nghệ Tông sai tướng Mật Ôn đi đánh, nhưng bị quân Chiêm bắt. S5: Nghệ Tông hoảng sợ và rời khỏi Thăng Long, dù người học trò Nguyễn Mộng Hoa cố ngăn cản. S6: Nguyễn Đa Phương ngày đêm chỉ huy quân sĩ dựng phòng tuyến bảo vệ kinh thành, đến tháng 12 thì quân Chiêm rút lui.",
+        "question": "Tại sao Nghệ Tông lại sợ hãi?"
+    },
+    {
+        "id": "0062-0009-0005_aug2",
+        "is_answerable": true,
+        "answer": "Trần Nghệ Tông sai tướng Mật Ôn đi đánh nhưng bị quân Chiêm bắt",
+        "GES": "S4",
+        "OES": [
+            "S4",
+            "S5"
+        ],
+        "context": "S1: Sau khi giành thắng lợi tại sông Ngu và cửa Thần Đầu, thế lực quân Đại Việt trở nên mạnh hơn. S2: Do đó, tháng 1 năm 1383, Trần Nghệ Tông ra lệnh cho Lê Quý Ly đưa quân tiến vào Lại Bộ Nương Loan (thuộc huyện Kỳ Anh, Hà Tĩnh ngày nay), nhưng do gặp bão làm hư hại nhiều thuyền chiến nên phải rút quân. S3: Đến tháng 6, Chế Bồng Nga cùng đại tướng La Khải dẫn quân theo đường núi đến đóng ở Quảng Oai (nay thuộc Ba Vì, Hà Nội). S4: Trần Nghệ Tông sai tướng Mật Ôn đi đánh nhưng bị quân Chiêm bắt. S5: Nghệ Tông hoảng sợ và bỏ Thăng Long chạy đi, dù Nguyễn Mộng Hoa cố ngăn cản. S6: Nguyễn Đa Phương chỉ huy quân sĩ dựng phòng tuyến bảo vệ kinh thành, đến tháng 12 thì quân Chiêm rút lui.",
+        "question": "Nguyên nhân nào khiến Nghệ Tông hoảng sợ?"
+    },
+    {
+        "id": "0062-0015-0001_aug1",
+        "is_answerable": true,
+        "answer": "Phạm Sư Ôn nổi dậy và dẫn quân tiến về đánh Kinh Sư",
+        "GES": "S3",
+        "OES": [
+            "S3",
+            "S4"
+        ],
+        "context": "S1: Lúc bấy giờ trong triều, Lê Quý Ly nắm quyền lớn, lựa chọn những người thân tín để nắm giữ các đội quân làm lực lượng hỗ trợ, trong khi ở các địa phương thì tình trạng nổi loạn diễn ra nhiều nơi. S2: Tại Thanh Hóa, Nguyễn Thanh tự xưng là Linh Đức Vương nổi loạn ở Lương Giang; Nguyễn Kị tự xưng là Lỗ Vương nổi loạn ở Nông Cống. S3: Ở Quốc Oai, một nhà sư tên Phạm Sư Ôn nổi dậy và dẫn quân tiến về đánh Kinh Sư. S4: Thượng Hoàng, Thuận Tông và triều đình phải rút chạy lên Bắc Giang. S5: Phạm Sư Ôn chiếm được Kinh Sư, ở lại ba ngày rồi rút về Quốc Oai. S6: Sau đó, tướng Hoàng Phụng Thế từ Hoàng Giang kéo quân về, đánh bại và bắt được Sư Ôn.",
+        "question": "Vì sao Thượng Hoàng và triều đình phải chạy lên Bắc Giang?"
+    }
+]

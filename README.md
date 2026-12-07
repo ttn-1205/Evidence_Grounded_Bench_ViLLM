@@ -43,12 +43,11 @@ The following describes the annotations conceptually. Field names for loading da
 For unanswerable items, there is no gold answer span or GES, and the supporting sentence set is empty.
 
 ### Illustrative example
+> **S1** Vị trí nằm trên vành đai núi lửa Thái Bình Dương, nằm ở điểm nối của ba vùng kiến tạo địa chất đã khiến Nhật Bản thường xuyên phải chịu các dư chấn động đất nhẹ cũng như các hoạt động của núi lửa.  
+> **S2** Các cơn động đất có sức tàn phá, thường dẫn đến sóng thần, diễn ra vài lần trong một thế kỷ.  
+> **Question** Nguyên nhân của việc Nhật Bản thường xuyên xảy ra thiên tai là gì?
 
-> **S1** Bản làng nằm ở vùng trũng ven sông.  
-> **S2** Vì mưa lớn kéo dài, nước sông dâng cao và tràn vào bản làng.  
-> **Question** Vì sao nước sông dâng cao?
-
-The answer span is `mưa lớn kéo dài`. The GES is `S2`, the supporting sentence set is `["S2"]`, and the label is `SINGLE_SENTENCE`.
+The answer span is `vị trí nằm trên vành đai núi lửa Thái Bình Dương, nằm ở điểm nối của ba vùng kiến tạo địa chất`. The GES is `S2`, the supporting sentence set is `["S1"]`, and the label is `SINGLE_SENTENCE`.
 
 ## How the benchmark was built
 

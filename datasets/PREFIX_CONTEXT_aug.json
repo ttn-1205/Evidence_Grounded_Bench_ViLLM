@@ -1,0 +1,536 @@
+﻿[
+    {
+        "id": "0005-0007-0002_aug",
+        "is_answerable": true,
+        "answer": "vì hai nhóm quý tộc có nguồn gốc ngoại quốc này nắm giữ nhiều đặc quyền và đang bất mãn với tầng lớp quý tộc Anh, và họ sẽ trở thành lực lượng trung tâm trong phong trào cải cách của các nam tước trong những năm sau đó",
+        "GES": "S3",
+        "OES": [
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Trong giai đoạn từ năm 1254 đến 1257, Edward chịu ảnh hưởng từ họ hàng bên ngoại, thường được gọi là Savoyards, trong đó nổi bật nhất là Peter xứ Savoy, cậu của hoàng hậu. S2: Sau năm 1257, Edward ngày càng trở nên gắn bó với phe Poitevin và Lusignan – những người em cùng cha khác mẹ của vua Henry III – đứng đầu là William de Valence. S3: [c] Mối liên kết này trở nên đáng chú ý vì hai nhóm quý tộc có nguồn gốc ngoại quốc này nắm giữ nhiều đặc quyền và đang bất mãn với tầng lớp quý tộc Anh, và họ sẽ trở thành lực lượng trung tâm trong phong trào cải cách của các nam tước trong những năm sau đó. S4: Có những câu chuyện kể lại các hành vi ngang ngược và bạo lực của Edward cùng phe Lusignan, từ đó đặt ra nghi vấn về phẩm chất cá nhân của người thừa kế hoàng gia. S5: Những năm tiếp theo đã góp phần định hình con người Edward.",
+        "question": "Vì sao mối liên kết giữa Edward với phe Poitevin và Lusignan lại trở nên đáng chú ý?"
+    },
+    {
+        "id": "0005-0017-0003_aug",
+        "is_answerable": true,
+        "answer": "một phần là do sức khỏe của ông vẫn chưa hồi phục hoàn toàn, đồng thời việc trở về cũng chưa thực sự cấp bách",
+        "GES": "S4",
+        "OES": [
+            "S2",
+            "S3",
+            "S4"
+        ],
+        "context": "S1: Phải đến ngày 24 tháng 9 Edward mới rời Acre. S2: Khi đến Sicily, ông nhận được tin rằng phụ vương đã qua đời vào ngày 16 tháng 11 năm 1272. S3: Edward vô cùng đau buồn trước tin này, nhưng thay vì lập tức trở về quê hương, ông lại thực hiện một chuyến du hành về phía bắc. S4: Nguyên nhân một phần là do sức khỏe của ông vẫn chưa hồi phục hoàn toàn, đồng thời việc trở về cũng chưa thực sự cấp bách. S5: Tình hình chính trị tại Anh lúc này đã ổn định sau nhiều biến động trước đó, và Edward đã được công nhận lên ngôi ngay sau khi phụ thân qua đời, thay vì phải chờ đến lễ đăng quang chính thức theo thông lệ. S6: [i] Trong thời gian Edward vắng mặt, một hội đồng đã được thành lập để điều hành đất nước, đứng đầu là Robert Burnell. S7: Vị tân vương di chuyển qua các vùng đất ở Ý và Pháp, nơi ông đã ghé thăm Giáo hoàng Gregory X[j] tại Rome, gặp Vua Philippe III tại Paris, và dập tắt một cuộc nổi dậy ở Gascony. S8: Mãi đến ngày 2 tháng 8 năm 1274 ông mới trở lại Anh, và lễ đăng quang được tổ chức vào ngày 19 tháng 8.",
+        "question": "Vì sao sau khi nhận tin phụ vương qua đời, Edward không lập tức quay về quê hương mà lại đi du hành về phương bắc?"
+    },
+    {
+        "id": "0006-0004-0005_aug",
+        "is_answerable": true,
+        "answer": "Phù Tang mang ý nghĩa văn chương chỉ nơi Mặt Trời mọc",
+        "GES": "S5",
+        "OES": [
+            "S4",
+            "S5"
+        ],
+        "context": "S1: Nhật Bản còn được cộng đồng nói tiếng Việt gọi bằng mỹ danh \"Xứ sở hoa anh đào\", bởi vì cây hoa anh đào (桜 (桜) (Anh Hoa)/ さくら/ ｻｸﾗ, sakura?) mọc khắp đất nước từ bắc xuống nam. S2: Loài hoa này với đặc điểm \"nở nhanh rồi tàn nhanh\" được người Nhật đặc biệt yêu thích, thể hiện sự nhạy cảm, tình yêu cái đẹp, cũng như cách sống và cái chết đầy quyết liệt của họ. S3: Một tên gọi khác là \"Đất nước hoa cúc\", bởi hoa cúc 16 cánh giống như hình ảnh Mặt Trời đang tỏa sáng là biểu tượng của Hoàng gia và là quốc huy hiện nay của Nhật Bản. S4: Ngoài ra, Nhật Bản còn được gọi là Phù Tang (扶桑, Phù Tang?), liên quan đến cây phù tang. S5: Theo truyền thuyết cổ phương Đông, tồn tại một loài cây rỗng ruột mang tên Phù Tang hay Khổng Tang, nơi thần Mặt Trời nghỉ ngơi trước khi thực hiện hành trình từ Đông sang Tây trên bầu trời, vì vậy Phù Tang mang ý nghĩa văn chương chỉ nơi Mặt Trời mọc.",
+        "question": "Vì sao Nhật Bản lại được gọi bằng tên Phù Tang?"
+    },
+    {
+        "id": "0009-0005-0004_aug",
+        "is_answerable": true,
+        "answer": "vì quỹ đạo bay qua Titan đã được quyết định nhằm mang lại thêm giá trị khoa học và đồng thời giảm thiểu rủi ro",
+        "GES": "S3",
+        "OES": [
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Quỹ đạo phóng của tàu với đường bay ngang qua Titan đã tạo ra một lực chệch hướng trọng lực bổ sung khiến Voyager 1 bị đẩy ra ngoài mặt phẳng Ecliptic, do đó chấm dứt nhiệm vụ khoa học hành tinh của nó. S2: Voyager 1 hoàn toàn có thể được đặt vào một quỹ đạo phóng khác, trong đó hiệu ứng súng cao su trọng lực từ Sao Thổ sẽ điều hướng và phóng tàu ra ngoài theo lộ trình bay qua Sao Diêm Vương. S3: Tuy nhiên, phương án này đã không được lựa chọn, vì quỹ đạo bay qua Titan đã được quyết định nhằm mang lại thêm giá trị khoa học và đồng thời giảm thiểu rủi ro.",
+        "question": "Vì sao phương án quỹ đạo bay qua Sao Diêm Vương không được lựa chọn để thực hiện?"
+    },
+    {
+        "id": "0011-0011-0004_aug",
+        "is_answerable": true,
+        "answer": "một lỗi nhỏ liên quan đến báo chí",
+        "GES": "S3",
+        "OES": [
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Vào tháng 2 năm 1848, một phong trào cấp tiến đã giành quyền lực từ tay Vua Louis-Philippe tại Pháp và mời Marx quay lại Paris, nơi ông chứng kiến cuộc nổi dậy cách mạng vào những ngày tháng 6. S2: Khi chính quyền này sụp đổ vào năm 1849, Marx trở về Cologne và tuyên bố Neue Rheinische Zeitung (\"New Rhenish Newspaper\"). S3: Trong thời gian tờ báo tồn tại, ông đã hai lần bị đưa ra xét xử, vào ngày 7 tháng 2 năm 1849 vì một lỗi nhỏ liên quan đến báo chí, và vào ngày 8 với cáo buộc kích động nổi dậy vũ trang. S4: Cả hai lần ông đều được tuyên trắng án. S5: Tờ báo nhanh chóng bị đàn áp và Marx lại quay về Paris, nhưng sau đó tiếp tục bị trục xuất. S6: Lần này ông chuyển sang tị nạn tại London.",
+        "question": "Do nguyên nhân nào mà Marx bị đưa ra xét xử?"
+    },
+    {
+        "id": "0016-0007-0002_aug",
+        "is_answerable": true,
+        "answer": "khung gỗ không đủ khả năng chịu được lực căng từ những dây nặng đó",
+        "GES": "S3",
+        "OES": [
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Một hạn chế của các nhạc cụ phím thời kỳ đầu, bao gồm cả những chiếc dương cầm vuông đầu tiên, là âm thanh của chúng khá yếu. S2: Nhu cầu tạo ra âm thanh mạnh mẽ hơn chỉ có thể đạt được bằng cách sử dụng dây nặng hơn và một khung âm lớn hơn. S3: Tuy nhiên, giải pháp này bị hạn chế đáng kể vì khung gỗ không đủ khả năng chịu được lực căng từ những dây nặng đó. S4: Khoảng năm 1825, Alpheus Babcock đã phát triển một khung sắt hoàn chỉnh. S5: Dù vậy, phải đến năm 1837 Jonas Chickering mới hoàn thiện thiết kế này và nhanh chóng được cấp bằng sáng chế. S6: Mặc dù vẫn tồn tại tranh luận về việc khung sắt có thể ảnh hưởng tiêu cực đến chất lượng âm thanh, cuối cùng nó vẫn được chấp nhận rộng rãi. S7: Đến năm 1855, Steinway đã giới thiệu chiếc dương cầm vuông với thiết kế dây đan tại hội chợ thế giới ở Thành phố New York và chứng minh đây là một đối thủ đáng gờm so với các sản phẩm của Chickering. S8: Thiết kế dây mới này đã tạo động lực lớn cho sự phát triển chế tạo dương cầm trong tương lai.",
+        "question": "Tại sao việc sử dụng dây nặng cùng khung âm lớn để tăng cường âm thanh lại không hiệu quả?"
+    },
+    {
+        "id": "0021-0052-0004_aug",
+        "is_answerable": true,
+        "answer": "thiếu tính thực tế và bị phản đối mạnh mẽ từ tầng lớp tư bản cao do ảnh hưởng trực tiếp đến lợi ích của họ",
+        "GES": "S7",
+        "OES": [
+            "S6",
+            "S7"
+        ],
+        "context": "S1: Những người theo chủ nghĩa xã hội tìm cách thay đổi xã hội thông qua nhiều phương thức khác nhau. S2: Hai phong trào tiêu biểu nhất là dân chủ xã hội và chủ nghĩa cộng sản. S3: Các nhà dân chủ xã hội hướng tới việc xây dựng một xã hội xã hội chủ nghĩa bằng cách cải cách thông qua hợp tác với các đảng chính trị khác. S4: Hệ thống phúc lợi xã hội đã được thiết lập ở nhiều quốc gia phương Tây, nơi cánh tả Ki-tô giáo và những người theo chủ nghĩa tự do giữ vai trò chi phối. S5: Tuy nhiên, hiện nay mô hình này không được các nhà tư bản ủng hộ vì họ cho rằng nó cản trở sự phát triển kinh tế do đầu tư kém hiệu quả. S6: Trong khi đó, những người cộng sản cố gắng thiết lập xã hội xã hội chủ nghĩa bằng cách thay đổi hoàn toàn xã hội cũ, các tầng lớp cũ và mọi hệ tư tưởng cạnh tranh. S7: Mặc dù được xem là một mô hình lý tưởng về mặt ý niệm, nó lại thiếu tính thực tế và bị phản đối mạnh mẽ từ tầng lớp tư bản cao do ảnh hưởng trực tiếp đến lợi ích của họ. S8: Có nhiều quan điểm trái chiều về mô hình này. S9: Các lãnh đạo Liên Xô và Trung Quốc cùng giới trí thức nhận thấy rằng mô hình sản xuất phương Tây với trách nhiệm cá nhân mang lại tiến bộ liên tục, trong khi các xã hội cộng sản kiểu Liên Xô lại rơi vào tình trạng suy giảm kinh tế kéo dài, buộc họ phải tìm kiếm một mô hình phù hợp hơn để vừa phát triển kinh tế vừa giữ vững các nguyên tắc cơ bản của chủ nghĩa xã hội.",
+        "question": "Vì sao phương thức của những người cộng sản lại khó đạt được thành công?"
+    },
+    {
+        "id": "0022-0023-0002_aug",
+        "is_answerable": true,
+        "answer": "nhằm phục vụ mục đích quản lý hành chính và tăng cường sự phi tập trung trong thành phố",
+        "GES": "S2",
+        "OES": [
+            "S1",
+            "S2"
+        ],
+        "context": "S1: Kể từ năm 1972, thành phố được phân chia thành các đơn vị hành chính gọi là municipi (số ít là municipio), trước năm 2001 được gọi là circoscrizioni. S2: Việc thiết lập các đơn vị này nhằm phục vụ mục đích quản lý hành chính và tăng cường sự phi tập trung trong thành phố. S3: Mỗi municipio được điều hành bởi một chủ tịch cùng một hội đồng gồm 25 thành viên, được bầu bởi cư dân địa phương mỗi 5 năm. S4: Các municipi thường vượt qua ranh giới của các khu vực truyền thống không chính thức trong thành phố. S5: Ban đầu có 20 municipi, sau đó giảm còn 19 và đến năm 2013 chỉ còn lại 15.",
+        "question": "Tại sao thành phố lại được chia thành các municipi?"
+    },
+    {
+        "id": "0022-0065-0005_aug",
+        "is_answerable": true,
+        "answer": "vì người Do Thái đã sống tại Roma từ thế kỷ thứ nhất trước Công nguyên",
+        "GES": "S9",
+        "OES": [
+            "S1",
+            "S9"
+        ],
+        "context": "S1: Ẩm thực Roma đã hình thành và phát triển qua nhiều thế kỷ cùng với các biến đổi về xã hội, văn hóa và chính trị. S2: Từ thời La Mã cổ đại, Roma đã trở thành một trung tâm ẩm thực quan trọng. S3: Nền ẩm thực thời kỳ này chịu ảnh hưởng lớn từ văn hóa Hy Lạp cổ đại, và khi đế chế La Mã mở rộng, thành phố này tiếp nhận thêm nhiều phong cách chế biến và kỹ thuật nấu ăn từ các vùng khác nhau. S4: Ban đầu, sự khác biệt giữa các tầng lớp xã hội không đáng kể nhưng dần gia tăng theo sự phát triển của đế chế. S5: Đến thời kỳ Phục hưng, Roma nổi tiếng là trung tâm ẩm thực lớn, khi nhiều đầu bếp tài năng phục vụ cho các Giáo hoàng. S6: Một ví dụ tiêu biểu là Bartolomeo Scappi, đầu bếp của Giáo hoàng Pius IV tại Vatican, người đã trở nên nổi tiếng với cuốn sách nấu ăn Opera dell'arte del cucinare xuất bản năm 1570. S7: Cuốn sách này liệt kê khoảng 1000 công thức nấu ăn thời Phục hưng, đồng thời mô tả các kỹ thuật và dụng cụ nấu ăn, cùng với hình ảnh được cho là chiếc nĩa đầu tiên. S8: Ngày nay, Roma vẫn là nơi có nhiều món ăn truyền thống Ý nổi tiếng. S9: Ảnh hưởng của người Do Thái có thể thấy rõ trong nền ẩm thực này vì người Do Thái đã sống tại Roma từ thế kỷ thứ nhất trước Công nguyên. S10: Các loại rau như atisô hình cầu được sử dụng rộng rãi. S11: Một số món ăn tiêu biểu gồm \"Saltimbocca alla Romana\", \"Carciofi alla giudia\", \"Carciofi alla Romana\", \"Spaghetti alla Carbonara\" và \"Gnocchi di semolino alla Romana\".",
+        "question": "Tại sao nhiều món ăn ở Ý lại mang ảnh hưởng phong cách của người Do Thái?"
+    },
+    {
+        "id": "0022-0070-0005_aug",
+        "is_answerable": true,
+        "answer": "do quy mô hệ thống tàu điện ngầm của Roma còn hạn chế so với các thành phố có quy mô tương đương",
+        "GES": "S2",
+        "OES": [
+            "S1",
+            "S2"
+        ],
+        "context": "S1: Thành phố Roma đang phải đối mặt với nhiều vấn đề về giao thông, chủ yếu xuất phát từ mô hình đường xuyên tâm gây khó khăn cho việc di chuyển của người dân: khi muốn đi từ khu vực lân cận của một tuyến đường xuyên tâm sang tuyến khác, họ buộc phải đi vào trung tâm lịch sử hoặc phải đi đường vòng. S2: Vấn đề này không thể được giải quyết do quy mô hệ thống tàu điện ngầm của Roma còn hạn chế so với các thành phố có quy mô tương đương. S3: Bên cạnh đó, số lượng taxi tại Roma chỉ đạt 21 xe trên mỗi 10.000 dân, thấp hơn nhiều so với các thành phố lớn khác ở châu Âu. S4: Tình trạng ùn tắc giao thông thường xuyên xảy ra trong những năm 1970 và 1980 đã dẫn đến việc áp dụng các biện pháp hạn chế phương tiện vào trung tâm thành phố vào ban ngày. S5: Những khu vực này được gọi là Khu Hạn chế Giao thông (Zona a Traffico Limitato - ZTL). S6: Gần đây, lưu lượng giao thông đông đúc vào ban đêm tại Trastevere và San Lorenzo cũng khiến các khu ZTL ban đêm được thiết lập, và còn có kế hoạch mở rộng sang Testaccio.",
+        "question": "Tại sao vấn đề từ mô hình đường xuyên tâm lại không thể được giải quyết?"
+    },
+    {
+        "id": "0023-0003-0007_aug",
+        "is_answerable": true,
+        "answer": "",
+        "GES": "S3",
+        "OES": [
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Pyrit thường được tìm thấy dưới dạng kết hợp với các sulfua hoặc ôxít khác trong các mạch thạch anh, đá trầm tích, đá biến chất cũng như trong các tầng than, và còn xuất hiện như một khoáng vật thay thế trong các hóa thạch. S2: Dù được gọi là vàng của kẻ ngốc, nhưng đôi khi một lượng nhỏ vàng vẫn được phát hiện trong quặng chứa khoáng vật này. S3: Vàng và asen cùng xuất hiện dưới dạng thay thế đồng thời trong cấu trúc của pyrit. S4: Tại các mỏ vàng trầm tích ở Carlin, Nevada, pyrit chứa asen có thể chứa tới 0,37% vàng theo trọng lượng. S5: Pyrit chứa vàng được xem là một loại quặng vàng có giá trị.",
+        "question": "Vì sao trong pyrit chứa asen lại xuất hiện một lượng nhỏ vàng?"
+    },
+    {
+        "id": "0025-0005-0010_aug",
+        "is_answerable": true,
+        "answer": "sự nguy hiểm trong việc nhóm đa số có thể áp đặt ý chí của mình lên nhóm thiểu số",
+        "GES": "S4",
+        "OES": [
+            "S1",
+            "S3",
+            "S4"
+        ],
+        "context": "S1: Một ví dụ đáng chú ý khác là Hoa Kỳ, mặc dù là một quốc gia cộng hòa liên bang nhưng lại không áp dụng dân chủ trực tiếp ở cấp liên bang. S2: Hơn một nửa các tiểu bang của Hoa Kỳ (cũng như nhiều địa phương) có các cuộc bỏ phiếu do người dân đề xướng, và phần lớn các tiểu bang có ít nhất một hoặc cả hai trụ cột đầu tiên của dân chủ trực tiếp. S3: Dân chủ trực tiếp đã bị những người soạn thảo Hiến pháp Mỹ và một số người ký Tuyên ngôn độc lập phản đối mạnh mẽ. S4: Họ nhận thấy sự nguy hiểm trong việc nhóm đa số có thể áp đặt ý chí của mình lên nhóm thiểu số. S5: Do đó, họ ủng hộ một nền dân chủ đại nghị dưới hình thức cộng hòa lập hiến thay vì dựa trên dân chủ trực tiếp. S6: Điển hình là James Madison trong Federalist No.10, người cho rằng mô hình cộng hòa lập hiến được thiết kế nhằm bảo vệ cá nhân trước sự áp đặt từ các nhóm đa số.",
+        "question": "Nguyên nhân nào khiến Hoa Kỳ không áp dụng dân chủ trực tiếp ở cấp liên bang?"
+    },
+    {
+        "id": "0027-0003-0002_aug",
+        "is_answerable": true,
+        "answer": "nó lại nằm trên tuyến giao thương của các thương nhân Việt Nam, Trung Quốc,... đi qua Campuchia và Xiêm",
+        "GES": "S3",
+        "OES": [
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Giai đoạn từ năm 1623 đến 1698 được xem là thời kỳ đặt nền móng cho sự hình thành của Sài Gòn sau này. S2: Vào năm 1623, chúa Nguyễn đã cử một phái bộ đến yêu cầu vua Chey Chettha II, là con rể của mình, cho phép lập các đồn thu thuế tại Prei Nokor (Sài Gòn) và Kas Krobei (Bến Nghé). S3: Mặc dù khu vực này khi đó còn hoang sơ và rừng rậm, nhưng nó lại nằm trên tuyến giao thương của các thương nhân Việt Nam, Trung Quốc,... đi qua Campuchia và Xiêm. S4: Hai sự kiện quan trọng khác trong giai đoạn này bao gồm việc xây dựng doanh trại và dinh thự của Phó vương Nặc Nộn, cũng như việc thiết lập đồn dinh tại Tân Mỹ (gần khu vực ngã tư Cống Quỳnh - Nguyễn Trãi ngày nay). S5: Có thể nói rằng Sài Gòn được hình thành từ ba cơ quan chính quyền này.",
+        "question": "Vì sao chúa Nguyễn lại cho lập đồn thu thuế tại một khu vực còn hoang sơ?"
+    },
+    {
+        "id": "0031-0005-0003_aug",
+        "is_answerable": true,
+        "answer": "sự nghèo khó, vị trí địa lý hoặc thiếu khả năng tiếp cận công nghệ",
+        "GES": "S6",
+        "OES": [
+            "S5",
+            "S6"
+        ],
+        "context": "S1: ICT đã góp phần quan trọng trong việc xóa bỏ các rào cản ngôn ngữ. S2: Ví dụ, các công cụ ICT như thư điện tử, tin nhắn tức thời (IM), phòng chat và các mạng xã hội như Facebook, Twitter, Skype, cũng như iPhone, điện thoại di động và những ứng dụng tương tự đã giúp tăng cường giao tiếp. S3: Tuy nhiên, một hạn chế là những người thuộc thế hệ trước thường gặp khó khăn trong việc theo kịp các thay đổi nhanh chóng của công nghệ hiện đại. S4: Sự kháng cự với thay đổi và việc không thể thích nghi với tốc độ phát triển nhanh của công nghệ là những vấn đề đáng lưu ý. S5: Bên cạnh đó, nhiều người trong xã hội không có điều kiện để tiếp cận và sử dụng các công nghệ hiện có. S6: Nguyên nhân có thể xuất phát từ sự nghèo khó, vị trí địa lý hoặc thiếu khả năng tiếp cận công nghệ.",
+        "question": "Nguyên nhân nào khiến nhiều người không thể tiếp cận được với công nghệ hiện đại?"
+    },
+    {
+        "id": "0031-0006-0002_aug",
+        "is_answerable": true,
+        "answer": "chi phí cao để trang bị công nghệ đã khiến các trường học không thể dễ dàng tiếp cận và sử dụng ICT trong lớp học",
+        "GES": "S3",
+        "OES": [
+            "S1",
+            "S3"
+        ],
+        "context": "S1: Trong các hệ thống giáo dục trên thế giới hiện nay, ICT chưa được áp dụng rộng rãi như trong các lĩnh vực khác, chẳng hạn như kinh doanh. S2: Có nhiều nguyên nhân khác nhau dẫn đến khoảng cách này trong giáo dục. S3: Một số chuyên gia cho rằng chi phí cao để trang bị công nghệ đã khiến các trường học không thể dễ dàng tiếp cận và sử dụng ICT trong lớp học. S4: Trong khi đó, những chuyên gia khác cho rằng bản chất xã hội của hệ thống giáo dục đòi hỏi sự tương tác trực tiếp đáng kể giữa giáo viên và học sinh, điều này khiến cho việc áp dụng công nghệ trong lớp học không được hỗ trợ hiệu quả.",
+        "question": "Theo các chuyên gia, nguyên nhân nào khiến ICT chưa được phổ biến rộng rãi trong giáo dục toàn cầu?"
+    },
+    {
+        "id": "0032-0025-0002_aug",
+        "is_answerable": true,
+        "answer": "do bị đất bùn mang theo bởi các con sông và gió từ cao nguyên Hoàng Thổ bồi đắp",
+        "GES": "S2",
+        "OES": [
+            "S1",
+            "S2"
+        ],
+        "context": "S1: Cho đến những giai đoạn địa chất tương đối gần đây, các dãy núi nằm ở phía tây Hà Nam từng tạo thành đường bờ của một vùng biển, về bản chất là phần kéo dài về phía tây của Bột Hải và Hoàng Hải ngày nay. S2: Vùng biển này hiện đã biến mất do bị đất bùn mang theo bởi các con sông và gió từ cao nguyên Hoàng Thổ bồi đắp, qua đó hình thành nên bình nguyên Hoa Bắc và bồn địa Hoài Hà. S3: Người ta ước tính rằng lớp trầm tích tại bình nguyên này có độ sâu khoảng 850 mét ở nhiều khu vực. S4: Đây là một phần của đới hút chìm lớn (thuộc bồn trũng của lớp vỏ Trái Đất) kéo dài từ Hắc Long Giang đến Giang Tây. S5: Đáy của đới này đang hạ xuống với tốc độ tương đương quá trình lắng đọng. S6: Đất canh tác tại Hà Nam chủ yếu được hình thành từ canxi cacbonat (vôi) trong các lớp phù sa cứng. S7: Do lượng mưa trong khu vực khá thấp nên hiện tượng thẩm thấu diễn ra rất ít. S8: Vùng đất cao phía tây chủ yếu là đất vàng nâu, thoát nước tốt hơn so với vùng bình nguyên. S9: Đất tại bình nguyên có độ màu mỡ cao hơn, phù sa phân bố rộng khắp, có màu vàng nhạt hoặc xám, kết cấu xốp dạng hạt và nghèo chất hữu cơ. S10: Kể từ khi lòng sông Hoàng Hà cao hơn khu vực xung quanh, nhiều trận lũ đã xảy ra, làm cho đất đai bị ảnh hưởng bởi hiện tượng mặn hóa và kiềm hóa. S11: Từ năm 1949, đã có nhiều nỗ lực nhằm cải tạo các vùng đất kiềm thành đất sản xuất.",
+        "question": "Vì sao vùng biển trước đây lại biến thành bồn địa Hoài Hà và bình nguyên Hoa Bắc?"
+    },
+    {
+        "id": "0034-0010-0005_aug",
+        "is_answerable": true,
+        "answer": "Con ngựa tỏ ra vô cùng hung dữ và khó kiểm soát: nó không cho bất kỳ ai cưỡi lên lưng, cũng không nghe theo bất kỳ chỉ dẫn nào, dù có sự khích lệ của Philippos II, mà chỉ hất mọi người xuống",
+        "GES": "S5",
+        "OES": [
+            "S4",
+            "S5"
+        ],
+        "context": "S1: Trong suốt cuộc đời chinh phạt của mình, Alexandros luôn cưỡi con chiến mã yêu quý Bucephalus. S2: Câu chuyện ông thuần phục được con ngựa này từ khi còn nhỏ là một trong những giai thoại tiêu biểu nhất, thể hiện tài năng của ông ngay từ thuở thiếu niên. S3: Theo ghi chép của Plutarchus, câu chuyện bắt đầu khi một thương nhân người Thessaly tên là Philoneicus mang con chiến mã mạnh mẽ này đến bán cho vua Philippos II với giá 13 talent. S4: Nhà vua cùng các cận thần đã ra một cánh đồng để thử thuần hóa con ngựa, nhưng tất cả đều thất bại. S5: Con ngựa tỏ ra vô cùng hung dữ và khó kiểm soát: nó không cho bất kỳ ai cưỡi lên lưng, cũng không nghe theo bất kỳ chỉ dẫn nào, dù có sự khích lệ của Philippos II, mà chỉ hất mọi người xuống. S6: Tức giận, nhà vua quyết định trả lại con ngựa vì cho rằng nó quá hoang dã và không thể kiểm soát, nhưng Alexandros, khi đứng đó, đã lên tiếng:",
+        "question": "Vì sao triều đình và nhà vua không thể thuần hóa được con chiến mã này?"
+    },
+    {
+        "id": "0034-0033-0005_aug",
+        "is_answerable": true,
+        "answer": "Ông hy vọng rằng bằng cách làm như vậy, ông có thể thu phục họ về phía mình",
+        "GES": "S9",
+        "OES": [
+            "S8",
+            "S9"
+        ],
+        "context": "S1: Chiến dịch kéo dài ba năm của Alexandros ban đầu nhằm chống lại Darius và sau đó là các satrap (thống đốc) tại những vùng như Sogdiana, dưới sự lãnh đạo của Spitamenes, đã đưa ông đi qua Media, Parthia, Aria, Drangiana, Arachosia, Bactria và Scythia. S2: Trong quá trình này, ông đã chiếm giữ và tái thiết các thành phố như Herat và Maracanda. S3: Đồng thời, ông còn sáng lập một loạt thành phố mới mang tên Alexandria, bao gồm cả Kandahar ngày nay ở Afghanistan và Alexandria Eschate (\"Xa nhất\") tại khu vực hiện thuộc Tajikistan. S4: Năm 329 TCN, Spitamenes phản bội Bessus và giao nộp ông này cho Ptolemaios, một trong những tướng thân cận của Alexandros, sau đó Bessus bị xử tử. S5: Alexandros cho quân dừng chân tại Parthia. S6: Đây là lần đầu tiên ông mặc trang phục của người châu Á và giao tiếp với họ. S7: Ông hy vọng rằng bằng cách làm như vậy, ông có thể thu phục họ về phía mình. S8: Sau đó, ông vẫn giữ nguyên trang phục này khi xuất hiện trước quân đội, điều này khiến binh lính không hài lòng nhưng cuối cùng họ vẫn chấp nhận tính cách khác biệt của vị thủ lĩnh.",
+        "question": "Vì sao Alexandros lại lựa chọn mặc trang phục của người châu Á?"
+    },
+    {
+        "id": "0034-0042-0005_aug",
+        "is_answerable": true,
+        "answer": "nhằm vượt qua và làm lu mờ những chiến công của hai vị chinh phạt lừng danh trước đó",
+        "GES": "S6",
+        "OES": [
+            "S4",
+            "S6"
+        ],
+        "context": "S1: Sau khi bàn bạc với quân sư Coenus, vua Alexandros Đại Đế đã bị thuyết phục quay trở lại và buộc phải tiến về phía nam. S2: Ông cử phần lớn quân đội đến Carmania (nay thuộc miền nam Iran) dưới quyền tướng Craterus, đồng thời giao nhiệm vụ thăm dò vịnh Ba Tư cho đô đốc Nearchus, trong khi chính ông dẫn phần quân còn lại đi theo tuyến đường phía nam qua Gedrosia (nay là Makran ở miền nam Pakistan). S3: Theo truyền thuyết cổ, quân đội Assyria do Nữ hoàng Semiramis chỉ huy và quân đội Ba Tư Achaemenes dưới quyền Hoàng đế Cyrus Đại Đế đều từng chịu tổn thất nặng nề khi đi qua sa mạc khắc nghiệt này. S4: Khi rời khỏi vùng này, Semiramis chỉ còn lại 20 binh sĩ, còn Cyrus chỉ còn lại bảy người. S5: Dù nhận thức rõ nguy hiểm, Alexandros vẫn quyết định hành quân qua Makran nhằm vượt qua và làm lu mờ những chiến công của hai vị chinh phạt lừng danh trước đó.",
+        "question": "Tại sao Alexandros vẫn quyết định dẫn quân băng qua sa mạc Makran dù biết rõ nguy hiểm?"
+    },
+    {
+        "id": "0034-0046-0004_aug",
+        "is_answerable": true,
+        "answer": "Trên chiến trường, ông bị thương nhiều hơn bất kỳ vị Đại Danh tướng nào khác",
+        "GES": "S3",
+        "OES": [
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Theo nhà sử học quân sự người Mỹ Trevor Nevitt Dupuy, các sử gia đánh giá vua Alexandros Đại Đế là một trong những vị Đại Danh tướng (Great Captain) trong lịch sử, sánh ngang với Hannibal xứ Carthage, Julius Caesar của La Mã, Thành Cát Tư Hãn của Mông Cổ, vua Gustav II Adolf của Thụy Điển, vua Friedrich II Đại Đế của Phổ và Hoàng đế Napoléon Bonaparte của Pháp. S2: Dupuy cũng cho rằng ông có thể là vị Đại Danh tướng đầu tiên và vĩ đại nhất trong số đó. S3: Trên chiến trường, ông bị thương nhiều hơn bất kỳ vị Đại Danh tướng nào khác. S4: Không chỉ là một nhà chinh phạt táo bạo, ông còn đồng thời là một chiến binh và một chính khách, giống như nhiều vị quân vương nổi tiếng khác trong lịch sử châu Âu.",
+        "question": "Vì sao Dupuy lại đánh giá Alexandros là vị Đại Danh tướng vĩ đại nhất?"
+    },
+    {
+        "id": "0035-0003-0005_aug",
+        "is_answerable": true,
+        "answer": "thay thế cho viện đại học trước đó mang cùng tên của những người theo phái Baptist, vốn đã đóng cửa vào năm 1886 do gặp phải các khó khăn tài chính và khủng hoảng lãnh đạo kéo dài",
+        "GES": "S2",
+        "OES": [
+            "S1",
+            "S2"
+        ],
+        "context": "S1: Viện Đại học Chicago được Hội Giáo dục Baptist Hoa Kỳ thành lập vào năm 1890 như một cơ sở giáo dục phi tôn giáo, dành cho cả nam và nữ, với nguồn tài trợ từ nhà tài phiệt dầu mỏ John D. Rockefeller và được xây dựng trên khu đất do Marshall Field hiến tặng. S2: Đây là một tổ chức độc lập về mặt pháp lý, thay thế cho viện đại học trước đó mang cùng tên của những người theo phái Baptist, vốn đã đóng cửa vào năm 1886 do gặp phải các khó khăn tài chính và khủng hoảng lãnh đạo kéo dài. S3: William Rainey Harper trở thành viện trưởng đầu tiên của trường đại học hiện đại này vào ngày 1 tháng 7 năm 1891, và trường chính thức mở cửa đón sinh viên vào ngày 1 tháng 10 năm 1892.",
+        "question": "Vì sao Viện Đại học Chicago được thành lập?"
+    },
+    {
+        "id": "0038-0003-0007_aug",
+        "is_answerable": true,
+        "answer": "Một lượng nhỏ antimon có thể tiêu diệt sinh vật ký sinh mà không gây tổn hại cho bệnh nhân",
+        "GES": "S5",
+        "OES": [
+            "S3",
+            "S4",
+            "S5"
+        ],
+        "context": "S1: Sulfua tự nhiên của antimon, được gọi là stibnit, đã được con người biết đến và sử dụng từ thời cổ đại như một loại thuốc và mỹ phẩm. S2: Stibnit vẫn còn được sử dụng tại một số quốc gia đang phát triển như một loại thuốc. S3: Antimon từng được dùng để điều trị bệnh sán màng. S4: Nguyên tố này có khả năng liên kết với các nguyên tử lưu huỳnh trong một số enzym nhất định mà cả cơ thể con người và sinh vật ký sinh đều cần. S5: Một lượng nhỏ antimon có thể tiêu diệt sinh vật ký sinh mà không gây tổn hại cho bệnh nhân. S6: Antimon cùng các hợp chất của nó còn được sử dụng trong một số loại thuốc thú y như Anthiomalin hoặc thiomalat antimon liti, đóng vai trò điều hòa và làm mượt lông ở động vật nhai lại như trâu, bò. S7: Antimon cũng có tác dụng nuôi dưỡng và điều hòa các mô keratin hóa (sừng), ít nhất là ở động vật. S8: Thuốc gây nôn Tartar là một loại thuốc chứa antimon, được dùng để điều trị sán màng. S9: Các phương pháp điều trị có sử dụng antimon được gọi chung là thuốc antimon.",
+        "question": "Vì sao antimon có thể được sử dụng để điều trị bệnh sán màng?"
+    },
+    {
+        "id": "0039-0016-0002_aug",
+        "is_answerable": true,
+        "answer": "sự thiếu quyết đoán của nhà vua",
+        "GES": "S2",
+        "OES": [
+            "S1",
+            "S2"
+        ],
+        "context": "S1: Qua quá trình phân tích chi tiết, có thể thấy rằng thất bại của kế hoạch đào thoát là kết quả của hàng loạt yếu tố như rủi ro, trì hoãn, hiểu lầm và những phán đoán sai lầm. S2: Bên cạnh đó, còn có nguyên nhân xuất phát từ sự thiếu quyết đoán của nhà vua – việc liên tục trì hoãn ngày đào thoát khiến các vấn đề nhỏ dần trở nên nghiêm trọng hơn. S3: Ngoài ra, nhà vua hoàn toàn không nắm bắt được xu hướng chính trị đương thời, khi cho rằng phong trào cách mạng chỉ là hành động của một nhóm cực đoan ở Paris và sẽ bị toàn dân phản đối. S4: Louis tin rằng nông dân và dân thường vẫn trung thành với mình. S5: Cuộc đào thoát của ông, dù chỉ trong ngắn hạn, đã khiến nước Pháp rơi vào tình trạng đau đớn, đồng thời tạo ra làn sóng cảm xúc khiến người dân hoang mang và lo sợ. S6: Trong bối cảnh chiến tranh đang đến gần, việc nhà vua chống lại cách mạng khiến người dân trở nên tức giận, dù trước đó họ vẫn xem ông là một vị vua tốt. S7: Họ cảm thấy bị phản bội, và từ đó chủ nghĩa cộng hòa lan rộng trong các quán cà phê, trở thành tư tưởng chủ đạo và ngày càng cực đoan của Cách mạng Pháp.",
+        "question": "Nguyên nhân chủ quan nào dẫn đến thất bại của kế hoạch đào thoát?"
+    },
+    {
+        "id": "0045-0034-0003_aug",
+        "is_answerable": true,
+        "answer": "Do đường biên giới phía nam của quốc gia này với Các Tiểu vương quốc Ả Rập Thống nhất và Oman chưa được phân định rõ ràng",
+        "GES": "S2",
+        "OES": [
+            "S1",
+            "S2"
+        ],
+        "context": "S1: Ả Rập Xê Út chiếm khoảng 80% diện tích bán đảo Ả Rập, bán đảo lớn nhất thế giới, nằm trong khoảng từ vĩ tuyến 16° Bắc đến 33° Bắc và từ kinh tuyến 34° Đông đến 56° Đông. S2: Do đường biên giới phía nam của quốc gia này với Các Tiểu vương quốc Ả Rập Thống nhất và Oman chưa được phân định rõ ràng, nên diện tích thực tế của vương quốc vẫn chưa thể xác định chính xác. S3: Theo ước tính của CIA World Factbook, diện tích của Ả Rập Xê Út là khoảng 2.149690 km2 (830.000 dặm vuông), xếp thứ 13 trên thế giới về diện tích. S4: Xét về địa lý, đây là quốc gia lớn nhất nằm trên mảng Ả Rập.",
+        "question": "Vì sao diện tích thực tế của Ả Rập Xê Út chưa thể xác định chính xác?"
+    },
+    {
+        "id": "0049-0031-0003_aug",
+        "is_answerable": true,
+        "answer": "cùng với sự gia tăng nhanh chóng của ô tô",
+        "GES": "S2",
+        "OES": [
+            "S1",
+            "S2"
+        ],
+        "context": "S1: Bắc Kinh từ lâu đã nổi tiếng với số lượng lớn xe đạp lưu thông trên đường phố. S2: Tuy nhiên, cùng với sự gia tăng nhanh chóng của ô tô, việc sử dụng xe đạp đã giảm đi đáng kể, dù nó vẫn là một phương tiện giao thông quan trọng ở địa phương. S3: Trên các tuyến đường của Bắc Kinh, có thể dễ dàng bắt gặp nhiều người đi xe đạp, và hầu hết các tuyến đường lớn đều có làn đường riêng dành cho xe đạp. S4: Địa hình của Bắc Kinh tương đối bằng phẳng, tạo điều kiện thuận lợi cho việc sử dụng xe đạp. S5: Sự gia tăng của xe đạp điện và xe máy điện, với tốc độ tương đương và sử dụng chung làn đường, có thể góp phần làm hồi sinh phương tiện hai bánh tại đây. S6: Trước tình trạng ùn tắc giao thông ngày càng gia tăng, chính quyền đã nhiều lần bày tỏ mong muốn khuyến khích việc sử dụng xe đạp, tuy nhiên chưa rõ hiệu quả thực tế trên diện rộng.",
+        "question": "Vì sao việc sử dụng xe đạp tại Bắc Kinh lại giảm so với trước đây?"
+    },
+    {
+        "id": "0051-0045-0003_aug",
+        "is_answerable": true,
+        "answer": "chủ yếu do quốc gia từng là một phần của tuyến đường hương liệu cổ đại",
+        "GES": "S3",
+        "OES": [
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Ẩm thực Malaysia thể hiện rõ tính chất đa dân tộc của quốc gia này. S2: Nhiều nền văn hóa trong nước và từ các khu vực lân cận đã ảnh hưởng mạnh mẽ đến ẩm thực. S3: Phần lớn ảnh hưởng đến từ các nền văn hóa Mã Lai, Trung Hoa, Ấn Độ, Thái Lan, Java và Sumatra, chủ yếu do quốc gia từng là một phần của tuyến đường hương liệu cổ đại. S4: Ẩm thực Malaysia có nhiều điểm tương đồng với ẩm thực Singapore và Brunei, đồng thời cũng mang nét gần gũi với ẩm thực Philippines. S5: Các bang khác nhau lại có những biến thể riêng về món ăn.",
+        "question": "Vì sao ẩm thực Malaysia lại chịu ảnh hưởng từ nhiều nền văn hóa khác nhau?"
+    },
+    {
+        "id": "0054-0008-0005_aug",
+        "is_answerable": true,
+        "answer": "tùy theo nguồn dữ liệu điều tra dân số (yêu cầu lựa chọn giữa \"người Nga\" và \"người Do Thái\") hoặc tiêu chí nhập cư vào Israel (yêu cầu có ít nhất một ông bà là người Do Thái)",
+        "GES": "S4",
+        "OES": [
+            "S3",
+            "S4"
+        ],
+        "context": "S1: Tây Âu có cộng đồng người Do Thái lớn thứ ba thế giới, tập trung nhiều tại Pháp với khoảng từ 483.000 đến 500.000 người, chủ yếu là người nhập cư hoặc tị nạn từ Bắc Phi như Algérie, Ma-rốc và Tunisia (hoặc hậu duệ của họ). S2: Vương quốc Anh cũng có một cộng đồng Do Thái đáng kể với khoảng 292.000 người. S3: Ở Đông Âu, việc xác định con số chính xác gặp nhiều khó khăn. S4: Số lượng người Do Thái tại Nga thay đổi tùy theo nguồn dữ liệu điều tra dân số (yêu cầu lựa chọn giữa \"người Nga\" và \"người Do Thái\") hoặc tiêu chí nhập cư vào Israel (yêu cầu có ít nhất một ông bà là người Do Thái). S5: Theo các tiêu chí này, lãnh đạo cộng đồng Do Thái Nga cho rằng khoảng 1,5 triệu người có đủ điều kiện hồi hương về Israel. S6: Tại Đức, có khoảng 102.000 người Do Thái đăng ký với cộng đồng, và dân số này đang có xu hướng giảm dù có làn sóng nhập cư từ Liên Xô cũ. S7: Hàng ngàn người Israel hiện sinh sống tại Đức, chủ yếu vì lý do kinh tế.",
+        "question": "Tại sao việc xác định số lượng người Do Thái ở Đông Âu lại khó khăn?"
+    },
+    {
+        "id": "0061-0005-0004_aug",
+        "is_answerable": true,
+        "answer": "bề mặt băng tuyết phản xạ gần như toàn bộ tia tử ngoại chiếu tới",
+        "GES": "S6",
+        "OES": [
+            "S1",
+            "S6",
+            "S7"
+        ],
+        "context": "S1: Châu Nam Cực là lục địa lạnh nhất trên Trái Đất. S2: Nhiệt độ tự nhiên thấp nhất từng được ghi nhận là −89,2 °C tại trạm Vostok của Liên Xô (nay thuộc Nga) vào ngày 21 tháng 7 năm 1983. S3: Mức nhiệt này thấp hơn nhiệt độ của băng khô khoảng 11 °C ở áp suất 1 atm, tuy nhiên do CO2 chỉ chiếm 0,039% trong không khí nên cần nhiệt độ dưới −150 °C để hình thành tuyết băng khô tại đây. S4: Nam Cực là một hoang mạc lạnh với lượng mưa rất thấp; tại Cực Nam, lượng giáng thủy trung bình hàng năm dưới 10 cm. S5: Nhiệt độ trong nội địa mùa đông thường dao động từ −80 °C đến −95 °C, trong khi mùa hè ở vùng ven biển có thể đạt từ 5 °C đến 15 °C. S6: Cháy nắng là một vấn đề sức khỏe đáng chú ý do bề mặt băng tuyết phản xạ gần như toàn bộ tia tử ngoại chiếu tới. S7: Theo vĩ độ, hiện tượng ngày dài hoặc đêm dài liên tục tạo ra điều kiện khí hậu khắc nghiệt đối với con người tại phần lớn khu vực trên lục địa này.",
+        "question": "Vì sao ánh nắng mặt trời lại gây hại nhiều cho con người ở Nam Cực?"
+    },
+    {
+        "id": "0063-0042-0003_aug",
+        "is_answerable": true,
+        "answer": "bởi người miền Nam cho rằng việc để thi hài ông tại Mount Vernon là phù hợp nhất",
+        "GES": "S3",
+        "OES": [
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Với sự ủng hộ của vợ ông, Quốc hội Hoa Kỳ đã thông qua một nghị quyết chung nhằm xây dựng một tượng đài bằng đá cẩm thạch trong Tòa nhà Quốc hội để lưu giữ thi hài của ông. S2: Tháng 12 năm 1800, Hạ viện Hoa Kỳ đề xuất một đạo luật chi khoảng 200.000 đô-la để xây dựng một lăng mộ hình kim tự tháp có đáy rộng 100 bộ vuông (30 mét vuông). S3: Tuy nhiên, sự phản đối từ các bang miền Nam đã khiến đạo luật không được thông qua, bởi người miền Nam cho rằng việc để thi hài ông tại Mount Vernon là phù hợp nhất (ông là người bang Virginia, thuộc miền Nam thời đó).",
+        "question": "Vì sao người miền Nam phản đối đạo luật do Hạ viện Hoa Kỳ đề xuất?"
+    },
+    {
+        "id": "0063-0043-0003_aug",
+        "is_answerable": true,
+        "answer": "do mâu thuẫn giữa miền Nam và miền Bắc ngày càng trở nên sâu sắc",
+        "GES": "S4",
+        "OES": [
+            "S3",
+            "S4"
+        ],
+        "context": "S1: Năm 1831, để kỷ niệm 100 năm ngày sinh của ông, một ngôi mộ mới đã được xây dựng. S2: Cùng năm đó, một âm mưu đánh cắp thi hài của ông đã xảy ra nhưng không thành công. S3: Tuy vậy, vào đầu năm 1832, một ủy ban chung của Quốc hội đã thảo luận về việc di dời thi hài của Washington khỏi Mount Vernon để đưa vào một hầm mộ trong Tòa nhà Quốc hội do Charles Bullfinch thiết kế từ những năm 1820. S4: Tuy nhiên, sự phản đối từ miền Nam lại bùng lên mạnh mẽ, do mâu thuẫn giữa miền Nam và miền Bắc ngày càng trở nên sâu sắc. S5: Dân biểu Wiley Thompson của bang Georgia đã bày tỏ lo ngại của người miền Nam khi phát biểu rằng:",
+        "question": "Nguyên nhân nào khiến người miền Nam phản đối mạnh mẽ các quyết định của ủy ban Quốc hội?"
+    },
+    {
+        "id": "0063-0047-0003_aug",
+        "is_answerable": true,
+        "answer": "Đến lúc đó, Washington được xem là anh hùng dân tộc được cả hai miền tôn kính, nên việc xây dựng tượng đài không còn gây tranh cãi nữa",
+        "GES": "S6",
+        "OES": [
+            "S5",
+            "S6"
+        ],
+        "context": "S1: Ngay sau chiến thắng trong cuộc Cách mạng Mỹ, đã có nhiều đề xuất xây dựng một tượng đài để vinh danh Washington. S2: Sau khi ông qua đời, Quốc hội Hoa Kỳ ra lệnh xây dựng một đài tưởng niệm xứng đáng tại thủ đô, nhưng quyết định này bị đảo ngược khi đảng Cộng hòa kiểm soát Quốc hội vào năm 1801. S3: Các thành viên đảng Cộng hòa không còn nhiệt tình vì Washington trở thành biểu tượng của đảng Liên bang; hơn nữa, các giá trị cộng hòa không phù hợp với việc xây dựng tượng đài cho những cá nhân quyền lực. S4: Những tranh cãi chính trị cùng với sự chia rẽ giữa miền Nam và miền Bắc trong thời kỳ Nội chiến đã khiến việc hoàn thành tượng đài Washington bị trì hoãn cho đến tận cuối thế kỷ 19. S5: Đến lúc đó, Washington được xem là anh hùng dân tộc được cả hai miền tôn kính, nên việc xây dựng tượng đài không còn gây tranh cãi nữa. S6: Trước khi có tượng đài dạng tháp tại National Mall, người dân Boonsboro, Maryland đã xây dựng đài tưởng niệm công cộng đầu tiên để tưởng nhớ ông vào năm 1827.",
+        "question": "Tại sao tượng đài Washington chỉ được hoàn thành vào cuối thế kỷ 19?"
+    },
+    {
+        "id": "0064-0016-0003_aug",
+        "is_answerable": true,
+        "answer": "Phần lớn nền hang là đất dẻo, tương đối bằng phẳng",
+        "GES": "S6",
+        "OES": [
+            "S5",
+            "S6"
+        ],
+        "context": "S1: Hang Thiên Đường được phát hiện vào năm 2005 và được Hiệp hội Hang động Hoàng gia Anh khảo sát cùng năm, xác định chiều dài tổng cộng khoảng 31 km. S2: Do vẻ đẹp nổi bật, hang được đặt tên là Thiên Đường. S3: Hang này được đánh giá là lớn và dài hơn hang Phong Nha. S4: Đây là một hang khô, không có sông ngầm chảy qua như Phong Nha. S5: Bên trong hang có nhiều khối thạch nhũ và măng đá độc đáo. S6: Phần lớn nền hang là đất dẻo, tương đối bằng phẳng, tạo điều kiện thuận lợi cho việc tham quan và khám phá. S7: Trong khi nhiệt độ mùa hè bên ngoài đạt 36–37 °C thì bên trong hang luôn duy trì ở mức 20–21 °C. S8: Hang đã được Tập đoàn Trường Thịnh đầu tư cơ sở hạ tầng và chính thức đón khách tham quan từ ngày 3 tháng 9 năm 2010.",
+        "question": "Vì sao việc tham quan và khám phá hang Thiên Đường lại thuận lợi?"
+    },
+    {
+        "id": "0066-0005-0003_aug",
+        "is_answerable": true,
+        "answer": "vì nó ảnh hưởng trực tiếp đến chất lượng tổng thể của bộ phim",
+        "GES": "S3",
+        "OES": [
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Sau khi hoàn tất quá trình quay, các cảnh quay sẽ được dựng và sắp xếp thành một bộ phim hoàn chỉnh bởi đội ngũ dựng phim. S2: Trước tiên, họ lựa chọn những cảnh quay tốt nhất, sau đó tiến hành cắt ghép và chỉnh sửa để đảm bảo các cảnh nối tiếp nhau một cách mượt mà. S3: Công đoạn chỉnh sửa này được thực hiện vô cùng chi tiết, đôi khi đến từng khung hình hoặc từng giây, vì nó ảnh hưởng trực tiếp đến chất lượng tổng thể của bộ phim. S4: Sau đó, bộ phim sẽ được trình chiếu thử cho đạo diễn và nhà sản xuất đánh giá, và chỉ được coi là hoàn chỉnh khi họ thực sự hài lòng.",
+        "question": "Vì sao công đoạn chỉnh sửa phim cần được thực hiện rất tỉ mỉ?"
+    },
+    {
+        "id": "0068-0005-0005_aug",
+        "is_answerable": true,
+        "answer": "có sự định hình mối liên kết đặc biệt giữa các đối tượng, tạo nên những \"hệ thống giá trị\" mà vai trò của chúng là điều hòa sự mâu thuẫn giữa các nhu cầu khác nhau",
+        "GES": "S7",
+        "OES": [
+            "S6",
+            "S7"
+        ],
+        "context": "S1: Các hình thức biểu hiện được phân loại dựa trên đối tượng của nhu cầu, tức là toàn bộ những gì mang ý nghĩa đối với đời sống con người. S2: Đối tượng của nhu cầu có thể là những sự vật cụ thể trong thế giới xung quanh, hoặc cũng có thể là các yếu tố thuộc về tư duy. S3: Khi nhận thức của con người và xã hội ngày càng phát triển, phạm vi các đối tượng có ý nghĩa cũng được mở rộng. S4: Vì vậy, đối tượng của nhu cầu được chia theo các lĩnh vực hoạt động như: xã hội, kinh tế, chính trị, pháp luật, môi trường, tôn giáo, y tế, văn hóa-giáo dục-khoa học và đời sống cá nhân. S5: Ranh giới giữa các lĩnh vực này không hoàn toàn rõ ràng do có sự chồng lấn. S6: Tuy nhiên, trong từng lĩnh vực vẫn tồn tại sự liên kết đặc thù giữa các đối tượng, cụ thể là có sự định hình mối liên kết đặc biệt giữa các đối tượng, tạo nên những \"hệ thống giá trị\" mà vai trò của chúng là điều hòa sự mâu thuẫn giữa các nhu cầu khác nhau. S7: Đôi khi, chính các hệ thống giá trị này lại cản trở việc tiếp cận các đối tượng mới. S8: Các hệ thống giá trị có thể bị phá vỡ hoặc thay đổi, bổ sung khi môi trường sống biến đổi.",
+        "question": "Vì sao dù ranh giới giữa các lĩnh vực không rõ ràng, các đối tượng nhu cầu trong từng lĩnh vực vẫn có những đặc điểm riêng?"
+    },
+    {
+        "id": "0077-0004-0007_aug",
+        "is_answerable": true,
+        "answer": "do sự thiết lập tập hợp không hạn chế",
+        "GES": "S3",
+        "OES": [
+            "S1",
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Năm 1893, Gottlob Frege đã cố gắng xây dựng một cách tiếp cận lý thuyết tập hợp nhằm giải thích nền tảng của số học. S2: Tuy nhiên, đến năm 1902, Bertrand Russell đã phát hiện ra một mâu thuẫn trong hệ thống này, được gọi là Nghịch lý Russell. S3: Mâu thuẫn này, cùng với nhiều nghịch lý khác, xuất hiện do sự thiết lập tập hợp không hạn chế, khiến cho phiên bản ban đầu của lý thuyết tập hợp được gọi là lý thuyết tập hợp ngây thơ.",
+        "question": "Do đâu mà Nghịch lý Russell lại xuất hiện trong lý thuyết tập hợp ban đầu?"
+    },
+    {
+        "id": "0079-0001-0003_aug",
+        "is_answerable": true,
+        "answer": "Do có vị trí chiến lược",
+        "GES": "S3",
+        "OES": [
+            "S2",
+            "S3"
+        ],
+        "context": "S1: Theo các bằng chứng khảo cổ, con người đã có hoạt động trên đảo từ khoảng thiên niên kỷ 10 TCN, và nơi đây sở hữu một số giếng nước cổ xưa nhất thế giới. S2: Người Hy Lạp Mycenae bắt đầu định cư trên đảo vào thiên niên kỷ 2 TCN. S3: Nhờ vị trí mang tính chiến lược, hòn đảo dần bị nhiều thế lực lớn chiếm giữ, bao gồm các đế quốc Assyria, Ai Cập và Ba Tư, trước khi rơi vào tay Alexandros Đại đế vào năm 333 TCN. S4: Sau đó, đảo tiếp tục nằm dưới sự cai trị của Ai Cập Ptolemaios, La Mã, Đông La Mã, các khalifah Ả Rập, vương triều Lusignan gốc Pháp, Cộng hòa Venezia, và cuối cùng là đế chế Ottoman trong ba thế kỷ từ 1571 đến 1878 (về pháp lý kéo dài đến năm 1914).",
+        "question": "Vì sao hòn đảo của người Hy Lạp Mycenae lại bị nhiều thế lực lớn chiếm giữ theo thời gian?"
+    },
+    {
+        "id": "0085-0002-0005_aug",
+        "is_answerable": true,
+        "answer": "vì chúng có thể đục lỗ trong các bộ xương san hô chết và trốn trong đó; những mẩu san hô này thường được thu thập vì chúng rất hữu dụng trong các bể cá cảnh. Vì vậy, chuyện tôm tít còn sót trong mẩu san hô nhào ra tấn công các loài cá cảnh, tôm cảnh,... là chuyện thường xảy ra",
+        "GES": "S2",
+        "OES": [
+            "S1",
+            "S2"
+        ],
+        "context": "S1: Tôm tít thường được nuôi làm sinh vật cảnh trong các bể nước mặn, và việc nuôi này góp phần hỗ trợ nghiên cứu về đời sống còn nhiều bí ẩn của chúng. S2: Tuy nhiên, nhiều người chơi cá cảnh lại xem chúng là loài gây hại vì chúng có thể đục lỗ vào các bộ xương san hô đã chết và ẩn nấp bên trong; những mảnh san hô này thường được thu thập vì rất hữu ích trong bể cá cảnh. S3: Vì chúng có thể đục lỗ trong các bộ xương san hô chết và trốn trong đó; những mẩu san hô này thường được thu thập vì chúng rất hữu dụng trong các bể cá cảnh. S4: Vì vậy, chuyện tôm tít còn sót trong mẩu san hô nhào ra tấn công các loài cá cảnh, tôm cảnh,... là chuyện thường xảy ra. S5: Đồng thời, chúng cũng rất khó bị bắt khi đã ở trong bể, và thậm chí có trường hợp chúng đập vỡ cả thành bể thủy tinh.",
+        "question": "Vì sao tôm tít lại bị xem là gây hại đối với các loài cá cảnh?"
+    },
+    {
+        "id": "0087-0007-0001_aug",
+        "is_answerable": true,
+        "answer": "bị loại bởi lý do sức khỏe năm 1968",
+        "GES": "S4",
+        "OES": [
+            "S2",
+            "S3",
+            "S4"
+        ],
+        "context": "S1: Trong thời kỳ Chiến tranh Việt Nam, Trump đủ điều kiện tham gia bốc thăm nhập ngũ. S2: Ông từng chia sẻ rằng mình gặp may vì số thăm rất cao. S3: Hồ sơ cho thấy dù có số thăm cao vào năm 1969, trước đó ông đã được hoãn nhập ngũ bốn lần với tư cách sinh viên, và sau khi tốt nghiệp năm 1968 ông tiếp tục được hoãn do lý do sức khỏe (ban đầu là 1-Y, sau chuyển thành 4-F). S4: Năm 1966, sau khi khám sức khỏe, ông từng được xếp loại đủ điều kiện nhập ngũ (1-A), nhưng sau đó bị loại bởi lý do sức khỏe năm 1968. S5: Trump cho biết tình trạng này liên quan đến \"gai xương\" ở chân.",
+        "question": "Vì sao dù có số thăm cao, Trump vẫn không phải tham gia chiến tranh Việt Nam năm 1969?"
+    },
+    {
+        "id": "0089-0003-0003_aug",
+        "is_answerable": true,
+        "answer": "do chúng đều là thành phần tự nhiên của cát bãi biển",
+        "GES": "S2",
+        "OES": [
+            "S1",
+            "S2"
+        ],
+        "context": "S1: Sau khi được khai thác từ nước biển ven bờ, khoáng vật zircon rắn được xử lý bằng các thiết bị cô đặc xoắn ốc để loại bỏ cát và sỏi dư thừa, đồng thời dùng thiết bị tách từ để loại bỏ ilmenit và rutile. S2: Các phụ phẩm còn lại sau quá trình này có thể được thải ra môi trường một cách an toàn do chúng đều là thành phần tự nhiên của cát bãi biển. S3: Zircon sau khi tinh lọc tiếp tục được chuyển hóa thành zirconi tinh khiết thông qua khí clo hoặc các tác nhân khác, rồi được nung kết cho đến khi đạt độ mềm phù hợp cho luyện kim.",
+        "question": "Vì sao các phụ phẩm từ quá trình tinh chế zircon có thể thải ra môi trường mà không gây hại?"
+    },
+    {
+        "id": "0092-0052-0003_aug",
+        "is_answerable": true,
+        "answer": "phần lớn bộ binh bị hạ trước khi kịp tới gần xe",
+        "GES": "S2",
+        "OES": [
+            "S1",
+            "S2"
+        ],
+        "context": "S1: Khi chiến tranh bắt đầu, một số đơn vị của Nam Triều Tiên được tổ chức thành các toán cảm tử, tiếp cận xe tăng T-34 để ném chất nổ vào ổ đại bác hoặc phía dưới thân xe, nơi lớp giáp mỏng hơn. S2: Tuy nhiên, chiến thuật này tỏ ra kém hiệu quả vì phần lớn bộ binh bị hạ trước khi kịp tới gần xe, và không đủ sức ngăn chặn các cuộc tấn công bằng thiết giáp của Bắc Triều Tiên. S3: Nhờ ưu thế về lực lượng xe tăng, quân đội Bắc Triều Tiên đã giành được nhiều thắng lợi trong giai đoạn đầu của cuộc chiến.",
+        "question": "Vì sao chiến thuật dùng quân cảm tử để đánh xe tăng lại không hiệu quả?"
+    },
+    {
+        "id": "0093-0010-0003_aug",
+        "is_answerable": true,
+        "answer": "không hoàn thành đúng nhiệm vụ được giao",
+        "GES": "S2",
+        "OES": [
+            "S1",
+            "S2"
+        ],
+        "context": "S1: Ủy ban 11 tháng 9 đã công bố báo cáo vào ngày 22 tháng 7 năm 2004, trong đó nêu rõ rằng FBI và Cơ quan Tình báo Trung ương (CIA) đã không chia sẻ và tham khảo thông tin tình báo liên quan đến những sự kiện có thể dẫn tới vụ khủng bố ngày 11 tháng 9 năm 2001. S2: Báo cáo này cũng chỉ trích mạnh mẽ Cục vì đã không hoàn thành đúng nhiệm vụ được giao, đồng thời yêu cầu cần có những cải cách nội bộ trong FBI. S3: Mặc dù FBI đồng ý với phần lớn các đề xuất, bao gồm việc để Giám đốc Tình báo Quốc gia giám sát, nhưng đến tháng 10 năm 2005, một số thành viên của Ủy ban 11/9 vẫn tiếp tục công khai chỉ trích rằng những thay đổi của FBI chỉ mang tính hình thức.",
+        "question": "Vì sao FBI lại bị đưa ra nhiều chỉ trích trong báo cáo của Ủy ban 11 tháng 9?"
+    },
+    {
+        "id": "0096-0005-0005_aug",
+        "is_answerable": true,
+        "answer": "Nó đáp ứng được một phần nhu cầu tổ chức hoạt động đời sống của các thành viên trong xã hội, đồng thời vẫn tôn trọng tự do cá nhân của các thành viên trong tổ chức",
+        "GES": "S6",
+        "OES": [
+            "S5",
+            "S6"
+        ],
+        "context": "S1: Tổ chức tự nguyện hoạt động dựa trên sự tham gia của các thành viên không nhận lương và thường không có cơ cấu tổ chức chặt chẽ hay hệ thống quyền lực mang tính cưỡng chế. S2: Chính vì đặc điểm tự nguyện này, các tổ chức như vậy ít bị ràng buộc nghiêm ngặt và thường thu hút được số lượng lớn người tham gia. S3: Nhờ sự đông đảo đó, họ cũng có khả năng huy động nguồn tài chính đáng kể thông qua đóng góp và tài trợ. S4: Các tổ chức tự nguyện có thể phát triển thành những cấu trúc phức tạp hơn, gọi là bộ máy quan liêu. S5: Thực tế cho thấy rằng các tổ chức như hội chăn nuôi, hội đồng hương hay hội phụ huynh đóng vai trò rất quan trọng trong xã hội. S6: Nó đáp ứng được một phần nhu cầu tổ chức hoạt động đời sống của các thành viên trong xã hội, đồng thời vẫn tôn trọng tự do cá nhân của các thành viên trong tổ chức.",
+        "question": "Vì sao tổ chức xã hội được xem là yếu tố không thể thiếu trong đời sống xã hội?"
+    },
+    {
+        "id": "0112-0001-0005_aug",
+        "is_answerable": true,
+        "answer": "những người làm việc cho viện đại học không phải làm gì nhiều ngoài việc tổ chức các kỳ thi cho các sinh viên đã được đào tạo ở nhiều trường đại học khác nhau",
+        "GES": "S9",
+        "OES": [
+            "S8",
+            "S9"
+        ],
+        "context": "S1: Tại Viện Đại học Bologna thời Trung cổ, tập thể giảng viên được gọi là collegium, còn tập thể sinh viên được gọi là universitas, mặc dù một số sinh viên cũng sinh sống trong các collegium. S2: Ở phần lớn các viện đại học vào cuối thời Trung cổ, collegium được hiểu là nơi cư trú dành cho sinh viên, đặc biệt là những người chuẩn bị tốt nghiệp với bằng cử nhân hoặc các học vị cao hơn. S3: Các trường đại học phát triển mạnh nhất tại các viện đại học Paris, Oxford và Cambridge. S4: Đến thế kỷ 13, những viện đại học này đều đã có các trường đại học, tiêu biểu như Sorbonne của Paris, Merton của Oxford và Peterhouse của Cambridge. S5: Vào khoảng năm 1500, rất ít sinh viên còn sống bên ngoài các trường đại học. S6: Các trường này sở hữu thư viện, trang thiết bị nghiên cứu khoa học và chi trả lương định kỳ cho tiến sĩ, gia sư để hỗ trợ sinh viên ôn thi. S7: Hoạt động giảng dạy tại các trường đại học dần vượt trội so với các viện đại học. S8: Những người làm việc cho viện đại học không phải làm gì nhiều ngoài việc tổ chức các kỳ thi cho các sinh viên đã được đào tạo ở nhiều trường đại học khác nhau.",
+        "question": "Vì sao sau năm 1500, hoạt động giảng dạy của viện đại học bị đánh giá là kém hơn so với các trường đại học?"
+    },
+    {
+        "id": "0115-0001-0004_aug",
+        "is_answerable": true,
+        "answer": "săn bắt nhiều để lấy da, lấy các tuyến để sử dụng như là thuốc hay nước hoa",
+        "GES": "S7",
+        "OES": [
+            "S6",
+            "S7"
+        ],
+        "context": "S1: Hải ly (tên khoa học: Castor) là một chi động vật có vú thuộc họ Hải ly, bộ Gặm nhấm. S2: Hiện nay, thuật ngữ này dùng để chỉ hai loài hải ly sống nửa nước nửa cạn và hoạt động chủ yếu về đêm, một loài phân bố ở Bắc Mỹ và loài còn lại ở châu Âu. S3: Chúng nổi tiếng với khả năng xây đập, đào kênh và tạo nơi ở. S4: Đây là loài gặm nhấm lớn thứ hai trên thế giới sau lợn nước. S5: Các bầy hải ly xây một hoặc hai con đập nhằm tạo ra vùng nước yên tĩnh và đủ sâu để tránh kẻ săn mồi, đồng thời giúp việc vận chuyển thức ăn và vật liệu xây dựng trên mặt nước thuận lợi hơn. S6: Trước đây, số lượng hải ly ở Bắc Mỹ ước tính hơn 60 triệu con, nhưng đến năm 1988 chỉ còn khoảng 6–12 triệu con, chủ yếu do săn bắt nhiều để lấy da, lấy các tuyến để sử dụng như là thuốc hay nước hoa.",
+        "question": "Vì sao số lượng hải ly ở Bắc Mỹ đã giảm mạnh trong lịch sử?"
+    }
+]

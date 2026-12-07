@@ -1,0 +1,1082 @@
+﻿[
+    {
+        "id": "0001-0004-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Ông Việt Phương, nguyên thư ký của Thủ tướng Phạm Văn Đồng, trong buổi họp báo giới thiệu sách của các nhà ngoại giao, đã tiết lộ rằng khi đàm phán hiệp định Geneva (1954), do đoàn Việt Nam không có điện đài nên Bộ trưởng Ngoại giao lúc đó là Phạm Văn Đồng đã mắc một sai lầm khi nhờ Trung Quốc chuyển các bức điện về nước, do vậy Trung Quốc biết hết các sách lược của Việt Nam và sử dụng chúng để ép Việt Nam ký hiệp định theo lợi ích của Trung Quốc. S2: Trong đàm phán Phạm Văn Đồng sử dụng phiên dịch Trung Quốc nên nội dung liên lạc giữa đoàn đàm phán và Trung ương, Trung Quốc đều biết trước và tìm cách ngăn chặn. S3: Ông Phạm Văn Đồng sau này cũng thừa nhận là đoàn Việt Nam khi đó quá tin đoàn Trung Quốc. S4: Tại hội nghị ấy, ông Đồng chỉ chủ yếu tiếp xúc với đoàn Liên Xô và đoàn Trung Quốc, trong khi Anh là đồng chủ tịch, quan điểm lại khác với Pháp, nhưng ông lại không tranh thủ, không hề tiếp xúc với phái đoàn Anh.",
+        "question": "Nguyên nhân nào dẫn đến các sai lầm mà Việt Phương mắc phải?"
+    },
+    {
+        "id": "0004-0003-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Mọi vi xử lý hay họ vi xử lý đều có những tập chỉ thị mã máy riêng biệt. S2: Các chỉ thị này là các mẫu bit được thiết kế tương ứng với những lệnh khác nhau của máy tính. S3: Do đó, những tập chỉ thị này là riêng biệt của một lớp vi xử lý thuộc cùng một kiến trúc máy tính. S4: Những thiết kế vi xử lý kế thừa thường bao gồm các chỉ thị của vi xử lý tiền nhiệm cùng với các chỉ thị mới. S5: Đôi khi, các thiết kế kế thừa lại loại bỏ hay thay đổi chức năng một số mã chỉ thị (vì chúng cần dùng cho mục đích mới), gây ảnh hưởng đến sự đồng bộ mã nguồn ở một mức độ nhất định. S6: Thậm chí, các vi xử lý đồng bộ cận hoàn toàn cũng có những sự biến đổi hành vi đối với một số chỉ thị, nhưng điều này rất hiếm xảy ra. S7: Các hệ thống còn có thể khác nhau ở một số thành phần khác như phương thức sắp xếp bộ nhớ, hệ điều hành hay thiết bị ngoại vi. S8: Vì các chương trình hay phụ thuộc vào các yếu tố này, các hệ thống khác nhau khó có thể chạy cùng một mã máy, ngay cả khi chúng sử dụng cùng một loại vi xử lý.",
+        "question": "Tại sao mặc dù gây ra những ảnh hưởng nhất định, nhưng các thiết kế thiết bị ngoại vi vẫn loại bỏ hay thay đổi tính năng mã chỉ thị?"
+    },
+    {
+        "id": "0005-0020-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Khi chiến tranh lại bùng phát năm 1282, nó mang một tính chất hoàn toàn khác. S2: Đối với người Wales, cuộc chiến tranh này đe dọa đến bản sắc dân tộc của họ, đặc biệt bị kích động bởi nỗ lực áp đặt luật pháp Anh lên thần dân Wales. S3: Với Edward, đây là một cuộc chiến tranh xâm lược chứ không đơn phản chỉ là cuộc viễn chinh mang tính trừng phạt như chiến dịch trước. S4: Chiến tranh bắt đầu với một cuộc nổi loạn của Dafydd, người bất mãn với những phần thưởng mà ông ta cho là không tương xứng từ Edward năm 1277.",
+        "question": "Vì sao người Wales lại gây nên cuộc nổi loạn?"
+    },
+    {
+        "id": "0005-0047-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Những người Scots thua trận, bị người Pháp bí mật thúc đẩy, kêu gọi đức Giáo hoàng, xác nhận tuyên bố chúa tể Scotland không dành cho người Anh. S2: Sắc chỉ của Giáo hoàng gửi cho vua Edward đã bị người đại diện của ông từ chối trong Barons' Letter năm 1301. S3: Người Anh lập kế hoạch khuất phục vương quốc này bằng những cách khác. S4: Tuy nhiên năm 1303, một thỏa thuận hòa bình đạt được giữa Anh và Pháp, cũng chính thức phá vỡ liên minh Pháp-Scotland. S5: Robert the Bruce, cháu nội của người đòi ngôi vua năm 1291, đứng về phía người Anh vào mùa đông những năm 1301–02. S6: Trước 1304, hầu hết các nhà quý tộc Scotland tuyên bố trung thành với Edward, và năm đó người Anh lập kế hoạch chiếm lại Cầu Stirling. S7: Một chiến thắng lớn đã đến năm 1305 khi Wallace bị Sir John de Menteith phản bội và bắt nộp cho người Anh, ông bị dẫn đến London và bị xử tử một cách công khai. S8: Bấy giờ Scotland phần lớn nằm trong tay người Anh, Edward bổ nhiệm người Anh và các cộng tác người Scots cai trị đất nước.",
+        "question": "Chiến thắng của quân Wales vào năm 1305 trước Wallace bắt nguồn từ nguyên nhân nào?"
+    },
+    {
+        "id": "0005-0051-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Di thể của Edward I được đưa về phía nam, quàn tại Waltham Abbey, trước khi được an táng ở Tu viện Westminster vào ngày 27 tháng 10. S2: Có không nhiều tư liệu về lễ tang của ông, nó tiêu tốn £473. S3: Mộ phần của Edward có vẻ khác thường khi được dựng lên bằng đá cẩm thạch Purbeck, nhưng lại không có hình nộm hoàng gia, có thể là do kết quả của việc thâm hụt ngân sách hoàng gia sau khi nhà vua giá băng. S4: Quan tài bình thường có thể đã được bao phủ bởi những tấm vải đắt tiền, và ban đầu có thể được bao quanh bởi bức chạm khắc bán thân và những hình ảnh tôn giáo, tất cả đều bị thất lạc. S5: Hội khảo cổ Antiquaries khai quật ngôi mộ năm 1774, tìm thấy di thể của nhà vua đã được bảo quản tốt qua 467 năm, và nhân dịp đó xác định được chiều cao thực sự của quốc vương. S6: Dấu vết của dòng chữ tiếng Latin Edwardus Primus Scottorum Malleus hic est, 1308. Pactum Serva (\"Đây là Edward I, Kẻ đánh bại người Scots, 1308. Y theo lời thề\"), vẫn có thể nhìn thấy được ở phần bên của lăng mộ, đề cập đến lời thề của ông là sẽ trả thù cuộc nổi loạn của Robert the Bruce. S7: Việc này dẫn đến Edward có biệt danh \"Kẻ đánh bại người Scots\" bởi các nhà sử học, nhưng không phải là ngay từ đương thời, nó được đặt bởi Cha xứ John Feckenham vào thế kỉ XVI.",
+        "question": "Tại sao mộ phần của Edward lại không có hình nộm lăng mộ?"
+    },
+    {
+        "id": "0006-0029-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Giao thông ở Nhật Bản rất hiện đại và phát triển cao. S2: Ngành giao thông vận tải của Nhật Bản nổi bật vì hiệu quả năng lượng của nó: nó sử dụng ít năng lượng hơn trên mỗi đầu người so với các nước khác, nhờ vào một tỷ lệ cao của giao thông vận tải đường sắt và khoảng cách đi lại trung bình ngắn hơn. S3: Nhật Bản sử dụng giao thông bên trái. S4: Vào năm 2004 ở Nhật Bản có khoảng 1.177.278 km (731.683 miles) đường bộ, 173 sân bay, 23.577 km (14.653 miles) đường sắt. S5: Phương tiện đường không được hoạt động chủ yếu bởi All Nippon Airways (ANA) và Japan Airlines (JAL). S6: Đường sắt được điều khiển bởi Japan Railways. S7: Hệ thống đường sắt cao tốc Shinkansen của Nhật Bản nổi tiếng thế giới bởi sự an toàn và đúng giờ. S8: Có 176 sân bay tại Nhật, và sân bay lớn nhất trong nước, sân bay quốc tế Tokyo, là sân bay bận rộn nhất châu Á. S9: Cổng quốc tế lớn nhất là sân bay Quốc tế Narita (khu vực Tokyo), sân bay Quốc tế Kansai (khu vực Osaka/Kobe/Kyoto), và sân bay Quốc tế Chūbu (khu vực Nagoya). S10: Các cảng lớn nhất bao gồm cảng Nagoya.",
+        "question": "Vì sao ngành giao thông vận tải của Tokyo nổi tiếng?"
+    },
+    {
+        "id": "0008-0008-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Trong cùng năm, Mileva Marić, người vợ tương lai của Einstein, cũng vào trường ETH để học làm giáo viên Toán và Vật lý, và là thiếu nữ duy nhất trong 6 sinh viên của lớp học. S2: Tình bạn của hai người phát triển thành tình yêu trong các năm sau đó và họ đã cùng nhau đọc các sách Vật lý mà Einstein đang quan tâm đến. S3: Năm 1900, Einstein tốt nghiệp cử nhân sư phạm ETH Zurich, nhưng Marić lại trượt bài thi do có điểm kém trong chuyên đề Lý thuyết hàm. S4: Đã có những ý kiến cho rằng Mileva Marić hỗ trợ cùng Einstein trong các bài báo đột phá năm 1905, nhưng các nhà lịch sử Vật lý học không tìm thấy một chứng cứ nào cho những đóng góp của bà.",
+        "question": "Tại sao Einstein lại trượt bài thi?"
+    },
+    {
+        "id": "0008-0016-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Tháng 2 năm 1933 khi đang thăm Hoa Kỳ, Einstein đã quyết định không trở lại nước Đức do Đảng Quốc xã lên nắm chính quyền. S2: Trước đó ông đến thăm các trường đại học Hoa Kỳ vào đầu năm 1933 và chuyến thăm lần thứ ba kéo dài hai tháng ở Viện Công nghệ California ở Pasadena. S3: Ông và bà Elsa trở lại Bỉ bằng tàu biển vào cuối tháng 3. S4: Trong chuyến hành trình, ông nghe được tin ngôi nhà và chiếc thuyền buồm của ông ở Berlin đã bị đảng viên Quốc xã tịch thu. S5: Khi đến Antwerp vào ngày 28 tháng 3, ông đã đến lãnh sự quán Đức và chính thức từ bỏ quyền công dân Đức.",
+        "question": "Tại sao Elsa quyết định không trở lại nước Đức?"
+    },
+    {
+        "id": "0010-0004-0005",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Trước khi Thế chiến II kết thúc, vùng sau này sẽ được gọi là Đông Đức trên thực tế nằm ở trung tâm nhà nước Đức và vì thế được gọi là \"Mitteldeutschland\" (Trung hay Trung Đức). S2: Ở phía đông của các con sông Oder và Neisse là các tỉnh Phổ rộng lớn: Pomerania, Đông Phổ, Tây Phổ, Thượng Silesia và Hạ Silesia, và phía đông Neumark của Brandenburg. S3: Trong Thế chiến II, các lãnh đạo Đồng Minh quyết định tại Hội nghị Yalta rằng biên giới Ba Lan thời hậu chiến sẽ được di chuyển về hướng tây đến giới tuyến Oder-Neisse, và \"Trung Đức\" cũ khi đó trên thực tế là giới hạn phía đông của nước Đức.",
+        "question": "Nguyên nhân mà nước Đức được gọi là \"Mitteldeutschland\" là gì?"
+    },
+    {
+        "id": "0010-0007-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Khi nước Đức bị phân chia sau chiến tranh, Berlin, thủ đô cũ của Đức, bị chia thành bốn khu vực. S2: Đông Đức và phần còn lại của Khối Đông Âu coi Đông Berlin là thủ đô của Đông Đức, dù về mặt pháp lý điều này bị tranh cãi bởi các Đồng Minh phương Tây bởi toàn bộ thành phố về chính thức bị coi là một lãnh thổ chiếm đóng bị quản lý bởi thiết quân luật thông qua Hội đồng Kiểm soát Đồng Minh. S3: Trên thực tế, Hội đồng Kiểm soát Đồng Minh nhanh chóng trở nên bất hoà khi cuộc Chiến tranh Lạnh trở nên căng thẳng, và chính phủ Đông Đức bỏ qua những giới hạn kỹ thuật của luật pháp về việc Đông Berlin sẽ liên kết thế nào với Cộng hoà Dân chủ Đức.",
+        "question": "Vì sao Đồng Minh phương Tây lại tranh cãi với việc người dân xem Berlin là thủ đô của Đông Đức?"
+    },
+    {
+        "id": "0010-0023-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Ngành công nghiệp điện ảnh đáng chú ý vì nó sản xuất ra Ostern, hay những bộ phim kiểu phương Tây. S2: Thổ dân da đỏ trong những bộ phim này thường đóng vai trò những người bị đuổi khỏi đất đai và chiến đấu cho các quyền lợi của mình, trái ngược với các phim về người Mỹ miền Tây, nơi người da đỏ thường không hề được đề cập tới hoặc được thể hiện như những kẻ man rợ, hung ác. S3: Người Nam Tư thường đóng vai người da đỏ, vì một số lượng nhỏ người da đỏ châu Mỹ sống ở Đông Âu. S4: Gojko Mitić rất nổi tiếng trong những kiểu vai này, thường đóng vai thủ lĩnh ngay thẳng, tốt bụng và quyến rũ (\"Die Söhne der großen Bärin\" đạo diễn bởi Josef Mach). S5: Ông đã trở thành một vị thủ lĩnh Sioux huyền thoại khi tới thăm Hoa Kỳ hồi thập niên 90 và một đoàn làm phim đã tháp tùng ông thể hiện bộ lạc trong những bộ phim của ông. S6: Diễn viên và ca sĩ Mỹ Dean Reed, một người di cư sống ở Đông Đức, cũng đóng vai trong nhiều bộ phim. S7: Những bộ phim này là một phần của hiện tượng sản xuất những bộ phim ở châu Âu về quá trình thực dân hoá châu Mỹ. S8: Xem thêm Spaghetti Western và các bộ phim Tây Đức Winnetou (chuyển thể từ các tiểu thuyết của Karl May).",
+        "question": "Nguyên nhân tạo nên sự chú ý cho ngành công nghiệp điện tử là gì?"
+    },
+    {
+        "id": "0011-0012-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Marx chuyển tới London tháng 5 năm 1849 và ở lại đó trong phần còn lại của cuộc đời. S2: Trong vài năm đầu ông và gia đình sống rất nghèo khổ. S3: Ông làm việc một thời gian ngắn như một cộng tác viên cho tờ New York Tribune năm 1851. S4: Ông xin nhập quốc tịch Anh nhưng bị chính quyền sở tại bác bỏ vì coi ông là \"một người Đức chuyên xúi bẩy\", và vận động cho tư tưởng cộng sản nên \"khó có thể thành kẻ trung thành với Nhà Vua\", và không có thu nhập. S5: Gia đình ông phải sống dựa vào tiền trợ cấp từ Friedrich Engels. S6: Marx cũng đã từ bỏ quốc tịch Phổ và không được chính phủ Phổ cho tái nhập tịch. S7: Tại London Marx chú tâm vào hai hoạt động: tổ chức cách mạng, và cố gắng tìm hiểu kinh tế chính trị và chủ nghĩa tư bản. S8: Ông đã đọc nghiên cứu của Engels về giai cấp lao động. S9: Trong thời gian này, Marx tạm ngừng nghiên cứu triết học và hoạt động cho Quốc tế cộng sản I. S10: Ông được bầu vào Tổng Hội đồng của tổ chức này tại kỳ họp đầu tiên của nó năm 1864. S11: Ông hoạt động đặc biệt tích cực để chuẩn bị cho các Đại hội hàng năm của Quốc tế cộng sản và lãnh đạo cuộc đấu tranh chống lại phe vô chính phủ của Mikhail Bakunin (1814–1876). S12: Dù Marx chiến thắng trong cuộc đấu tranh này, việc chuyển trụ sở của Tổng Hội đồng từ London sang New York năm 1872, được Marx ủng hộ, khiến Quốc tế cộng sản suy tàn. S13: Sự kiện chính trị quan trọng nhất trong thời gian tồn tại của Quốc tế cộng sản là Công xã Paris năm 1871 khi các công dân Paris nổi dậy chống chính phủ và chiếm giữ thành phố trong hai tháng. S14: Về cuộc đàn áp đẫm máu với cuộc nổi dậy này, Marx đã viết một trong những cuốn sách nhỏ nổi tiếng nhất của ông, Cuộc nội chiến ở Pháp, với lập trường bảo vệ Công xã.",
+        "question": "Vì sao Marx không được nhập quốc tịch Đức?"
+    },
+    {
+        "id": "0011-0032-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Sáu năm sau cái chết của Marx, Engels và những người khác đã thành lập \"Quốc tế cộng sản hai\" như một cơ sở để tiếp tục hoạt động chính trị. S2: Tổ chức này chứng tỏ thành công hơn nhiều so với Quốc tế cộng sản một: nó bao gồm các đảng công nhân, đặc biệt là Đảng Dân chủ Xã hội Đức lớn và thành công, chủ yếu thể hiện một viễn cảnh Marxist. S3: Quốc tế cộng sản hai sụp đổ năm 1914, tuy nhiên, một phần bởi một số thành viên đã quay sang với \"chủ nghĩa xã hội cách mạng\" của Eduard Bernstein, và một phần bởi những sự chia rẽ do Thế chiến I gây ra.",
+        "question": "Vì sao giai cấp cộng sản sụp đổ?"
+    },
+    {
+        "id": "0011-0034-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Marx tin rằng cách mạng vô sản sẽ diễn ra trước hết ở những xã hội công nghiệp tiên tiến như Pháp, Đức và Anh, nhưng Lenin cho rằng trong thời đại của chủ nghĩa đế quốc, và bởi \"quy luật phát triển không đều\", theo đó nước Nga một mặt có một xã hội nông nghiệp lạc hậu, nhưng mặt khác lại có một trong số những vấn đề mới nhất của nền công nghiệp, \"dây xích\" có thể đứt ở điểm yếu nhất của nó, đó là, trong cái gọi là các quốc gia \"lạc hậu\", và sau đó gây ra cách mạng tại các xã hội công nghiệp phát triển tại châu Âu, nơi xã hội đã sẵn sàng cho chủ nghĩa xã hội, và sau đó nó lại giúp đỡ trở lại cho nhà nước công nhân tại Nga.",
+        "question": "Theo Lenin vì sao nước Đức có xã hội nông nghiệp lạc hậu?"
+    },
+    {
+        "id": "0013-0017-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Vào năm 1736, Đế quốc Ottoman lại phải lâm chiến với Áo, và nước Áo thất bại. S2: Lúc này danh tướng Eugène xứ Savoie đã qua đời, do đó tinh thần quân Áo suy sụp, tổ chức kém cỏi, nên đại bại, và đồng minh của họ là Nga đạt lợi thế hơn trong cuộc chiến tranh này. S3: Sau này, cuộc Chiến tranh Bảy năm (1756 - 1763) bùng nổ ở châu Âu. S4: Vua nước Phổ là Fryedrich II Đại Đế phải chống chọi với liên quân Nga - Áo - Pháp - Thụy Điển. S5: Nền quân chủ Phổ bị suy sụy nghiêm trọng, nhiều lãnh thổ của nước này bị rơi vào tay địch quân. S6: Vua Friedrich II Đại Đế trong vòng nhiều năm đã đàm phán với Đế quốc Ottoman và người Tartar, nhưng rồi ông chẳng thấy quân Thổ - Tartar đâu. S7: Tuyệt vọng, nhà vua quyết định chờ quân Thổ - Tartar kéo đến vào tháng 2 năm 1762, nếu không ông sẽ nhận lấy cái chết anh dũng của Cato Trẻ. S8: Nhưng rồi liên quân chống Phổ đã tan rã và vua Friedrich II Đại Đế giành thắng lợi. S9: Sau năm 1768, khi tình hình Vương quốc Ba Lan và Đại Công quốc Litva bất ổn, người Thổ Nhĩ Kỳ cũng can thiệp vào. S10: Nhưng rồi ba nước Vương quốc Phổ, Áo và Nga đã tiến hành cuộc chia cắt Ba Lan lần thứ nhất vào năm 1772.",
+        "question": "Tại sao tinh thần quân Âu suy sụp?"
+    },
+    {
+        "id": "0016-0005-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Năm 1709, người thợ chế tạo harpsichord người Ý Bartolomeo Cristofori chế tạo chiếc dương cầm đầu tiên trên thế giới gọi là piano et forte (nhẹ và mạnh). S2: Không lâu sau, những người thợ khác tạo ra những chiếc pianoforte với búa. S3: Tiếp đó, pianoforte thay thế harpsichord và clavichord bởi nó có những ưu điểm mà các nhạc cụ phím khác không có. S4: Fortepiano là một nhạc cụ dây-búa có khả năng tạo ra những sự thay đổi âm thanh nhỏ thông qua sự bấm phím mạnh hay nhẹ của người chơi. S5: Đến khoảng năm 1850, từ \"fortepiano\" được thay thế bởi từ \"piano\". S6: Vào những năm đầu thế kỉ 18, dương cầm không mấy thu hút được sự chú ý và ủng hộ. S7: J.S. Bach có lẽ thích clavichord, nhạc cụ mà ông đã quen chơi và cũng là nhạc cụ chơi dễ hơn.",
+        "question": "Tại sao Bach lại thích đàn Guitar hơn so với dương cầm?"
+    },
+    {
+        "id": "0018-0015-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Những người ủng hộ các cải cách của Atatürk và những người theo chủ nghĩa Hồi giáo đại diện cho hai cực về vai trò của tôn giáo trong sinh hoạt công cộng. S2: Quan điểm của phe thân Atatürk về đại thể là kết hợp một loại chế độ dân chủ với một hiến pháp tách khỏi tôn giáo và phương thức sinh hoạt thế tục Tây phương hóa, trong khi ủng hộ can thiệp của nhà nước trong kinh tế, giáo dục, và các dịch vụ công cộng khác. S3: Từ thập niên 1980, gia tăng bất bình đẳng thu nhập và phân biệt đẳng cấp khiến chủ nghĩa dân túy Hồi giáo nổi lên, đây là một phong trào mà theo lý thuyết ủng hộ nghĩa vụ với nhà cầm quyền, đoàn kết cộng đồng và công bằng xã hội.",
+        "question": "Lý do nào làm cho chủ nghĩa dân túy xuất hiện?"
+    },
+    {
+        "id": "0018-0025-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Các ngọn núi gần bờ biển ngăn các ảnh hưởng Địa Trung Hải mở rộng đến nội lục, khiến miền trung cao nguyên Anatolia có khí hậu lục địa với các mùa tương phản mạnh. S2: Mùa đông tại phần phía đông của cao nguyên đặc biệt khắc nghiệt. S3: Nhiệt độ −30 đến −40 °C (−22 đến −40 °F) có thể xuất hiện tại miền đông Anatolia. S4: Tại phía tây, nhiệt độ trung bình mùa đông dưới 1 °C (34 °F). S5: Mùa hè nóng và khô, với nhiệt độ thường trên 30 °C (86 °F) vào ban ngày. S6: Lượng giáng thủy trung bình năm là khoảng 400 mm, thay đổi theo độ cao. S7: Các khu vực khô nhất là đồng bằng Konya và đồng bằng Malatya, tại đó lượng mưa hàng năm thường dưới 300 mm (12 in). S8: Tháng 5 thường là tháng mưa nhiều nhất, còn tháng 7 và tháng 8 là các tháng khô nhất.",
+        "question": "Vì sao khí hậu của miền tây cao nguyên Anatolia khắc nghiệt?"
+    },
+    {
+        "id": "0018-0037-0005",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Văn hóa Thổ Nhĩ Kỳ rất đa dạng, là một sự pha trộn của các yếu tố khác nhau đến từ văn hóa và truyền thống Thổ Oğuz, Anatolia, Ottoman (tiếp nối văn hóa Hy-La và Hồi giáo) và phương Tây- bắt đầu khi Ottoman Tây hóa và vẫn tiếp tục cho đến nay. S2: Nguồn gốc của sự pha trộn này bắt đầu khi dân tộc và văn hóa Thổ tiếp xúc với văn hóa của các dân tộc cư trú trên hành trình mà họ di cư từ Trung Á về phía tây. S3: Văn hóa Thổ Nhĩ Kỳ là một sản phẩm của các nỗ lực kiến thiết một quốc gia phương Tây \"hiện đại\", trong khi duy trì tôn giáo truyền thống và các giá trị lịch sử.",
+        "question": "Lý do của việc văn hóa Tây hóa pha trộn các nền văn hóa khác là gì?"
+    },
+    {
+        "id": "0019-0007-0005",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Mối quan hệ giữa nguồn gốc và tiến hóa giữa 3 nhóm chính của động vật lưỡng cư là vấn đề vẫn còn tranh cãi. S2: Một nghiên cứu phát sinh loài phân tử năm 2005 dựa trên việc phân tích rDNA đề nghị rằng kỳ giông và ếch giun có quan hệ gần hơn so với các loài trong bộ không đuôi. S3: Nó cũng cho thấy rằng sự phân nhánh của 3 nhóm này đã diễn ra trong Đại Cổ sinh (Paleozoi) hoặc đầu Đại Trung sinh (Mesozoi) (cách nay khoảng 250 triệu năm), trước khi siêu lục địa Pangaea tan rã và ngay sau khi sự phân nhánh của chính từ các vây thùy. S4: Sự diễn ra ngắn trong giai đoạn này, và sự phân nhánh nhanh chóng có thể làm cho sự khan hiếm tương đối của các hóa thạch lưỡng cư nguyên thủy. S5: Có một khoảng trống lớn về hóa thạch nhưng sự phát hiện ra ếch nguyên thủy vào Permi sớm ở Texas năm 2008 đã cung cấp một liên kết bị mất đi với những đặc điểm của ếch hiện đại. S6: Phân tích phân tử đề nghị rằng sự phân nhánh ếch-kỳ giông đã diễn ra sớm hơn so với các bằng chứng cổ sinh vật.",
+        "question": "Tại sao đặc điểm của động vật lưỡng cư nguyên thủy lại hiếm gặp?"
+    },
+    {
+        "id": "0021-0003-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Sự phát triển của các thành phố đồng nghĩa với sự đi lên của nền văn minh. S2: Nền văn minh xuất hiện sớm nhất là ở vùng Lưỡng Hà(3500 năm TCN). S3: Tiếp sau là nền văn minh Ai Cập cổ đại dọc dòng sông Nin (3000 năm TCN) và văn minh lưu vực sông Ấn ở thung lũng sông Ấn (hiện tại là Ấn Độ và Pakistan; 2500 năm TCN). S4: Các xã hội này phát triển dựa trên một số đặc điểm thống nhất, gồm một chính quyền trung ương, một nền kinh tế và cấu trúc xã hội phức tạp, hệ thống ngôn ngữ và chữ viết phức tạp, nền văn hóa và tôn giáo khác biệt. S5: Chữ viết là mấu chốt trong lịch sử phát triển của loài người, vì nó giúp chính quyền của các thành phố biểu đạt ý nghĩ dễ dàng hơn.",
+        "question": "Vì sao mấu chốt của quá trình thành phố phát triển là chữ viết?"
+    },
+    {
+        "id": "0021-0011-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Khởi phát nền văn minh Trung Quốc nằm cách không xa sông Hoàng Hà (dọc theo sông Trường Giang) do xung quanh khu vực tìm thấy nhiều di tích của thời Trung Quốc tiền sử. S2: Các nền văn minh thời đại đồ đá mới tìm thấy được ở Trung Quốc là văn minh Bành Đầu Sơn (Pengtoushan) (sông Trường Giang) và văn minh Bùi Lý Cương (Kebudayaan Peiligang), tất cả chúng đều xuất hiện khoảng 7000 năm TCN hoặc sớm hơn. S3: Giai đoạn văn hóa Bành Đầu Sơn khó xác định, kết quả các tính toán cho biến thiên từ 9000-5500 năm TCN, tại di chỉ của nền văn hóa này tìm thấy dấu tích của lúa gạo từ khoảng 7000 năm TCN. S4: Tại di chỉ Giả Hồ (Jiahu) cổ đại tìm thấy vài bằng chứng về việc trồng lúa. S5: Một khám phá quan trọng tại Giả Hồ là cây sáo cổ có niên đại khoảng 7000-6000 năm TCN. S6: Văn minh Bùi Lý Cương là một trong những nền văn minh lâu đời nhất tại Trung Quốc có sản xuất đồ gốm. S7: Cả nền văn minh Bành Đầu Sơn và nền văn minh Bùi Lý Cương đều phát triển hoạt động trồng Kê, chăn nuôi, lưu trữ và phân phối thực phẩm. S8: Bằng chứng khảo cổ cũng cho thấy sự hiện diện của các thợ thủ công, đày tớ. S9: Lối chữ hình vẽ (Pictogram) được cho là khởi đầu của hệ thống chữ viết Trung Quốc bắt nguồn từ các hoạt động nông nghiệp và chăn nuôi tại Trung Quốc. S10: Tại di chỉ Giả Hồ tìm thấy một số lối chữ hình vẽ, nó không được xem là có hệ thống chữ viết nhưng những ký hiệu đó dẫn đến hệ thống chữ viết.",
+        "question": "Vì sao các thợ thủ công đưa ra kết luận nền văn minh Trung Quốc cách không xa sông Hoàng Hà?"
+    },
+    {
+        "id": "0021-0024-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Nông nghiệp cũng tạo nên và cho phép sự tích trữ lương thực thặng dư có thể dùng để cung cấp cho những người không dính dáng trực tiếp tới việc sản xuất lương thực. S2: Sự phát triển của nông nghiệp cho phép sự xuất hiện của những thành phố đầu tiên. S3: Chúng là những trung tâm của quốc gia và hầu như không tự mình sản xuất ra lương thực. S4: Các thành phố là những kẻ ăn bám và được cung cấp lương thực từ những vùng nông thôn xung quanh, nhưng trái lại nó cung cấp sự bảo vệ quân sự ở nhiều mức độ khác nhau.",
+        "question": "Một phần nguyên nhân để các thành phố nông nghiệp được ra đời là gì?"
+    },
+    {
+        "id": "0022-0010-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Cơ Đốc giáo dưới dạng Tín điều Nicea trở thành tôn giáo chính thức của đế quốc vào năm 380, được gọi là Sắc lệnh Thessalonica. S2: Theodosius I là hoàng đế cuối cùng của La Mã thống nhất: Sau khi ông mất vào năm 395 hai con trai của ông là Arcadius và Honorius phân chia đến quốc thành hai phần phía tây và phía đông. S3: Trị sở của chính phủ Đế quốc Tây La Mã được chuyển đến Ravenna sau cuộc bao vây Milano vào năm 402. S4: Trong thế kỷ 5, các hoàng đế trong thập niên 430 hầu hết cư trú tại Roma. S5: Roma bị mất vị thế trung tâm trong cai quản đế quốc, và bị người Visigoth dưới quyền Alaric I cướp phá vào năm 410, song chịu rất ít tổn thất về vật chất, và hầu hết chúng được tu sửa. S6: Các giáo hoàng tô điểm cho thành phố bằng các vương cung thánh đường cỡ lớn, như Santa Maria Maggiore (cộng tác với các hoàng đế). S7: Dân số thành phố giảm từ 800000 xuống 450000-500000 khi thành phố bị người Vandal dưới quyền Genseric cướp phá vào năm 455. S8: Các hoàng đế yếu đuối trong thế kỷ 5 không thể ngăn nổi việc suy sụp, và Đế quốc Tây La Mã kết thúc vào ngày 22 tháng 8 năm 476 khi Romulus Augustus bị phế truất, đối với nhiều sử gia đây là mốc khởi đầu Trung cổ.",
+        "question": "Tại sao lại xem Theodosius I là vị hoàng đế cuối cùng của Đế quốc Trung cổ?"
+    },
+    {
+        "id": "0022-0011-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Giám mục Roma được gọi là Giáo hoàng, và Roma là nơi quan trọng từ thời kỳ đầu của Cơ Đốc giáo do hai tông đồ Pedro và Paulo tử đạo tại đây. S2: Các giám mục của Roma cũng được nhìn nhận là những người kế thừa của Pedro. S3: Thành phố do đó tăng tầm quan trọng với vị thế là trung tâm của Giáo hội Công giáo. S4: Sau khi Đế quốc Tây La Mã sụp đổ vào năm 476, Roma ban đầu nằm dưới quyền kiểm soát của Odoacer và sau đó là bộ phận của Vương quốc Ostrogoth trước khi qua tay Đông La Mã sau Chiến tranh Gothic (535-554), song cuộc chiến này tàn phá thành phố. S5: Dân số Roma suy giảm từ hơn một triệu vào năm 210 xuống 500.000 vào năm 273 và còn 35.000 sau Chiến tranh Gothic, làm giảm quy mô thành phố còn một nhóm các toà nhà có người ở nằm rải rác trên một khu vực lớn các tàn tích và vườn tược.",
+        "question": "Tại sao lại xem Roma là nơi quan trọng chiến tranh đầu của Cơ Đốc giáo?"
+    },
+    {
+        "id": "0022-0035-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Mặc dù ngày nay chỉ liên hệ với tiếng Latinh, song Roma cổ đại thực tế là đa ngôn ngữ. S2: Trong thời cổ xưa nhất, các bộ lạc Sabini và các bộ lạc Latinh chia sẻ khu vực Roma ngày nay. S3: Ngôn ngữ Sabini thuộc nhóm Ý, cùng với tiếng Etrusca- ngôn ngữ chính của ba vị quốc vương cuối cùng cai trị thành phố cho đến khi thiết lập chế độ cộng hoà vào năm 509 TCN. S4: Urganilla, hay Plautia Urgulanilla, vợ của Hoàng đế Claudius, được cho là một người nói tiếng Etrusca sau mốc này nhiều thế kỷ, theo như lời của Suetonius về Claudius. S5: Tuy nhiên, tiếng Latinh, dưới nhiều dạng tiến hoá khác nhau, là ngôn ngữ chính của Roma cổ đại, song do thành phố có nhiều di dân, nô lệ, cư dân, công sứ, đại sứ từ nhiều nơi trên thế giới nên trở thành khu vực đa ngôn ngữ. S6: Nhiều người Roma có giáo dục cũng nói tiếng Hy Lạp, và tồn tại các cộng đồng Hy Lạp, Syria và Do Thái lớn tại nhiều nơi của Roma ngay từ trước khi thành lập Đế quốc.",
+        "question": "Nguyên nhân do đâu mà Roma lại trở thành nơi có nhiều chế độ?"
+    },
+    {
+        "id": "0022-0069-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Có ba sân bay phục vụ tại Roma. S2: Sân bay quốc tế liên lục địa Leonardo Da Vinci là sân bay chính của Ý và thường được gọi là \"Sân bay Fiumicino\", vì nó nằm trong comune Fiumicino gần phía Tây Nam của Roma. S3: Sân bay thứ hai là Ciampino Roma, trước đây là một sân bay dân sự và quân sự kết hợp, thường được gọi là \"Sân bay Ciampino\" vì nó nằm bên cạnh Ciampino về phía Đông Nam Roma. S4: Sân bay thứ ba là Roma-Urbe, một sân bay nhỏ có lưu lượng thấp nằm cách khoảng 6 km về phía Bắc trung tâm thành phố, dành riêng phục vụ cho hầu hết máy bay trực thăng và các chuyến bay tư nhân.",
+        "question": "Tại sao sân bay nhỏ Leonardo Da Vinci lại được gọi với cái tên là \"Sân bay Fiumicino\"?"
+    },
+    {
+        "id": "0023-0002-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Khoáng vật này có mặt như là các tinh thể đẳng cực thường xuất hiện dưới dạng các khối lập phương. S2: Các mặt của lập phương có thể có sọc (các đường song song trên mặt tinh thể hay mặt cát khai) do kết quả của sự xen kẽ các khối lập phương với các mặt diện pyrit. S3: Pyrit cũng hay xuất hiện dưới dạng các tinh thể bát diện và dạng diện pyrit (hình thập nhị diện với các mặt ngũ giác). S4: Nó có mặt gãy hơi không đều và concoit, độ cứng Mohs khoảng 6–6,5, tỷ trọng riêng khoảng 4,95–5,10. S5: Nó giòn và có thể nhận dạng trên thực địa do có mùi đặc trưng để phân biệt, được giải phóng ra khi mẫu vật bị tán nhỏ.",
+        "question": "Vì sao trên tinh thể pyrit, các mặt của bát diện lại có sọc?"
+    },
+    {
+        "id": "0027-0014-0004",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Trung tâm thành phố có một số công trình, khu phố được xây dựng to đẹp và sang trọng, tuy nhiên, các công trình này chủ yếu do Pháp xây dựng từ thập niên 1940, các khu nhà mới rất ít được xây dựng kể từ sau năm 1950, trong khi đó dân cư nông thôn đổ về thành thị tìm việc và tránh chiến sự khiến một số khu vực ở Sài Gòn dần trở thành những khu ổ chuột khổng lồ. S2: Khảo sát cho thấy khoảng 40% dân số khu vực Sài Gòn khi đó (tức khoảng 1,2 triệu người) phải sống tại khu ổ chuột với những điều kiện về y tế, vệ sinh rất kém",
+        "question": "Việc hình thành những khu y tế bắt nguồn từ những nguyên nhân gì?"
+    },
+    {
+        "id": "0027-0036-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Tình trạng ngập lụt trong trung tâm thành phố đang ở mức báo động cao, xảy ra cả trong mùa khô. S2: Diện tích khu vực ngập lụt khoảng 140 km² với 85% điểm ngập nước nằm ở khu vực trung tâm thành phố. S3: Thiệt hại do ngập nước gây ra ước tính 8 tỷ đồng mỗi năm. S4: Nguyên nhân là do hệ thống cống thoát nước được xây cách đây 50 năm đã xuống cấp. S5: Ngoài ra, việc xây dựng các khu công nghiệp và đô thị ở khu vực phía nam – khu vực thoát nước của thành phố này đã làm cho tình hình ngập càng nghiêm trọng hơn. S6: Việc thoát nước ở Sài Gòn vốn dựa vào hệ thống sông và kênh, rạch tự nhiên nhưng khoảng 30% diện tích kênh rạch đã bị chính quyền thành phố ra lệnh lấp. S7: Theo một nghiên cứu của Viện Khoa Học Thủy Lợi miền Nam thì chỉ trong 12 năm từ 1996 đến 2008, tại Sài Gòn đã có hơn 100 kênh, rạch với tổng diện tích khoảng 4000 hecta bị người dân lấp và bị lấn chiếm. S8: Thậm chí, các con kênh thoát nước cho sân bay quốc tế Tân Sơn Nhất cũng bị lấn chiếm với nhiều hình thức, các hộ dân xây lấn ra làm hẹp lòng mương, cùng với việc xả rác thải vào đó nên lưu lượng các con kênh này bị giảm đi Ngoài ra, sai lầm của chính quyền trong việc quy hoạch cũng khiến cho tình trạng ngập lụt thành phố Hồ Chí Minh trở nên nghiêm trọng.",
+        "question": "Vì sao việc các khu công nghiệp và đô thị ở khu vực phía Bắc lại gây ảnh hưởng đến tình trạng ngập lụt của thành phố?"
+    },
+    {
+        "id": "0027-0062-0004",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Theo thiết kế đô thị ban đầu của người Pháp vào năm 1860, thành phố Sài Gòn sẽ là nơi sinh sống cho 500.000 dân. S2: Chính quyền Việt Nam Cộng hòa đã tăng quy mô của thành phố lên đến 3 triệu dân. S3: Tuy nhiên hiện nay thành phố này có dân số kể cả số lượng khách vãng lai là 10 triệu người, kết cấu đô thị đã quá tải. S4: Sài Gòn từng là thành phố của cây xanh với không gian kiến trúc theo quy hoạch của Pháp trước đây. S5: Sau này thành phố đã thay đổi với việc thu hẹp không gian xanh để xây dựng nhà cửa, không gian kiến trúc thành phố trở nên chật chội bởi nhiều công trình xây dựng hỗn độn thiếu tính thống nhất.",
+        "question": "Nguyên nhân của việc thành phố phải thu hẹp khu công nghiệp là gì?"
+    },
+    {
+        "id": "0032-0018-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Do ảnh hưởng từ khởi nghĩa Vũ Xương, đảng viên cách mạng Hà Nam đã thúc đẩy Tân quân tại tỉnh lỵ Khai Phong phản lại chính quyền, tổ chức khởi nghĩa vũ trang ở các phủ huyện khác, song không giành được thành công, trở thành một trong vài tỉnh chưa từng \"độc lập\". S2: Trung Hoa Dân Quốc đã thay thế triều Thanh vào năm 1911, mở ra thời kỳ hiện đại trong lịch sử Trung Quốc. S3: Việc xây dựng và mở rộng tuyến Đường sắt Bình Hán (thông xe năm 1906) và đường sắt Long Hải (thông xe đoạn Khai Phong-Lạc Dương năm 1910) đã biến Trịnh Châu, một phố huyện nhỏ vào lúc bấy giờ, thành một trung tâm giao thông lớn. S4: Mặc dù có sự nổi lên của Trịnh Châu, kinh tế Hà Nam về tổng thể liên tục chịu thiệt hại nặng nề từ nhiều thảm họa đương thời. S5: Chính phủ Quốc dân bỏ phủ giữ lại đạo, tại Hà Nam đã thành lập nên Khai Phong đạo, Hà Lạc đạo, Nhữ Dương đạo, Hà Bắc đạo; đạo doãn trú tương ứng tại Khai Phong, Lạc Dương, Tín Dương và huyện Cấp.",
+        "question": "Lý do nào đã giúp cho Trịnh Châu phát triển trở thành trung tâm công nghiệp lớn?"
+    },
+    {
+        "id": "0033-0016-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Nhằm kiểm soát dân số và hạn chế quyền lực của quan lại địa phương, Quang Vũ Đế thi hành chính sách lộ điền, những người sở hữu nhiều ruộng đất không được phép mua bán ruộng và xây dựng lực lượng vũ trang riêng. S2: Quang Vũ Đế xuống chiếu cho các địa phương phải đăng ký lại số ruộng và hộ khẩu thực tế, khi phát hiện ra sự việc gian trá, hơn 10 quan viên cao cấp phạm tội đã bị xử tử. S3: Tuy nhiên do không thực thi triệt để nên về sau tình trạng này vẫn tái diễn. S4: Đến năm 57 khi Quang Vũ Đế qua đời, mới chỉ có 21 triệu người đóng thuế.",
+        "question": "Nguyên nhân nào khiến cho sự sai lệch trong dân số và hộ khẩu vẫn không được xử lý hoàn toàn?"
+    },
+    {
+        "id": "0033-0030-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Chiến tranh xảy ra giữa các hoạn quan và phái Khổng giáo về sự ảnh hưởng của một vị phù thuỷ Đạo giáo. S2: Vị phù thuỷ Đạo giáo tiên đoán rằng một lòng khoan dung khắp nơi sắp đến và sai con mình đi giết một người nào đó để bày tỏ sự tin tưởng vào sự tiên tri đó. S3: Con trai của ông là người hầu cận của các hoạn quan, và các hoạn quan đã ngăn chặn sự hành hình của vị phù thuỷ. S4: Tuy nhiên vị quan cai trị vẫn hành hình con vị phù thuỷ. S5: Các hoạn quan buộc tội vị quan cai trị vi phạm vào điều luật của đế chế và âm mưu với sinh viên và những bậc trí thức để thành lập một liên minh bất hợp pháp nhằm chống lại chính quyền. S6: Các hoạn quan có được lệnh từ Hán Linh Đế, ra lệnh bắt giữ các sinh viên dám biểu tình và dám tìm cách khấn nguyện lên hoàng đế. S7: Và nhanh chóng, họ giết nhiều sinh viên trong ngục.",
+        "question": "Nguyên nhân xảy ra cuộc xung đột giữa phái Đạo giáo và các hoạn quan là gì?"
+    },
+    {
+        "id": "0033-0032-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Hoảng sợ trước sự đấu tranh của cuộc nổi loạn, chính phủ Ðông Hán và các tập đoàn quân phiệt ở các địa phương đã huy động toàn bộ lực lượng để đàn áp, trong vòng 10 tháng đã bị đánh bại. S2: Dư đảng quân Hoàng Cân còn ở khắp nơi hoành hành quấy nhiễu, quân triều đình qua cuộc chiến cũng bị thiệt hại nặng nề nên không đủ khả năng giúp các địa phương trấn áp triệt để. S3: Tình thế ấy khiến cho Hoàng đế nhà Hán có một quyết sách rất mạo hiểm là mau chóng khuếch đại quyền hạn cho các thứ sử, cho phép họ thành lập quân đội riêng để tự dẹp loạn, đổi chức Thứ sử một số châu thành chức Châu mục (州牧). S4: Chức mục bắt đầu ra đời từ đó, bấy giờ là năm 188. S5: Các châu mục mau chóng có quyền hạn lớn, lực lượng độc lập, triều đình cũng nhanh chóng mất đi quyền chỉ huy khống chế các địa phương, tình trạng quần hùng cát cứ đã manh nha xuất hiện.",
+        "question": "Vì sao quân các thứ sử không thể đàn áp hoàn toàn Dư đảng quân ở các địa phương?"
+    },
+    {
+        "id": "0033-0046-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Năm 106, người Khương sống ở phía tây Ngọc Môn Quan (phía tây bắc Đôn Hoàng, Cam Túc) nổi loạn, xuất quân xâm phạm quận Vũ Đô. S2: Năm 107 nhà Đông Hán bắt người Khương đi đánh Tây Vực, người Khương không muốn xa lìa quê hương nên khi mới ra đi họ đã rủ nhau trốn về. S3: Quan lại Triều đình liền bắt bớ và đốt phá nhà cửa của họ. S4: Năm 110, người Khương phẫn nộ và vùng lên nổi dậy, lấy gậy gộc làm vũ khí, lấy ván làm khiên chống lại Quân đội Đông Hán, giết chết nhiều quan lại và địa chủ Hán. S5: Triều đình và quan lại các châu huyện đều sợ người Khương và bắt buộc dân Hán phải dời vào nội địa nhưng người Hán cũng không chịu đi, sợ khi vào nội địa đời sống không được đảm bảo. S6: Quân đội Đông Hán liền dỡ nhà cửa và đốt lương thực của dân Hán. S7: Bất đắc dĩ, người Hán phải liên hiệp với người Khương chống lại hành động áp bức của Triều đình. S8: Năm 121, người Khương và người Tiên Ti lại nổi dậy, cuộc nổi dậy tiếp diễn trong suốt những năm cuối triều An Đế.",
+        "question": "Vì sao người Tiên Ti không di tản vào vùng nội địa để tránh quân Khương?"
+    },
+    {
+        "id": "0033-0048-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Về mặt lý thuyết, nông dân trả cho chúa đất một lượng thu nhập theo chu kỳ (thường là hàng năm), để được bảo vệ khỏi nạn cướp bóc và các mối nguy hiểm khác. S2: Trên thực tế, số lượng nông dân đông đảo ngày càng tăng dưới thời thịnh vượng của nhà Hán và số lượng đất đai hạn chế đã làm cho tầng lớp trên nâng cao đòi hỏi của họ đối với bất kỳ một nông dân phụ thuộc nào. S3: Việc học hành không đầy đủ và thường là hoàn toàn mù chữ của người nông dân buộc họ phải làm việc chân tay để sống, và thường là làm ruộng trong một xã hội nông nghiệp. S4: Các nông dân vì không có nghề nào khác tốt hơn để kiếm sống buộc phải hạ tiêu chuẩn và hạ giá bán sản phẩm nông nghiệp để trả tiền cho các chúa đất. S5: Trên thực tế, họ thường phải trì hoãn việc thanh toán hoặc vay mượn tiền từ các chủ đất của họ sau khi thiên tai làm mất mùa. S6: Để làm tình trạng của họ tồi tệ hơn, một số nhà cai trị thời Hán còn tăng thuế lên gấp đôi. S7: Cuối cùng đời sống của tá điền ngày càng kém sút vì họ bị phụ thuộc vào mùa màng của mảnh đất đã từng thuộc sở hữu của họ.",
+        "question": "Vì sao những chúa đất rất khó để kiếm được một công việc khác?"
+    },
+    {
+        "id": "0034-0004-0010",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Alexandros Đại đế là con trai của vua Philipos II của Macedonia và người vợ thứ tư, công chúa Olympias xứ Ipiros. S2: Thông qua vị vua khai quốc Macedonia là Karanos, Alexandros là hậu duệ của anh hùng Heracles. S3: Bên họ mẹ ông, Alexandros là con cháu của Aeacides thông qua anh hùng Neoptolemus. S4: Thông qua mẹ ông, Alexandros là anh họ thứ hai của một vị vua - chiến binh lỗi lạc khác là Pyrros. S5: Pyrros là Quốc vương xứ Ipiros, tài năng của ông này đã làm cho nhân dân Macedonia nhớ tới Quốc vương Alexandros Đại Đế xưa kia, và danh tướng Hannibal đã đặt ông thứ hai trong danh sách các vị danh tướng kiệt xuất nhất, chỉ sau Quốc vương Alexandros. S6: Trong tiểu sử Alexandros Đại Đế, Plutarchus ghi nhận: Người ta nói rằng, vua cha Philippos II của ông lúc còn trẻ đã yêu cô thiếu nữ Olympias (lúc bấy giờ cả cha lẫn mẹ của bà đã qua đời) trên hòn đảo nhỏ Samothracia, tại đây họ được làm quen và hiểu được những phép lạ của giới tăng lữ: và sau đó, Philippos II hỏi ý anh trai của Olympias là vua Arymbas về việc kết hôn với bà, và vua này chấp thuận. S7: Trong đêm trước khi cặp đôi nằm trên giường cưới, Olympias nằm mộng thấy sấm sét đánh vào tử cung của bà, và một ngọn lửa sáng rực tự gieo rắc nó thành nhiều đống lửa khác nhau. S8: Còn vua Philippos II thì chiêm bao thấy mình niêm phong tử cung của Olympias, và con dấu niêm phong của ông có in hình một con mãnh sư. S9: Tuy các thầy pháp và nhà tiên tri khuyên vua cần phải cảnh giác với vợ mình qua giấc chiêm bao này, nhưng Aristander người xứ Telmessus đổi ý: ông cho rằng Hoàng hậu Olympias đang có thai và không gì có thể che giấu được điều này, và thai nhi của bà chứa một hoàng nam có tính khí của loài mãnh sư.",
+        "question": "Tại sao Philipos II được xem là một vị vua và chiến binh lỗi lạc?"
+    },
+    {
+        "id": "0034-0006-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Nói chung, sau khi có chiêm bao, vua Philippos II sai Chaero người xứ Megalopolis) đến ngôi điện thờ thần Apollo tại Delphi, để hỏi ý thần linh xem giấc mộng của vua báo hiệu điều gì sẽ xảy ra? S2: Philippos II đã nhận được câu trả lời rằng, ông phải thờ phụng thần Zeus chu đáo, hơn hết tất cả mọi vị thần khác. S3: Và, nhà vua đã bị mất một con mắt khi đi chinh chiến, mà với con mắt này ông đã nhìn trộm qua buồng ngủ của vợ, thấy thần linh đội lốt loài rắn mà ngủ chung với vợ ông. S4: Hơn nữa, theo như Eratosthenes, sau này khi Alexandros Đại Đế lên đường chinh phạt Á châu, Olympias đã tử tế từ biệt con mình, sau khi bà đã nói riêng với ông rằng ông thực chất là con của ai? S5: Bà đã cúng tế vị thần ấy như thế nào? S6: Để rồi ông thật xứng đáng là con của vị thần ấy. S7: Cũng có người viết rằng Olympias bác bỏ huyền thoại này, bà nói:",
+        "question": "Tại sao ông vua bị mất đi một bên mặt khi đi chinh chiến?"
+    },
+    {
+        "id": "0034-0014-0009",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Năm 16 tuổi, ông bắt đầu theo cha mình đi chinh chiến, học hỏi các bố trận và làm tướng. S2: Khi Philipos lãnh đạo cuộc tấn công vào Byzantium năm 340 TCN, Alexandros được để lại như là quan chấp chính của Macedonia. S3: Vào năm 339 TCN, Philipos lấy người vợ thứ năm, Cleopatra Eurydice xứ Macedonia. S4: Vì mẹ của Alexandros, Olympias, là người từ Epirus (một vùng đất thuộc phần phía tây của bán đảo Hy Lạp và không phải là một phần của Macedonia), và Cleopatra là một người Macedonia chính gốc, điều này đã dẫn đến tranh cãi về quyền nối ngôi hợp pháp của Alexandros. S5: Attalus, chú của cô dâu, được kể là nâng ly trong tiệc cưới để chúc cho lễ thành hôn sẽ sản sinh ra một người nối ngôi hợp pháp của xứ Macedonia; Alexandros hất cốc rượu vào Attalus nạt lớn:",
+        "question": "Vì sao quyền kết hôn hợp pháp của Alexandros lại gây tranh cãi?"
+    },
+    {
+        "id": "0034-0022-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Mọi thầy thuốc của Alexandros không dám dùng thuốc chữa vì nếu không chữa được, Alexanrdros sẽ chết và người Macedonia sẽ trừng phạt thầy thuốc. S2: Nhưng có một người tên là Philip ở xứ Acarnania dám mạo hiểm chữa bệnh cho Alexandros. S3: Alexandros nhận được một bức thư từ Parmenio, nói rằng người thầy thuốc này đã phản bội, ông ta nhận tiền của Darius để thay thuốc chữa bệnh bằng thuốc độc. S4: Alexandros đọc lá thư rồi để nó xuống gối và không cho ai biết. S5: Khi Philip mang chén đến, Alexandros lấy bức thư ra đưa cho ông ta. S6: Trong khi Philip đọc, Alexandros mỉm cười uống cạn chén thuốc. S7: Chỉ vài ngày sau, Alexandros đã khỏi bệnh.",
+        "question": "Tại sao các binh sĩ không dám dùng thuốc?"
+    },
+    {
+        "id": "0034-0029-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Mẹ của Alexandros là Hoàng Thái hậu Olympias thường viết thư khuyên bảo Alexandros đừng để bạn hữu ông trở nên giàu có đến mức họ cũng trở thành những ông hoàng và có khả năng mua được đoàn tùy tùng cho bản thân, còn Alexandros sẽ nghèo khó và suy yếu vì sự hào phóng này. S2: Alexandros gửi biếu người mẹ thêm nhiều món quà nhưng không bao giờ làm theo lời khuyên của bà. S3: Điều này làm cho Olympias tức giận, còn Alexandros vẫn kiên nhẫn chịu đựng điều này. S4: Khi Antipatros, quan Tổng đốc của ông ở Macedonia, viết một lá thư dài cho Alexandros phàn nàn về Olympias, Alexandros nói với bạn bè:",
+        "question": "Vì sao Olympias khuyên Alexandros không để cho họ hàng ông giàu có quá mức?"
+    },
+    {
+        "id": "0034-0040-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Vua Alexandros Đại Đế chưa từng gặp phải một kẻ thù nào đáng phục hơn thế. S2: Do đó, ông cho phép vua Porus được giữ vững Vương quốc của ông ta, không những thế vua Porus còn trở thành một đồng minh thân cận của ông. S3: Ông hòa giải hai ông vua thù địch nhau là Porus và Taxiles, đồng thời giao cho họ cai quản các vùng đất lân cận. S4: Cả hai vị vua này đều trở nên hùng mạnh như nhau. S5: Cách ông đối đãi với vua Porus và Taxiles chứng tỏ ông muốn có thêm những đồng minh hùng mạnh và đáng tin cậy. S6: Alexandros đặt tên cho một trong hai thành phố mới mà ông tìm được là Bucephala, nhằm tôn vinh con thần mã dũng mãnh Bucephalus của ông. S7: Sau đó ông cũng tiến hành lễ tang trọng thể cho những liệt sĩ Macedonia cùng với những liệt sĩ quả cảm nhất của quân thù. S8: Nhà vua đặt tên cho thành phố kia là Nicaea (Khải hoàn), ngày nay là vùng Mong. S9: Alexandros tiếp tục chinh phục toàn bộ vùng thượng nguồn sông Ấn.",
+        "question": "Vì sao ông đặt tên hai thành phố là Bucephalus?"
+    },
+    {
+        "id": "0036-0006-0009",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Một vị hồng y không phải là giám mục vẫn có quyền mặc và sử dụng các bộ lễ phục giám mục và các huy hiệu giám mục khác (các quy định về biểu tượng chức giám mục: mũ mitre, Gậy Mục tử, Mũ Zucchetto, thánh giá đeo ngực và nhẫn). S2: Ngay cả khi không phải là một giám mục, bất kỳ vị hồng y nào vẫn được sự tôn trọng và danh dự trên các vị thượng phụ không phải là hồng y, cũng như các tổng giám mục và giám mục không phải là hồng y, nhưng ông không thể thực hiện các chức năng dành riêng cho các giám mục, như truyền chức. S3: Các linh mục nổi bật kể từ năm 1962 không được tấn phong giám mục về mức độ cao tới hồng y dưới tuổi 80, và vì vậy không một hồng y nào không phải là giám mục đã tham gia vào các mật nghị gần đây chọn Tân giáo hoàng.",
+        "question": "Vì sao trong các mật nghị chọn linh mục gần đây, tất cả mọi hồng y đều là giám mục?"
+    },
+    {
+        "id": "0039-0003-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Louis quan tâm nhiều đến sự đồng nhất tôn giáo và chính sách ngoại giao. S2: Do áp lực từ nhóm Jansen trong Nghị viện, nhà vua quyết định trục xuất Dòng Tên khỏi nước Pháp. S3: Nhà vua cố thu phục lòng dân bằng cách phục hồi quyền lực cho các nghị viện. S4: Không ai có thể nghi ngờ năng lực trí tuệ của Louis, nhưng rõ là nhà vua thiếu sự vững vàng và quyết đoán. S5: Trong nhiều chiếu chỉ, nhà vua thường giải thích thiện ý của mình là chỉ nhằm mang lại ích lợi cho người dân. S6: Khi được hỏi lý do tái triệu tập Nghị viện, Louis nói rằng, \"Đây có thể là một động thái chính trị thiếu khôn ngoan, nhưng đối với ta, nó bày tỏ ước muốn được yêu thương.\" S7: Quyết tâm làm một minh quân, Louis thổ lộ, \"cần phải luôn hỏi ý kiến người dân; họ không bao giờ sai.\"",
+        "question": "Tại sao nhà vua lại trục xuất nhóm Jansen?"
+    },
+    {
+        "id": "0039-0006-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Khi nhận ra rằng mình đã đánh mất khả năng trị nước trong cương vị một quân vương chuyên chế, nhà vua bị nhấn chìm trong tuyệt vọng. S2: Bị mất quyền lực, nhà vua lại chịu áp lực ngày càng gia tăng đòi triệu tập Hội nghị Quốc dân (États Généraux) vốn đã ngưng hoạt động từ năm 1614 lúc khởi đầu thời trị vì của Louis XIII. S3: Như là nỗ lực cuối cùng nhằm thông qua những cải cách tiền tệ, ngày 8 tháng 8 năm 1788, Louis XVI tuyên bố triệu tập Hội nghị Quốc dân, ấn định ngày khai mạc là 1 tháng 5 năm 1789. S4: Bằng quyết định triệu tập Hôi nghị Quốc dân, cùng những động thái khác trong suốt thời trị vì, Louis đặt thanh danh và uy tín chính trị của mình vào tay những người, không giống nhà vua, hầu như vô cảm đối với nguyện vọng của người dân Pháp.",
+        "question": "Tại sao Louis sai lầm khi tổ chức đại hội tiền tệ?"
+    },
+    {
+        "id": "0042-0020-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Giáo hoàng Gioan Phaolô II đã chủ sự 51 nghi lễ tuyên thánh cho 482 người và 147 nghi lễ phong chân phước cho tất cả 1338 người. S2: Nhiều người hơn tất cả những giáo hoàng trước. S3: Việc ông có tuyên thánh cho nhiều người hơn số người được những giáo hoàng trước tuyên thánh cộng lại khó xác minh được vì hồ sơ việc tuyên thánh lúc ban đầu còn thiếu sót. S4: Trong số những người được tuyên thánh có Anuarite Negapeta, một nữ tu người Phi bị một tên lính Simba ở Daia sát hại trong lúc bảo vệ sự trinh tiết của mình; Peter Toror, một nhà truyền giáo ở Papua Niughinê đã bị sát hại trong một trại tù binh chiến tranh của Nhật bản trong thế chiến thứ hai; Người được tấn phong gây nhiều tranh cãi nhất là Josemaria Escriva de Balague, người sáng lập tổ chức Thiên chúa giáo thần bí Opus Dei. S5: Giáo hoàng Gioan Phaolô cũng được cho là người đã có những mối quan hệ với tổ chức này. S6: Đặc biệt trong số những người được tuyên thánh có 117 vị thánh tử đạo Việt Nam được ông tuyên phong tại thành Rôma ngày 19 tháng 6 năm 1988.",
+        "question": "Vì sao Linh mục bị sát hại?"
+    },
+    {
+        "id": "0042-0048-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Ngày 14 tháng 12 năm 1995, ngay tại Vương cung thánh đường Thánh Phêrô, một sinh viên đã lớn tiếng mắng nhiếc Giáo hoàng Gioan Phaolô II về việc ông tiếp cựu thủ tướng Giulio Andreotti, người bị Tòa án quy kết là dính líu sâu sắc đến giới Mafia Ý, và cho rằng anh ta không hiểu tại sao một người như Andreotti lại được cho phép xuất hiện trong Tòa thánh. S2: Một số ý kiến đã nhận định rằng việc này chứng minh Giáo hội Công giáo Rôma đã dính líu đến giới chính trị gia. S3: Về phía mình, Vatican không có bình luận gì về vụ việc trên.",
+        "question": "Vì sao việc tiếp Thánh Phêrô lại bị cho là không đúng?"
+    },
+    {
+        "id": "0045-0029-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Hậu quả của cuộc xâm lược năm 2003 và Mùa xuân Ả Rập khiến chế độ quân chủ Ả Rập Xê Út gia tăng báo động về ảnh hưởng của Iran trong khu vực. S2: Các lo ngại này được phản ánh qua lời của Quốc vương Abdullah, ông từng bí mật thuyết phục Hoa Kỳ tấn công Iran và \"cắt cổ con rắn\". S3: Nhằm bảo vệ hoàng tộc Khalifa của Bahrain, Ả Rập Xê Út phái quân xâm nhập Bahrain để đàn áp cuộc khởi nghĩa của nhân dân Bahrain vào ngày 14 tháng 3 năm 2011. S4: Chính phủ Ả Rập Xê Út nhìn nhận cuộc khởi nghĩa là một \"mối đe doạ an ninh\" do người Shia vốn chiếm đa số cư dân Bahrain đặt ra. S5: Ngày 25 tháng 3 năm 2015, Ả Rập Xê Út, dẫn đầu một liên minh các quốc gia Hồi giáo Sunni, khởi đầu can thiệp quân sự tại Yemen chống lại phái Houthi thuộc hệ Hồi giáo Shia và lực lượng trung thành với cựu Tổng thống Ali Abdullah Saleh.",
+        "question": "Lý do chính khiến cho cuộc nổi dậy của người dân Hồi giáo năm 2011 bị đàn áp là gì?"
+    },
+    {
+        "id": "0045-0052-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Trang phục của người Ả Rập Xê Út tuân thủ nghiêm ngặt các nguyên tắc hijab (nguyên tắc Hồi giáo về khiêm tốn, đặc biệt trong trang phục). S2: Quần áo phần lớn rộng và rủ tự nhiên song che phủ toàn thân, phù hợp với khí hậu hoang mạc của Ả Rập Xê Út. S3: Theo truyền thống, nam giới thường mặc một áo choàng dài đến mắt cá chân dệt từ vải len hoặc bông (gọi là thawb), cùng một keffiyeh (khăn kẻ ô vuông làm bằng bông được giữ bằng một đai agal) hoặc một ghutra (một khăn trắng tuyền bằng vải bông mịn, cũng giữ bằng một agal) trùm lên đầu. S4: Trong những ngày lạnh giá hiếm thấy, nam giới Ả Rập Xê Út mặc một áo choàng bằng lông lạc đà (bisht). S5: Tại nơi công cộng, nữ giới được yêu cầu mặc abaya màu đen hoặc trang phục màu đen khác bao phủ mọi phần trên cơ thể bên dưới cổ ngoại trừ bàn chân và bàn tay, song hầu hết nữ giới che đầu để thể hiện tôn kính tôn giáo của mình. S6: Yêu cầu này cũng áp dụng cho nữ giới phi Hồi giáo, và nếu không tuân thủ có thể khiến cảnh sát hành động, đặc biệt là tại các khu vực bảo thủ hơn trong nước. S7: Trang phục của nữ giới thường được trang trí với hoạ tiết bộ lạc, tiền xu, sequin, sợi kim loại và miếng đính. S8: Một số nữ giới lựa chọn che mặt bằng niqāb còn một số thì không. S9: Một số áo choàng abaya bao phủ cả phần đầu.",
+        "question": "Vì sao phần lớn nam nhân Ả Rập Xê Út mặc trang phục đen có bao phủ cả đầu?"
+    },
+    {
+        "id": "0046-0001-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Tiếng Anh đã phát triển trong quãng thời gian hơn 1.400 năm. S2: Dạng cổ nhất của tiếng Anh - một tập hợp các phương ngữ Anglo-Frisia được mang đến đảo Anh bởi người Anglo-Saxon vào thế kỷ thứ V - được gọi là tiếng Anh cổ. S3: Thời tiếng Anh trung đại bắt đầu vào cuối thế kỷ XI khi người Norman xâm lược Anh; đây là thời kỳ tiếng Anh được ảnh hưởng bởi tiếng Pháp/Norman. S4: Thời tiếng Anh cận đại bắt đầu vào cuối thế kỷ XV với sự xuất hiện của máy in ép ở Luân Đôn và Kinh Thánh Vua James, và sự khởi đầu của Great Vowel Shift. S5: Nhờ ảnh hưởng toàn cầu của Đế quốc Anh, tiếng Anh hiện đại lan rộng ra toàn thế giới trong thời gian từ thế kỷ XVII đến giữa thế kỷ XX. S6: Qua tất cả các loại truyền thông in ấn và điện tử, cũng như sự nổi lên của Hoa Kỳ như một siêu cường, tiếng Anh trở thành ngôn ngữ dẫn đầu trong giao tiếp quốc tế, là lingua franca ở nhiều khu vực và ở nhiều phạm vi chuyên biệt như khoa học, hàng hải và luật pháp.",
+        "question": "Vì sao trong thời kỳ hiện đại tiếng Anh bị ảnh hưởng bởi tiếng Pháp?"
+    },
+    {
+        "id": "0049-0014-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Năm thủy hệ lớn nhất tại Bắc Kinh, chảy từ tây sang đông, gồm: Cự Mã Hà (拒马河), Vĩnh Định Hà, Bắc Vận Hà (北运河), Triều Bạch Hà (潮白河), Kế Vận Hà (蓟运河). S2: Các sông hầu hết đều bắt nguồn từ Cao nguyên Nội Mông Cổ, chảy xuyên qua các dãy núi ở phía tây và bắc của thành phố, cuối cùng đổ vào Hải Hà- con sông đổ trực tiếp ra Bột Hải. S3: Ngày nay, không có sông lớn nào chảy qua khu vực đô thị trung tâm của Bắc Kinh do qua hàng thế kỷ, con người đã điều hướng các con sông chảy vòng qua thành phố. S4: Nhờ các hồ, kênh mương, hào, cống dẫn nước, các con sông này tiếp tục cung cấp nước, đồng thời là nơi thoát nước cho thành phố, song nội thị Bắc Kinh không còn bị đe dọa từ lũ lụt do sông này gây ra. S5: Bắc Kinh cũng là điểm cuối phía bắc của Đại Vận Hà, được xây dựng xuyên qua bình nguyên Hoa Bắc đến Hàng Châu, đoạn Bắc Kinh-Thiên Tân được gọi là Bắc Vận Hà. S6: Hồ chứa Mật Vân (密云水库), được xây dựng trên thượng du Triều Bạch Hà, là hồ chứa lớn nhất Bắc Kinh và cũng là một nguồn cung cấp nước chủ yếu cho thành phố.",
+        "question": "Vì sao đến ngày nay thì tại trung tâm thành phố Hàng Châu không còn con sông lớn nào chảy qua?"
+    },
+    {
+        "id": "0053-0004-0003",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Tuy nhiên, những vấn đề xung quanh đời tư, trong đó có sự thay đổi ngoại hình và lối cư xử, đã trở thành tâm điểm của dư luận và làm tổn hại tới hình ảnh của Jackson. S2: Giữa thập niên 90, ông bị buộc tội xâm hại tình dục trẻ em, nhưng sau đó được tuyên trắng án vì không đủ chứng cứ. S3: Năm 2005, một lần nữa Jackson phải hầu tòa vì lời cáo buộc tội danh tương tự; sau nhiều lần trì hoãn và xét xử rắc rối, Jackson được tuyên bố trắng án với tất cả các tội danh. S4: Trong khi chuẩn bị cho hàng loạt buổi hòa nhạc đánh dấu sự trở lại mang tên This Is It, ông khong may qua đời do cáo buộc nhiễm độc cấp tính propofol và benzodiazepine vào ngày 25 tháng 6 năm 2009, sau khi tim ngừng đập. S5: Tòa Thượng thẩm Los Angles (Mỹ) liệt cái chết của Jackson là một vụ giết người và bác sĩ riêng của ông, Murray, bị kết tội ngộ sát. S6: Cái chết của Jackson gây nên sự tiếc nuối trên toàn cầu và lễ tưởng niệm của ông được truyền hình trực tiếp công khai trên toàn thế giới. S7: Forbes xếp Jackson là nhân vật nổi tiếng quá cố giàu có nhất, danh hiệu mà ông đã giữ vững suốt 6 năm liền, với thu nhập 115 triệu đô-la Mỹ.",
+        "question": "Nguyên nhân tử vong của Michael Jason là gì?"
+    },
+    {
+        "id": "0053-0012-0004",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Vào năm 1982, Jackson thu âm ca khúc \"Someone in the Dark\" cho album nhạc truyện của bộ phim E.T the Extra-Terrestrial. S2: Bài hát do Quincy Jones sản xuất này giành một giải Grammy cho \"Album xuất sắc nhất dành cho trẻ em\" vào năm 1983. S3: Cuối năm đó, Jackson phát hành album Thriller, giúp ông giành thêm 7 giải Grammy, 8 giải thưởng Âm nhạc Mỹ và Jackson là người trẻ nhất đoạt Giải Merit. S4: Thriller vẫn đang là album bán chạy nhất trong lịch sử âm nhạc, với số lượng bán ra ước tính 65 triệu bản; chỉ tính riêng tại Hoa Kỳ, đây là album đầu tiên giành được 32 chứng nhận Bạch kim, tương đương 32 triệu bản tiêu thụ. S5: Album góp mặt trong top 10 Billboard 200 suốt 80 tuần liên tiếp, trong khi dẫn đầu 37 tuần. S6: Đây cũng là album đầu tiên có 7 đĩa đơn lọt vào top 10 Billboard Hot 100, bao gồm \"Billie Jean\", \"Beat It\" và \"Wanna Be Startin' Somethin'\". S7: Vào năm 1983, Jackson phát hành \"Thriller\", một video âm nhạc dài 14 phút do John Landis đạo diễn. S8: \"Thriller\" được xem là cột mốc \"quyết định nên video âm nhạc và phá vỡ rào cản chủng tộc\" trên Music Television Channel (MTV), một kênh truyền hình giải trí non trẻ vào thời điểm trên. S9: Vào tháng 12 năm 2009, Thư viện Quốc hội Hoa Kỳ chọn video âm nhạc này trong số 25 bộ phim xuất hiện tại Viện lưu trữ phim quốc gia, như là \"những tác phẩm mang tầm quan trọng lâu dài đến văn hóa Mỹ\" và sẽ \"được bảo quản cho mọi thời đại. S10: \" Tính đến năm 2009, đây là video duy nhất được đăng ký bổ nhiệm.",
+        "question": "Vì sao Thriller được xem như là giải trí non trẻ?"
+    },
+    {
+        "id": "0053-0022-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Jackson hợp tác với George Lucas và Francis Ford Coppola trong dự án phim 3D dài 17 phút mang tên Captain EO, ra mắt vào tháng 9 năm 1986 tại Disneyland và EPCOT ở Florida; và vào tháng 3 năm 1987 tại Tokyo Disneyland. S2: Bộ phim có kinh phí 30 triệu đô-la Mỹ này đã thu hút sự chú ý của công chúng ở cả ba công viên. S3: Sự thu hút vẫn tiếp diễn trong thập niên 90 khi Euro Disneyland mở cửa vào năm 1992. S4: Tất cả bốn công viên đều tiếp tục trình chiếu nó trong những năm về sau, lần cuối cùng được nhìn thấy là tại Pháp vào năm 1998. S5: Captain EO sau đó trở lại Disneyland vào năm 2010 sau cái chết của Jackson. S6: Vào năm 1987, Jackson tách khỏi đạo Nhân Chứng Giê-hô-va khi họ không chấp nhận video Thriller.",
+        "question": "Vì sao George Lucas rời khỏi đạo Nhân Chứng Giê-hô-va?"
+    },
+    {
+        "id": "0053-0048-0005",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Vào đêm sinh nhật thứ 51 của Jackson, Điều tra viên quận Los Angeles kết luận cái chết của Jackson là do ngộ sát. S2: Một số bản báo cáo cho biết trước khi Jackson ngừng thở không lâu, ông bị tiêm chứa chất propofol và hai liều benzodiazepines chống căng thẳng—lorazepam và midazolam—tại nhà. S3: Sau một thời gian điều tra và đặt tình nghi, vào ngày 8 tháng 2 năm 2010, Murray bị buộc tội ngộ sát bởi công tố viên Los Angeles. S4: Murray không nhận tội và được bảo lãnh sau khi nộp phạt 75.000 đô-la Mỹ. S5: Một phiên tòa xét xử diễn ra vào ngày 27 tháng 9 năm 2011 sau nhiều lần trì hoãn. S6: Vào ngày 7 tháng 11 năm 2011, Murray bị kết án ngộ sát và tạm giam không được bảo lãnh để chờ tuyên án. S7: Vào ngày 29 tháng 11 năm 2011, Murray nhận bản án tối đa 4 năm tù. S8: Vào ngày 28 tháng 10 năm 2013, ông được thả khi nhà tù California quá tải và có hành vi tốt.",
+        "question": "Vì sao Jackson được miễn án tù sớm?"
+    },
+    {
+        "id": "0053-0070-0004",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Giới truyền thông đã tôn vinh Jackson là \"Vua nhạc Pop\" bởi vì, trong suốt sự nghiệp của mình, ông đã tạo nên cuộc cách tân về nghệ thuật của video âm nhạc và mở đường cho nền nhạc pop hiện đại. S2: Nhà báo Tom Utley tờ The Daily Telegraph đã mô tả những đóng góp của Jackson vào năm 2003 là \"cực kỳ quan trọng\" và là một \"thiên tài\". S3: Trong phần lớn sự nghiệp, ông có sức ảnh hưởng ở cấp độ \"không thể sánh kịp\" đến thế hệ trẻ trên toàn cầu thông qua những đóng góp về âm nhạc và thiện nguyện của mình. S4: Âm nhạc và video của Jackson, như Thriller, đã thúc đẩy sự đa dạng về chủng tộc trên kênh MTV, đưa kênh truyền hình còn non trẻ này đến với cộng đồng và chuyển hướng tập trung của kênh từ rock sang nhạc pop và R&B, từ đó định hình nên hệ thống một cách vững chắc. S5: Tác phẩm của Jackson còn tiếp tục ảnh hưởng đến nhiều nghệ sĩ ở các thể loại âm nhạc khác nhau. S6: BET mô tả Jackson \"đơn giản là nhà giải trí vĩ đại nhất mọi thời đại\" và là người \"mở một cuộc cách mạng video âm nhạc và đưa nhiều điệu nhảy như moonwalk đến thế giới.\"",
+        "question": "Vì sao người ta gọi Tom là King of Pop?"
+    },
+    {
+        "id": "0054-0014-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Israel là quốc gia duy nhất có dân số người Do Thái phát triển liên tục qua sự tăng trưởng dân số tự nhiên, mặc dù dân số người Do Thái ở các nước khác, đặc biệt là cộng đồng người Do Thái ở châu Âu và ở Bắc Mỹ gần đây đã tăng lên thông qua làn sống di dân nhập cư. S2: Trong cộng đồng người Do Thái hải ngoại, ở hầu hết mọi quốc gia thì dân số của người Do Thái nói chung đang suy giảm hoặc đang ở trong mức ổn định, nhưng cộng đồng người Do Thái Chính thống và cộng đồng người Do Thái Haredi, trong hai cộng đồng người Do Thái này thì các thành viên thường bỏ qua việc kiểm soát sinh đẻ và từ chối kế hoạch hóa gia đình vì lý do đức tin tôn giáo, hai cộng đồng người Do Thái trên có sự gia tăng dân số nhanh nhất.",
+        "question": "Nguyên nhân nào mà cộng đồng người Do Thái ở Châu Phi tăng lên?"
+    },
+    {
+        "id": "0054-0015-0004",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Cũng có một xu hướng của các cuộc cách mạng được khởi xướng từ phái Do Thái giáo Chính thống để hỗ trợ và giúp đỡ những người Do Thái thế tục hướng về một bản sắc Do Thái truyền thống đậm đà bản sắc dân tộc Do Thái để giảm thiểu tỷ lệ kết hôn khác chủng tộc và việc kết hôn khác tôn giáo. S2: Nhờ những nỗ lực của các cuộc cách mạng ấy cùng với các nhóm Do Thái khác, trong 25 năm qua đã có một xu hướng (được gọi là cuộc cách mạng Baal Teshuva) đã làm cho những người Do Thái thế tục trở thành những người Do Thái sùng đạo, mặc dù các tác động về nhân khẩu học của cuộc cách mạng này chưa được điều tra rõ ràng. S3: Thêm vào đó, cũng có một tỷ lệ lớn những người dân ngoại cải đạo chuyển đổi sang đạo Do Thái Giáo được gọi là Người Do Thái của Sự Lựa Chọn của các dân ngoại là những người quyết định gia nhập đại gia đình dân tộc Do Thái.",
+        "question": "Nguyên nhân nào khởi xướng từ tổ chức Hồi giáo để hỗ trợ người Do Thái thế tục hướng về bản sắc dân tộc?"
+    },
+    {
+        "id": "0054-0031-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Phần lớn các nhà khảo cổ học hiện đại đã loại bỏ tính lịch sử của bài tường thuật Kinh Thánh này, vì bài tường thuật này đã được tái tạo thành một câu chuyện thần thoại mang khí chất dân tộc đầy cảm hứng của người Israel. S2: Tuy nhiên, người Israel và nền văn hóa của họ, theo các tài liệu khảo cổ học hiện đại, đã không hề xâm chiếm vùng đất của người Canaan bằng vũ lực, nhưng thay vào đó thì người Israel đã tách ra khỏi dân tộc Canaan và tạo ra sự khác biệt văn hoá thông qua việc phát triển một bản sắc riêng biệt là tín ngưỡng độc thần và sau này là tôn giáo độc thần, đức tin tập trung vào Yahweh là một trong những vị thần cổ đại của dân Canaan. S3: Sự phát triển của niềm tin trung thành với Yahweh, cùng với một số thực hành văn hoá, đã dần dần làm cho nhóm dân tộc Israel khác biệt để tách khỏi những người Canaan khác.",
+        "question": "Tại sao các nhà lịch sử hiện đại đã loại bỏ tính lịch sử của bài tường thuật Kinh Thánh này?"
+    },
+    {
+        "id": "0055-0006-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Một cuộc khủng hoảng kinh tế làm đứt đoạn thời kì Nhiếp chính; nhà tư sản người Scotland, John Law được tấn phong làm Tổng trưởng tài chính. S2: Tháng 5 năm 1716, ông khai trương Banque Générale Privée (\"Ngân hàng Tư nhân Tổng hợp\"), nơi này sớm trở thành Ngân hàng Hoàng gia. S3: Phần lớn do chính phủ tài trợ, và đây là một trong những ngân hàng đầu tiên phát hành tiền giấy, có thể được đổi bằng vàng. S4: Ông cũng thuyết phục những nhà tư sản và quý tộc giàu có ở Paris đầu tư vào Công ty Mississippiy, để phục vụ cho việc chiếm đóng thuộc địa Louisiana. S5: Cổ phiếu của công ty ban đầu tăng nhanh và sau đó đóng cửa vào năm 1720, sáp nhập vào ngân hàng. S6: Pháp luật lỏng lẻo, và những nhà giàu ở Paris miễn cưỡng đóng các khoản đầu tư tiếp theo và tin tưởng và những thứ tiền giấy thay cho vàng.",
+        "question": "Lý do nào mà John Law lại kêu gọi người dân giàu có tại Paris đầu tư với Mississippiy?"
+    },
+    {
+        "id": "0055-0028-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Kế hoạch đánh thuế lên nhà thờ của vua cũng gặp khó khăn. S2: Một sắc lệnh được đưa ra, theo đó tất cả các giáo sĩ phải đệ trình kê khai thu nhập vào ngày 17 tháng 2 năm 1751, nhưng không ai khai gì hết. S3: Thay vào đó, nhà vua đã lặng lẽ ban hành một sắc lệnh mới vào tháng 12 năm 1750, hủy bỏ thuế và dựa hoàn toàn vào đóng góp tự nguyên của các nhà thờ là 1,500,000 livres. S4: Theo nghị định mới, thay vì nộp thuế, nhà thờ mỗi năm sẽ thu được một số tiền và tự nguyện dâng nó cho chính phủ. S5: Sự ủng hộ của vua cho nhà thờ là do gia sư của ông, Hồng y Fleury, dạy và lòng biết ơn của ông với Tổng Giám mục de Beaumont, người bảo vệ ông chống lại các cuộc tấn công của Jansen và những lời chỉ trích của Nghị viện, và Tổng Giám mục còn tỏ ra khoan dung với cuộc sống phóng túng của nhà vua bên các cô tình nhân.",
+        "question": "Lý do nào mà các nhà thờ lại nhận được sự ủng hộ từ nhân dân?"
+    },
+    {
+        "id": "0055-0031-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Từ 1727 đến 1737, Hoàng hậu hạ sinh 2 trai 8 gái. S2: Hoàng trưởng tử, chào đời ngày 4 tháng 9 năm 1729, được tấn phong làm Thái tử (dauphin) kế vị ngôi vua, dù anh ta chết trước phụ vương và không lên ngôi được. S3: Con trai thứ hai, Quận công xứ Anjou, sinh 1730, mất 1733. S4: Chỉ có hai người con lớn được nuôi ở Versailles; những người còn lại được nuôi ở Tu viện Fontevrault. S5: Hoàng trưởng nữ, gọi là Madame Premiere, kết hôn với hoàng tử Felipe của Tây Ban Nha, con trai thứ hai của vua Tây Ban Nha và Elisabeth Farnese.",
+        "question": "Vì sao vị Hoàng trưởng nữ lại không thể lên ngôi vua?"
+    },
+    {
+        "id": "0055-0044-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Năm 1764, bởi sự xúi giục của Nghị viện, Madame Pompadour và Thượng thư Ngoại giao, Quận công de Chosieul, Louis quyết định trục xuất các linh mục dòng Tên ra khỏi Pháp. S2: Dòng tên ở Pháp gồm 3.500 người; họ có 150 trụ sở ở Pháp, bao gồm 85 trường đại học, được xếp vào hạng tốt nhất ở Pháp; những sinh viên tốt nghiệp từ những trường này bao gồm Voltaire và Diderot. S3: Người Giải tội của nhà vua, chức danh có từ thời Henri IV, thuộc dòng Tên. S4: Sự chống đối với dòng tên bắt đầu năm 1760 tại các Nghị viện địa phương, nơi phe Gallican, một chủ nghĩa chống lại một số nguyên tắc của Giáo hội đương thời, chiếm thế lực lớn. S5: Để chống lại dòng Tên, họ đưa ra lý lẽ là dòng này không phụ thuốc vào quyền vua và hệ thống giáo đường và nhà thờ ở Pháp. S6: Dòng Tên đã bị trục xuất khỏi Bồ Đào Nha và thuộc địa Brasil năm 1759 vì xung đột với chính phủ và hệ thống giáo hội ở đó.",
+        "question": "Lý do nào được đưa ra từ nhân dân chống lại dòng Tên?"
+    },
+    {
+        "id": "0055-0077-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Những năm 1740 Voltaire được triều đình chào đón với tư cách nhà viết kịch và nhà thơ, nhưng do xuất thân thấp kém (ông là con của một công chứng viên và cha ông cũng là người Jansen) khiến Vua và Hoàng hậu thấy không vừa mắt, cuối cùng ông buộc phải rời khỏi Versailles. S2: Ông đến Berlin, trở thành một cố vấn cho Friedrich Đại đế, trước khi đến sống ở Genève và Savoia cách xa Paris. S3: Một trong những đề xuất nổi tiếng của Voltaire được Louis XV chú ý; khi Nhà vua đàn áp Nghị viện của giới quý tộc, yêu cầu tất cả tầng lớp đều phải nộp thuế như nhau, và loại bỏ những cáo buộc của những họ. S4: Ông nói: \"Nghị viện của vua! S5: Các ngươi có trách nhiệm trả lại công lý cho người dân! S6: Trả lại công lý cho chính các ngươi!... S7: Trên thế giới không có tòa án nào dám tranh giành quyền lực với quân vương. \" S8: Tuy nhiên, những năm cuối thời nhà vua không có cải cách nào, gây não lòng cho Voltaire. S9: Khi nhà vua băng hà, Voltaire viết về thời kì này, \"56 năm, qua đi với những mệt mỏi và những bất định.\"",
+        "question": "Vì sao Vua và Hoàng hậu không thích Voltaire và đuổi ông ra khỏi Berlin?"
+    },
+    {
+        "id": "0056-0002-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Khu định cư của con người trong lãnh thổ Ukraina ít nhất có từ năm 4500 trước Công Nguyên, khi nền văn hoá Cucuteni thời kỳ Đồ đá mới phát triển tại một khu vực lớn bao phủ nhiều vùng của Ukraina hiện đại gồm Trypillia và toàn bộ vùng Dnieper-Dniester. S2: Trong thời kỳ đồ sắt, vùng đất này được cư trú bởi người Cimmeria, Scythia, và Sarmatia. S3: Từ năm 700 trước Công Nguyên tới 200 trước Công Nguyên nó là một phần của Vương quốc Scythian, hay Scythia. S4: Sau này, các thuộc địa của Hy Lạp cổ đại, La Mã cổ đại, và Đế chế Đông La Mã, như Tyras, Olbia, và Hermonassa, đã được thành lập, bắt đầu ở thế kỷ thứ VI trước Công Nguyên, trên bờ phía đông bắc Biển Đen, và trở nên thịnh vượng trong thế kỷ thứ VI Công Nguyên. S5: Người Goths sống trong vùng nhưng nằm dưới sự thống trị của người Hung từ những năm 370 của Công Nguyên. S6: Ở thế kỷ thứ VII, lãnh thổ đông Ukraina là trung tâm của Đại Bulgaria Cổ. S7: Cuối thế kỷ đó, đa số các bộ tộc Bulgar di cư theo nhiều hướng và vùng đất lại rơi vào tay người Khazar.",
+        "question": "Tại sao vùng đất bị rơi vào tay người Khazix?"
+    },
+    {
+        "id": "0056-0011-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Sau cuộc cách mạng, chính phủ Xô viết phải đối đầu với sự tàn phá Ukraina. S2: Hậu quả của chiến tranh là 1.5 triệu người chết và hàng trăm nghìn người mất nhà cửa. S3: Xô viết Ukraina phải đối mặt với nạn đói năm 1921. S4: Chứng kiến một xã hội đang kiệt quệ, chính phủ Xô viết trở nên rất mềm dẻo trong thập kỷ 1920. S5: Vì thế, Văn hoá Ukraina và ngôn ngữ đã có sự phục hồi, bởi sự Ukraina hoá trở nên một phần địa phương của việc áp dụng chính sách Korenisation (nghĩa đen bản xứ hoá) trên khắp Liên xô. S6: Người Bolshevik cũng cam kết thực hiện chăm sóc y tế phổ thông, cung cấp các lợi ích giáo dục và an sinh xã hội, cũng như quyền làm việc và có nhà ở. S7: Các quyền của phụ nữ được tăng cường mạnh thông qua các bộ luật mới có mục đích loại bỏ những sự bất bình đẳng từ nhiều thế kỷ. S8: Tuy nhiên, cách chính sách kinh tế của Lenin đã bị đảo ngược hồi đầu thập niên 1930 sau khi Iosif Stalin dần củng cố quyền lực để trên thực tế trở thành người lãnh đạo tuyệt đối của đảng cộng sản và Liên bang Xô viết.",
+        "question": "Tại sao các quyền của con người được tăng cường mạnh?"
+    },
+    {
+        "id": "0057-0003-0004",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Năm 1755, có động đất mạnh ở Lisboa, sau đó Bồ Đào Nha bị Tây Ban Nha và Pháp xâm lược, rồi để mất thuộc địa lớn nhất là Brasil, dẫn đến sự mất ổn định về chính trị và tiềm năng kinh tế cũng như sự giảm sút sức mạnh toàn cầu trong suốt thế kỷ XIX. S2: Năm 1910, chế độ quân chủ bị lật đổ, nền cộng hòa được thành lập và sau đó là chế độ độc tài. S3: Với cuộc Chiến tranh Thực dân Bồ Đào Nha và cuộc đảo chính Cách mạng Hoa cẩm chướng vào năm 1974, nền độc tài bị lật đổ ở Lisboa và Bồ Đào Nha trao trả những tỉnh hải ngoại cuối cùng (Angola và Mozambique). S4: Việc trao trả Ma Cao cho Trung Quốc vào năm 1999 đánh dấu kết thúc một đế quốc thực dân tồn tại lâu nhất. S5: Bồ Đào Nha để lại ảnh hưởng sâu sắc về văn hoá và kiến trúc trên toàn cầu, và một di sản về ngôn ngữ với trên 250 triệu người nói tiếng Bồ Đào Nha.",
+        "question": "Tại sao văn hoá, nền kinh tế cũng như sức mạnh toàn cầu của Bồ Đào Nha có sự giảm sút trong suốt thế kỷ XIX?"
+    },
+    {
+        "id": "0057-0006-0005",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Một số học giả cho rằng vào đầu thiên niên kỷ thứ nhất TCN, một số làn sóng người Celt từ Trung Âu tràn tới Bồ Đào Nha và liên hôn với cư dân địa phương, điều này hình thành nên các bộ lạc khác nhau. S2: Khảo cổ học và nghiên cứu hiện đại cho thấy người Celt tại Bồ Đào Nha và các nơi khác có một phần nguồn gốc tại Bồ Đào Nha. S3: Đứng đầu trong số các bộ lạc này là người Lusitania, họ tập trung chủ yếu tại khu vực nội địa thuộc miền trung Bồ Đào Nha, một số bộ lạc khác có liên quan về mặt huyết thống là người Gallaeci tại miền bắc, người Celtici tại Alentejo, và Cynetes hoặc Conii tại Algarve. S4: Những bộ lạc nhỏ hơn nằm ở khu vực lân cận hoặc giữa các bộ lạc này là người Bracari, Coelerni, Equaesi, Grovii, Interamici, Leuni, Luanqui, Limici, Narbasi, Nemetati, Paesuri, Quaquerni, Seurbi, Tamagani, Tapoli, Turduli, Turduli Veteres, Turdulorum Oppida, Turodi, và Zoelae. S5: Một vài khu dân cư duyên hải nhỏ, bán cố định, dùng cho thương mại cũng được người Phoenicia-Carthago lập ra tại Algarve.",
+        "question": "Nguyên nhân nào hình thành nên các bộ lạc khác nhau trên đất nước Algarve vào đầu thiên niên kỷ thứ nhất TCN?"
+    },
+    {
+        "id": "0057-0007-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Người La Mã (Roma) lần đầu xâm chiếm bán đảo Iberia vào năm 219 TCN. S2: Trong Chiến tranh Punic, người La Mã đánh đuổi người Carthago ra khỏi các thuộc địa duyên hải. S3: Đến cuối thời Julius Caesar, hầu như toàn bộ bán đảo bị sáp nhập vào Cộng hoà La Mã. S4: Cuộc chinh phục của người La Mã tại Bồ Đào Nha ngày nay mất gần hai trăm năm và khiến cho nhiều binh sĩ trẻ tuổi thiệt mạng. S5: Người La Mã phải chịu một thất bại nghiêm trọng vào năm 150 TCN khi có một cuộc khởi nghĩa nổ ra ở miền bắc. S6: Người Lusitania và các bộ lạc bản địa khác dưới sự lãnh đạo của Viriato giành được quyền kiểm soát toàn bộ miền tây Iberia. S7: Người La Mã sau đó phái nhiều quân đoàn và những vị tướng giỏi nhất của họ đến Lusitania nhằm trấn áp cuộc khởi nghĩa song không có hiệu quả, họ bèn chuyển sang mua chuộc các đồng minh của Viriato để sát hại ông. S8: Năm 139 TCN, Viriato bị ám sát, và Táutalo trở thành thủ lĩnh song không thành công.",
+        "question": "Tại sao người Iberia phải chịu một thất bại nghiêm trọng vào năm 150TCN?"
+    },
+    {
+        "id": "0057-0014-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Năm 910, do tranh chấp kế vị, Vương quốc Asturias bị phân thành León, Galicia và Asturias, đến năm 924 thì thống nhất dưới quyền León. S2: Trong thời gian đấu tranh tương tàn này, Bá quốc Bồ Đào Nha tạo thành phần phía nam của Vương quốc Galicia. S3: Vương quốc Galicia tồn tại độc lập chỉ trong một giai đoạn ngắn, song thường là một bộ phận quan trọng của Vương quốc León. S4: Trong suốt giai đoạn này, dân chúng Bá quốc Bồ Đào Nha với tư cách là người Galicia đã tự mình đấu tranh nhằm duy trì quyền tự trị của Galicia, một nơi có ngôn ngữ và văn hoá riêng biệt so với văn hoá Léon. S5: Do phân chia chính trị, người Galicia-Bồ Đào Nha mất đi tính thống nhất khi Bá quốc Bồ Đào Nha tách khỏi Galicia thuộc Léon để lập nên Vương quốc Bồ Đào Nha.",
+        "question": "Tại sao người Asturias-Galicia mất đi tính thống nhất?"
+    },
+    {
+        "id": "0057-0035-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Bồ Đào Nha có khí hậu Địa Trung Hải (Csa tại phía nam, nội lục và vùng Douro; Csb tại miền bắc, miền trung, và duyên hải Alentejo; khí hậu đại dương hỗn hợp dọc nửa bờ biển phía bắc và cũng có khí hậu bán khô hạn hay khí hậu thảo nguyên (BSk tại một số nơi của huyện Beja tại cực nam) theo phân loại khí hậu Köppen-Geiger), và là một trong các quốc gia châu Âu ấm nhất với nhiệt độ trung bình năm tại đại lục Bồ Đào Nha dao động từ 8-12°C tại vùng nội địa nhiều núi phía bắc cho đến 16-18°C tại phía nam và tại lưu vực sông Guadiana. S2: Tuy nhiên, có khác biệt giữa vùng cao và vùng thấp, dẫn đến có nhiều đới khí hậu sinh vật khác nhau tại Bồ Đào Nha. S3: Algarve tách biệt khỏi vùng Alentejo qua các dãy núi cao đến 900 m tại Alto de Fóia, và có khí hậu tương tự như các khu vực ven biển miền nam Tây Ban Nha hay phía tây nam nước Úc.",
+        "question": "Tại sao ở châu Âu có nhiều đới khí hậu sinh vật khác nhau?"
+    },
+    {
+        "id": "0057-0039-0005",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Các khu vực bảo tồn tại Bồ Đào Nha bao gồm một vườn quốc gia, 12 vườn tự nhiên, 9 khu bảo tồn tự nhiên, 5 khu kỷ niệm tự nhiên và 7 cảnh quan được bảo vệ, trong số đó có Vườn quốc gia Peneda-Gerês, Vườn tự nhiên Serra da Estrela. S2: Các môi trường tự nhiên này có đặc điểm là hệ thực vật đa dạng, đa dạng về các loài thông (đặc biệt là Pinus pinaster và Pinus pinea), sồi Anh (Quercus robur), sồi Pyrénées (Quercus pyrenaica), hạt dẻ (Castanea sativa), sồi vỏ xù (Quercus suber), sồi xanh (Quercus ilex) hay sồi Bồ Đào Nha (Quercus faginea). S3: Do có giá trị kinh tế, một số loài thuộc chi Bạch đàn được di thực và hiện phổ biến tại Bồ Đào Nha, song có tác động đến môi trường. S4: Laurisilva là một kiểu rừng mưa cận nhiệt đới độc đáo, tồn tại trong một vài khu vực tại châu Âu và thế giới: Tại Açores và đặc biệt là Madeira, có các khu rừng lớn thuộc kiểu rừng Laurisilva đặc hữu.",
+        "question": "Tại sao một số loài thuộc chi Bạch đàn được di thực và hiện phổ tại châu Âu?"
+    },
+    {
+        "id": "0057-0040-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Bồ Đào Nha có một số loài thú đa dạng như cáo, lửng, linh miêu Iberia, chó sói Iberia, dê hoang (Capra pyrenaica), mèo hoang (Felis silvestris), thỏ đồng, chồn, chồn hôi, tắc kè hoa, cầy lỏn, cầy hương. S2: Quốc gia này còn là một điểm dừng chân quan trọng đối với các loài chim di cư, tại các địa điểm như mũi St.Vincent hay dãy núi Monchique, các đàn chim qua đó trong cuộc di cư giữa châu Âu và châu Phi. S3: Bồ Đào Nha có trên 100 loài cá nước ngọt, từ cá da trơn châu Âu khổng lồ cho đến một số loài nhỏ và đặc hữu chỉ sống trong các hồ nhỏ. S4: Một số trong đó là loài hiếm và gặp nguy cơ tuyệt chủng cao do mất môi trường sống, ô nhiễm và hạn hán. S5: Nước trồi dọc bờ biển phía tây Bồ Đào Nha khiến biển tại đó cực kỳ giàu chất dinh dưỡng và đa dạng về các loài cá biển; vùng biển Bồ Đào Nha nằm vào hàng phong phú nhất về cá. S6: Có hàng nghìn loài cá biển, như cá mòi, cá ngừ, cá thu. S7: Tồn tại nhiều loài côn trùng đặc hữu, hầu hết chỉ có tại một số nơi nhất định của Bồ Đào Nha, còn những loài khác thì phổ biến hơn như kẹp kìm (Lucanus cervus) và ve sầu. S8: Các quần đảo Açores và Madeira có nhiều loài đặc hữu như chim, bò sát, dơi, côn trùng, chúng tiến hoá độc lập so với các vùng khác của Bồ Đào Nha. S9: Tại Madeira, có thể quan sát trên 250 loài chân bụng cạn.",
+        "question": "Những nguyên nhân nào khiến các loài chim hiếm và có nguy cơ tuyệt chủng cao tại Bồ Đào Nha?"
+    },
+    {
+        "id": "0057-0063-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Công ty truyền tải điện quốc gia Bồ Đào Nha là Redes Energéticas Nacionais (REN), sử dụng mô hình phức tạp để dự báo thời tiết, đặc biệt là kiểu gió, và các chương trình máy tính để tính toán năng lượng từ các nhà máy năng lượng tái tạo khác nhau. S2: Trước khi phát triển năng lượng mặt trời và gió, Bồ Đào Nha sản xuất điện từ các nhà máy thuỷ điện trên các sông trong nhiều thập niên. S3: Các chương trình mới kết hợp năng lượng gió và nước: Các tua bin gió bơm nước lên phía trên vào ban đêm, tức thời gian có gió mạnh nhất; sau đó nước chảy xuống vào ban ngày, tạo ra điện năng khi có nhu cầu sử dụng cao hơn. S4: Hệ thống phân phối của Bồ Đào Nha nay là một đường hai chiều, thay vì chỉ phân phối điện năng, nó còn thu điện năng từ các máy phát nhỏ như các tấm pin năng lượng mặt trời trên mái nhà. S5: Chính phủ khuyến khích phân phối như vậy bằng cách áp mức giá cao cho những người bán điện năng từ quang năng sản xuất trên mái nhà.",
+        "question": "Tại sao nói hệ thống phân phối của REN nay là một đường hai chiều?"
+    },
+    {
+        "id": "0058-0004-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Ẩm thực miền Bắc đặc trưng với khẩu vị mặn mà, đậm đà, thường không đậm các vị cay, béo, ngọt bằng các vùng khác, chủ yếu sử dụng nước mắm loãng, mắm tôm. S2: Sử dụng nhiều món rau và các loại thủy sản nước ngọt dễ kiếm như tôm, cua, cá, trai, hến... và nhìn chung, do truyền thống xa xưa có nền nông nghiệp nghèo nàn, ẩm thực miền Bắc trước kia ít thịnh hành các món ăn với nguyên liệu chính là thịt, cá. S3: Nhiều người đánh giá cao ẩm thực Hà Nội một thời, cho rằng nó đại diện tiêu biểu nhất của tinh hoa ẩm thực miền Bắc Việt Nam với những món phở, bún thang, bún chả, các món quà như cốm Vòng, bánh cuốn Thanh Trì... và gia vị đặc sắc như tinh dầu cà cuống, rau húng Láng.",
+        "question": "Lý do tại sao ẩm thực Việt Nam trước kia ít sử dụng thịt cá làm nguyên liệu chính cho món ăn?"
+    },
+    {
+        "id": "0059-0002-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Để bày tỏ sự ủng hộ đảng Bolshevik, ngày Quốc tế Lao động 18 tháng 4 (1 tháng 5) năm 1917, công nhân Nga biểu tình đòi hoà bình, dân chủ. S2: Trong khi đó bộ trưởng ngoại giao của Chính phủ lâm thời gửi công hàm cho các nước phe Hiệp ước cam kết theo đuổi chiến tranh đến cùng gây sự phẫn nộ trong dân chúng. S3: Dưới sự lãnh đạo của đảng Bolshevick, ngày 20 và 21 tháng 4, hàng chục vạn người dân Nga xuống đường biểu tình hòa bình, giơ cao khẩu hiệu \"Tất cả chính quyền về tay Xô Viết\", \"Hòa bình, ruộng đất, bánh mì\". S4: Những cuộc biểu tình này làm cho chính phủ lâm thời khủng hoảng. S5: Ngày 2 tháng 5 (15 tháng 5) trước áp lực của quần chúng, bộ trưởng ngoại giao và bộ trưởng chiến tranh phải từ chức. S6: Ngày 5 tháng 5, Chính phủ lâm thời tiến hành cải tổ và thành lập chính phủ liên hiệp tăng thêm số ghế cho các đảng thỏa hiệp.",
+        "question": "Vì sao bộ Quốc phòng Nga lại cực kỳ tức giận?"
+    },
+    {
+        "id": "0059-0017-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Có một số người theo chủ nghĩa chống cộng như nhà văn Ivan Shmelev gọi đó là cuộc tàn sát, còn Vasilii Rozanov thì gọi nó là Vụ cướp bóc, hoặc một số con chiên của Giáo hội Chính Thống giáo Nga coi Cách mạng Tháng Mười như một ngày quốc tang. S2: Có một số nhà sử học Phương Tây thì xem Cách mạng tháng Mười là một cuộc đảo chính bạo lực đã thiết lập nên một chính quyền độc tài toàn trị ở nước Nga, họ cho rằng Đảng Bolshevik trên thực tế đã không thực sự nhận được sự ủng hộ rộng rãi của quần chúng, minh chứng là những người Bolshevik chỉ giành được thiểu số ghế trong cuộc bầu cử Quốc hội lập hiến vào tháng 12 năm 1917. S3: Nhưng tựu trung, không thể phủ nhận Cách mạng tháng Mười có thể thành công được là nhờ được đa số nhân dân Nga ủng hộ. S4: Trong một loạt những ý kiến này đều vang lên một kết luận dường như là chân lý: \"Trong chiến tranh, người chiến thắng là kẻ trong thời điểm lịch sử cụ thể ấy đang nắm giữ chân lý. S5: Và thời điểm năm 1917 xa xưa, Hồng quân đã thắng.\". S6: Nhờ sự ủng hộ của đa số nhân dân mà nhà nước Bolshevik non trẻ mới có thể huy động được lực lượng để đập tan các nhóm chống cách mạng trong nước, và còn đánh thắng được cuộc can thiệp vũ trang của 14 nước đế quốc, đó là điều không ai có thể phủ nhận được",
+        "question": "Vì sao Cách mạng Tháng Tám lại thành công?"
+    },
+    {
+        "id": "0062-0004-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Năm 1369, vua Trần Dụ Tông mất, do không có con, ra chiếu cho người con của cố Cung Túc Đại vương Trần Dục tên Nhật Lễ lên ngôi. S2: Nhật Lễ vốn là con của người làm trò trong hoàng cung tên Dương Khương. S3: Vợ Dương Khương làm con hát trong cung, đương khi mang thai Nhật Lễ, thì Trần Dục lấy làm thích, cưới về làm vợ, nhận Nhật Lễ làm con. S4: Nhật Lễ lên ngôi, chỉ lo rượu chè dâm dật, chỉ lo hát xướng, tôn thất nhà Trần và các quan đều thất vọng. S5: Năm 1370, người con thứ ba của vua Trần Minh Tông liên kết với các tôn thất và các quan làm binh biến, các tướng đem quân hàng, rốt cuộc bắt được Nhật Lễ, lên làm vua, tức Trần Nghệ Tông.",
+        "question": "Vì sao Cung Túc Đại vương Trần Dục nhường ngôi cho người ngoài tộc?"
+    },
+    {
+        "id": "0062-0014-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Tháng 10 năm 1389, Chế Bồng Nga lại đánh lên Thanh Hóa, tiến vào hương Cổ Vô. S2: Nghệ Tông lại sai Lê Quý Ly dẫn quân chống cự. S3: Quân Chiêm đắp ngăn sông Bản Nha ở thượng lưu, quân Đại Việt đóng cọc dày đặc đối địch, giữ nhau 20 ngày. S4: Quân Chiêm đặt sẵn quân và voi, giả vờ bỏ doanh trại rút về. S5: Hồ Quý Ly chọn những quân tinh nhuệ, dũng cảm làm quân cảm tử truy kích quân Chiêm. S6: Thủy quân Đại Việt nhổ cọc ra đánh, quân Chiêm phá đập nước, tung voi trận xông ra. S7: Quân tinh nhuệ đã đi xa, quân thủy bị ngược dòng không tiến lên được. S8: Kết quả quân Đại Việt bị thua to, hàng trăm tướng tử trận. S9: Quý Ly để tỳ tướng Phạm Khả Vĩnh và Nguyễn Đa Phương ở lại cầm cự với giặc, còn mình thì trốn về Thăng Long xin thêm chiến thuyền để chống cự. S10: Trần Nghệ Tông không cho, vì thế ông giao trả binh quyền, không đi đánh nữa. S11: Phạm Khả Vĩnh và Nguyễn Đa Phương chống giữ ở Ngu Giang, biết mình thế yếu, bèn dùng kế giương nhiều cờ xí, buộc thuyền lớn vào cọc, sai người canh giữ, đang đêm dong thuyền nhẹ rút lui. S12: Về việc này, Việt sử tiêu án có ghi rằng:",
+        "question": "Vì sao Phạm Khả Vĩnh giao trả binh quyền?"
+    },
+    {
+        "id": "0062-0016-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Đến năm 1397, Quý Ly sai viên quan Đỗ Tỉnh đi xem đất và đo đạc động An Tôn phủ Thanh Hóa, ý muốn di chuyển kinh đô về Thanh Hóa. S2: Phạm Cự Luận và Nguyễn Nhữ Thuyết can, Quý Ly không nghe. S3: Quý Ly bỏ Nguyễn Nhữ Thuyết không dùng, điều mưu sĩ Phạm Cự Luận đi đánh quân phản loạn ở Tuyên Quang, người này bị thua trận chết. S4: Như vậy khi đã nắm đại quyền, hai người tâm phúc, là tướng quân Nguyễn Đa Phương và mưu sĩ Phạm Cự Luận đều bị Lê Quý Ly trừ bỏ. S5: Đến tháng 11, Quý Ly bức vua Thuận Tông dời kinh đô về Thanh Hóa, cung nhân Trần Ngọc Cơ và Trần Ngọc Kiểm nói mật với vua rằng dời đô thế nào cũng bị cướp ngôi, Quý Ly cho giết cả.",
+        "question": "Vì sao Quý Lý sai Phạm Cự Luận đi đo đạc đất?"
+    },
+    {
+        "id": "0062-0019-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Theo Phan Huy Chú bình trong sách Lịch triều hiến chương loại chí:tiền giấy chẳng qua chỉ là mảnh giấy vuông, phí tổn chỉ đáng 5, 3 đồng tiền mà đổi lấy vật đáng 5, 6 trăm đồng của người ta, có nhiên không phải là cái đạo đúng mức. S2: Vả lại, người có tiền giấy cất giữ cũng dễ rách nát, mà kẻ làm giả mạo sinh ra không cùng, thực không phải là cách bình ổn vật giá mà lưu thông của cải vậy. S3: Quý Ly không xét kỹ đến cái gốc lợi hại, chỉ ham chuộng hư danh sáng chế, để cho tiền của hàng hóa thường vẫn lưu thông tức là sinh ra ứ đọng, khiến dân nghe thấy đã sợ, thêm mối xôn xao, thế có phải chế độ bình trị đâu!.",
+        "question": "Vì sao Quý Ly cho rằng việc phát hành tiền giấy không phải là cái đạo đúng mức?"
+    },
+    {
+        "id": "0063-0013-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Ngày 6 tháng 1 năm 1759, Washington kết hôn với một quả phụ giàu có tên Martha Dandridge Custis. S2: Các bức thư còn sót lại cho thấy rằng ông có thể đang yêu Sally Fairfax, vợ của một người bạn vào lúc đó. S3: Dù vậy, George và Martha rất xứng đôi vì Martha thông minh, duyên dáng, và có kinh nghiệm điều hành một đồn điền có nô lệ phục vụ. S4: Cả hai cùng nuôi hai đứa con của bà với người chồng quá cố là John Parke Custis và Martha Parke Custis, được gia đình gọi thân mật là \"Jackie\" và \"Patsy\". S5: Sau đó gia đình Washington nuôi hai trong số các cháu của bà Washington là Eleanor Parke Custis và George Washington Parke Custis. S6: George và Martha Washington không có con cái chung — căn bệnh đậu mùa của ông vào năm 1751 có thể đã khiến cho ông không thể có con. S7: Vì kiêu hãnh nên Washington không thể nào thừa nhận rằng minh không thể có con nhưng lúc riêng tư ông cảm thấy chán nản vì không thể có con. S8: Cặp vợ chồng mới cưới dời về Mount Vernon gần Alexandria nơi ông sống cuộc đời của một người trồng trọt và một khuôn mặt chính trị.",
+        "question": "Tại sao Washington và Martha lại không thế có quan điểm chung?"
+    },
+    {
+        "id": "0063-0021-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Thứ ba và quan trọng nhất, Washington là hiện thân của cuộc kháng chiến vũ trang chống Vương miện - ông là người đại diện của cuộc Cách mạng. S2: Tầm vóc to lớn và tài năng chính trị của ông đã khiến cho Quốc hội Lục địa, lục quân, người Pháp, địa phương quân và các tiểu bang đều hướng về một mục tiêu chung. S3: Bằng việc tự nguyện từ chức và giải ngũ lục quân của mình sau khi chiến tranh kết thúc thắng lợi, ông vĩnh viễn thiết lập ra nguyên tắc dân sự là trên hết trong quân vụ. S4: Và còn nữa, ông thường luôn lặp lại quan điểm rằng các binh sĩ nhà nghề có kỉ luật tốt thì luôn hơn hẳn gấp đôi những binh sĩ tự nguyện nhưng vô kỉ luật. S5: Các binh sĩ nhà nghề như thế sẽ giúp người ta bỏ đi ý tưởng ngờ vực đối với một quân đội hiện dịch.",
+        "question": "Tại sao lại cho rằng Washington là hiện thân của cuộc kháng chiến vũ trang chống đế quốc?"
+    },
+    {
+        "id": "0063-0032-0005",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Washington không thuộc một đảng phái chính trị nào và hy vọng rằng các đảng chính trị sẽ không được thành lập vì sợ sự xung đột đảng phái sẽ làm tiêu tan chủ nghĩa cộng hòa. S2: Các cố vấn thân cận nhất của ông lập ra hai phe phái, khởi tạo ra khung sườn cho Hệ thống Đảng phái lần thứ nhất trong tương lai. S3: Bộ trưởng Ngân khố Alexander Hamilton có các kế hoạch liều lĩnh nhằm thiết lập hệ thống tín dụng quốc gia và xây dựng một quốc gia mạnh về tài chính, và ông cũng đã lập ra cơ bản cho đảng Liên bang. S4: Bộ trưởng Ngoại giao Thomas Jefferson, người sáng lập đảng Cộng hòa Jefferson, liên tiếp chống đối chương trình nghị sự của Hamilton nhưng nói chung Washington ưu ái Hamilton hơn là Jefferson. S5: Kết quả, chương trình nghị sự của Hamilton trở thành có hiệu lực.",
+        "question": "Tại sao Washington lại không muốn tổ chức quân sự sẽ được thành lập?"
+    },
+    {
+        "id": "0063-0039-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Sau khi kết thúc nhiệm kỳ tổng thống và về hưu vào tháng 3 năm 1797, Washington quay trở về Mount Vernon với cảm giác rất thoải mái. S2: Ông dành ra nhiều thời gian cho nông trại và nhiều công việc thương mại khác trong đó có xưởng nấu rượu. S3: Xưởng nấu rượu này cho ra lò một mẻ rượu đầu tiên vào tháng 2 năm 1797. S4: Theo Chernow (2010) giải thích, các hoạt động nông trại của ông thì sinh lợi rất tốt đẹp. S5: Những vùng đất xa ở biên cương phía Tây sinh lợi rất ít vì chúng thường bị người bản thổ Mỹ tấn công và những người lập nghiệp sống ở đó không chịu trả tiền thuê đất cho ông. S6: Tuy nhiên đa số người Mỹ mặc định rằng ông thật sự rất giàu có vì \"vẻ hào quang thịnh vượng và hùng vĩ\" nổi tiếng của nông trại Mount Vernon của ông. S7: Các sử gia ước tính tài sản của ông đáng giá khoảng 1 triệu đô la Mỹ của năm 1799, tương đương khoảng $18 triệu đô la của năm 2009.",
+        "question": "Tại sao đối với phần đa người Tây, Washington lại được mặc định là rất giàu có?"
+    },
+    {
+        "id": "0063-0053-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Lúc làm tổng thống, Washington đưa 7 nô lệ đến Thành phố New York năm 1789 để làm người giúp việc nhà đầu tiên cho tổng thống. S2: Sau khi thủ đô quốc gia chuyển đến Philadelphia năm 1790, ông đưa 9 nô lệ đến làm việc trong dinh tổng thống. S3: Lúc ông mất, có 317 nô lệ làm việc tại Mount Vernon trong số đó Washington làm chủ 123 người, 154 người là \"nô lệ thừa kế\" của vợ và 40 người được một người hàng xóm mướn. S4: Dorothy Twohig cho rằng Washington đã không lên tiếng công khai chống lại chủ nghĩa nô lệ vì ông không muốn tạo sự chia rẽ trong nước cộng hòa mới thành lập bằng một vấn đề rất nhạy cảm và gây chia rẽ lúc bấy giờ.",
+        "question": "Theo Dorothy Twohig, vì sao Washington lại không công khai lên tiếng chống lại chủ nghĩa thực dân?"
+    },
+    {
+        "id": "0064-0007-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Nguyên nhân ban đầu phải tính đến là sự hoạt động trồi lên của các khối xâm nhập núi lửa trẻ hơn đá vôi. S2: Các khối cùng với việc nâng các lớp đá vôi lên cao như ngày nay còn làm phát sinh động đất, đứt gãy và núi lửa. S3: Tại giao điểm của các đứt gãy hoặc các đới đứt gãy lớn, núi lửa phun lên sẽ làm biến chất đá vôi, biến đá vôi thành vôi sống (CaO) dễ hoà tan trong nước, đồng thời mang vào các đứt gãy, khe nứt của đá vôi dăm, cuội, dung nham núi lửa và nước ngầm. S4: Dung nham này trong môi trường nước sẽ bị biến thành bùn, sét - kaolin mềm nhão dễ bị nước cuốn trôi hoặc lắng chìm vào các khe nứt, lỗ hổng do mật độ nặng hơn đá vôi từ 0,3 - 0,4 g/cm3. S5: Nước đã đóng vai trò dọn dẹp lòng hang, các thung lũng giữa núi đá vôi (cuốn trôi vôi sống, bùn, sét - kaolin) và tạo thành các thạch nhũ cho chúng ta thấy như ngày nay.",
+        "question": "Vì sao bùn, sét - kaolin dễ lắng chìm vào dung nham núi lửa?"
+    },
+    {
+        "id": "0064-0011-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Hệ thống đứt gãy chằng chịt trên mặt đá vôi tại khu vực Phong Nha-Kẻ Bàng đã tạo điều kiện cho nước dễ thấm vào các khối đá làm tăng khả năng hòa tan do trong nước có chứa các chất axít có phản ứng với đá vôi (cácbonat canxi). S2: Hệ thống hang động hùng vĩ của Phong Nha được tạo ra do quá trình các khe nứt kiến tạo, sau đó là quá trình phong hoá vật lý và hoá học đã gặm mòn, hoà tan, rửa trôi qua hàng triệu năm. S3: Trong điều kiện nhiệt đới ẩm, quá trình carxtơ hoá rất mạnh mẽ về cường độ và tốc độ phá huỷ. S4: Ngoài hệ thống núi đá vôi, vùng núi đất có nền đá mẹ chủ yếu là đá mácma axít, đá sét, đá biến chất và phù sa cổ.",
+        "question": "Hệ thống núi non hùng vĩ của Phong Nha được tạo ra trước hết do đâu?"
+    },
+    {
+        "id": "0064-0015-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Động Tiên Sơn hay động Khô là một động đẹp nổi tiếng ở khu vực Phong Nha-Kẻ Bàng. S2: Cửa vào động Tiên Sơn nằm cách cửa động Phong Nha khoảng 1.000 m, ở độ cao so với mực nước biển khoảng 200 m. S3: Động Tiên Sơn có chiều dài là 980 m. S4: Từ cửa động đi vào khoảng 400 m có một vực sâu chừng 10 m, và sau đó là động đá ngầm tiếp tục dài gần 500 m, khá nguy hiểm nên du khách chưa được phép đến khu vực này mà chỉ tham quan tới khoảng cách 400 m từ tính từ cửa động. S5: Động này được phát hiện năm 1935, ban đầu, cư dân địa phương gọi động này là động Tiên, do vẻ đẹp kỳ bí thần tiên của nó. S6: Sau này động Tiên Sơn được gọi là động Khô, để phân biệt với động Phong Nha là động nước. S7: Động Tiên Sơn là nơi có cảnh thạch nhũ và măng đá kỳ vĩ huyền ảo như trong động Phong Nha nhưng lại có nét riêng là các âm thanh phát ra từ các phiến đá và cột đá khi được gõ vào vang vọng như tiếng cồng chiêng và tiếng trống. S8: Theo các nhà khoa học thuộc Hội hang động Hoàng gia Anh, động Tiên Sơn được hình thành cách đây hàng chục triệu năm, khi một dòng nước chảy qua quả núi đã đục rỗng, bào mòn núi đá vôi Kẻ Bàng. S9: Sau đó, do kiến tạo địa chất khối núi này hoặc đã được nâng lên, hoặc đã bị hạ xuống khiến các khối đá đổ sụp ngăn chặn dòng chảy làm nên động Tiên Sơn ở phía trên. S10: Còn phần có sông ngầm chảy qua tạo ra hang động Phong Nha. S11: Dù động Phong Nha và động Tiên Sơn nằm liền kề nhau nhưng giữa hang động này lại không thông nhau. S12: Cư dân địa phương đã nhặt được một số hiện vật có thể là di chỉ của người xưa ở trên bãi đất bằng phẳng trước cửa động.",
+        "question": "Vì sao động Phong Nha còn được gọi là động Khô?"
+    },
+    {
+        "id": "0064-0017-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Sơn Động hay Sơn Đoòng là một trong những hang mới nhất được phát hiện tại khu vực Phong Nha-Kẻ Bàng. S2: Hang này do nhóm thám hiểm thuộc Hiệp hội Hang động Hoàng gia Anh tiến hành thám hiểm. S3: Hang này được cho là hang động lớn nhất thế giới. S4: Khoang lớn nhất ở Sơn Động có chiều dài hơn 5 km, cao 200 m và rộng 150 m. S5: Với kích thước này, hang Sơn Động vượt hang Deer ở vườn quốc gia Gunung Mulu ở Sarawak Malaysia, lớn gấp 4-5 lần động Phong Nha, lớn hơn Động Thiên Đường. S6: Do dòng nước của sông ngầm ở động này chảy xiết nên các nhà thám hiểm Anh không thể thám hiểm hết động này. S7: Họ đã ước lượng chiều dài của hang bằng cách sử dụng đèn nháy. S8: Đoàn thám hiểm đã báo cáo chính quyền tỉnh Quảng Bình về phát hiện này nhưng cho rằng chưa thể khai thác du lịch ngay. S9: Họ sẽ quay lại khám phá hang này vào năm 2011.",
+        "question": "Vì sao các nhà thám hiểm không thể khám phá hết tỉnh Quảng Bình?"
+    },
+    {
+        "id": "0064-0036-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Tình trạng săn bắt ồ ạt thú rừng hoang dã trong vườn quốc gia này để bán cho các quán ăn, nhà hàng địa phương rất nghiêm trọng. S2: Động vật hoang dã ở đây bị săn bắt, mua bán, giết thịt do ý thức của người dân kém, các cơ quan có thẩm quyền địa phương làm ngơ, thậm chí một số cán bộ lãnh đạo thôn xã lại là lái buôn động vật hoang dã, có cán bộ công an địa phương làm chủ một nhà hàng thịt rừng chuyên phục vụ các món ăn từ động vật hoang dã được săn bắt từ Vườn quốc gia Phong Nha-Kẻ Bàng. S3: Vườn quốc gia Phong Nha-Kẻ Bàng hiện không còn có ý nghĩa đối với bảo tồn hổ Panthera tigris, voi Elephas maximus và các loài bò hoang dã.",
+        "question": "Vì sao động vật chăn nuôi ở đây lại có thể bị săn bắt, mua bán và giết thịt?"
+    },
+    {
+        "id": "0065-0011-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Minh Tông do sủng ái Anh Tư phu nhân nên muốn lập con của phu nhân là Trần Vượng làm Thái tử, nhưng gặp phải sự phản đối từ cha của Lệ Thánh hoàng hậu (麗聖皇后) là Huệ Vũ vương Trần Quốc Chẩn (陳國瑱), một đại thần trụ cột đương thời, con trai của Nhân Tông hoàng đế, người mà Minh Tông phải gọi bằng chú. S2: Khi Anh Tông hấp hối, ông đã giao Quốc Chẩn chăm nom Minh Tông nên có thể nói địa vị của Quốc Chẩn rất là cao. S3: Khi Quốc Chẩn phản đối việc ông lập Trần Vượng làm Thái tử, Minh Tông bèn thôi nhưng rất bực mình. S4: Sau đó, dưới sự xúi giục của Trần Khắc Chung (陳克終), Văn Hiến hầu (文獻侯) là con trai của Trần Nhật Duật, cùng sự ngấm ngầm của Anh Tư phu nhân, Minh Tông đã bắt giam Quốc Chẩn vào một ngôi chùa và khiến Quốc Chẩn thiệt mạng.",
+        "question": "Nguyên nhân nào mà con trai của Văn Hiến hầu được Minh Tông mong muốn trở thành Thái tử?"
+    },
+    {
+        "id": "0065-0017-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Để tránh \"họa ngoại thích\", nhà Trần chủ trương chính sách \"hôn nhân nội tộc\". S2: Chính sự nhà Trần bắt đầu suy từ đời vua Dụ Tông xa hoa hưởng lạc, xa lánh lương thần, tin dùng gian thần. S3: Nhưng đó đơn giản chỉ là sự hưởng thụ như Lý Cao Tông trước đây mà thôi. S4: Tới các đời sau, đặc biệt là Trần Nghệ Tông và Trần Phế Đế (Đế Hiện), có hàng loạt biểu hiện của sự mê muội, u tối của người cầm quyền. S5: Trần Nghệ Tông tin dùng một mình Hồ Quý Ly, nghe lời Quý Ly sát hại hàng loạt con cháu, người thân tộc họ Trần. S6: Nhiều hành động của Nghệ Tông như thể để \"dọn đường\" cho Quý Ly cướp ngôi nhà Trần sau này. S7: Thời kỳ Nghệ Tông trở về sau, vấn đề chống Chiêm Thành là lớn nhất, vậy mà một Quý Ly luôn chạy dài trước những đợt tấn công của địch, không hề lập được công bao giờ, lại vẫn được tin dùng đến như vậy. S8: Còn Đế Hiện đối với Đỗ Tử Bình, gian thần xảo trá gây ra cái chết của cha mình (Duệ Tông), không những không trừng trị đích đáng mà còn nhiều lần thăng lên làm đại thần cấp cao hơn trước, khi chết (1382) còn được truy tặng gia phong. S9: Những hành động tối tăm, mê muội đó phải chăng là sản phẩm của sự \"thoái hóa giống nòi\" do \"hôn nhân nội tộc\" nhiều đời gây ra? S10: Những lần tiếm quyền, thoán ngôi khác trong lịch sử Việt Nam như Dương (Tam Kha) đoạt Ngô, Tiền Lê đoạt Đinh, Trần đoạt Lý, Mạc cướp Lê, Trịnh át Lê đều là \"cường thần hiếp chúa\". S11: Quan hệ giữa Quý Ly với Nghệ Tông, Tử Bình với Đế Hiện không thể như Trần Thủ Độ với Lý Huệ Tông, Mạc Đăng Dung với Lê Cung Hoàng... S12: Việc dung túng cho cấp dưới, những kẻ trực tiếp đụng chạm tới quyền lợi của dòng tộc mình mà vẫn \"không hay biết\" như các vua Trần quả là hiếm có.",
+        "question": "Lý do mà chính sách \"hôn nhân nội tộc\" được nhà Lý sử dụng là gì?"
+    },
+    {
+        "id": "0067-0006-0005",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Các hoạt động y tế, chương trình mục tiêu Y tế được duy trì và triển khai có hiệu quả theo kế hoạch, chất lượng công tác khám chữa bệnh tại các cơ sở y tế của tỉnh Điện Biên từng bước được nâng lên. S2: Tình hình dịch bệnh ổn định, không có dịch bệnh lớn xảy ra. S3: Ước cả năm tổng số lượt khám bệnh ước đạt trên 1.000.000 lượt người, tổng số bệnh nhân điều trị nội trú 103.800 lượt và trên 6500 bệnh nhân điều trị ngoại trú, Công suất sử dụng giường bệnh đạt 112%. S3: Tuy nhiên, vì Điện Biên là tỉnh miền núi, 90% dân số là đồng bào các dân tộc ít người, sinh sống chủ yếu ở các bản vùng cao nên điều kiện khám, chữa bệnh vẫn còn nhiều hạn chế về chăm sóc sức khỏe và phòng chống dịch bệnh.",
+        "question": "Nguyên nhân nào dẫn đến việc chăm sóc sức khỏe và phòng chống dịch bệnh cả nước vẫn còn tồn động nhiều hạn chế?"
+    },
+    {
+        "id": "0070-0018-0009",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Công cuộc cải tạo thành phố trong các thập niên 1990 và 2000 cũng chứng kiến nhiều khu vực nhà ở của thành phố thay đổi đáng kể, điển hình nhất là khu bất động sản hội đồng Pype Hayes thuộc khu vực Erdington của thành phố, vốn được xây dựng từ những năm giữa hai thế chiến song cuối cùng được xây dựng lại hoàn toàn do các khuyết điểm cấu trúc. S2: Nhiều bất động sản hội đồng thập niên 1960 tại thành phố, hầu hết là các căn hộ và nhà nhỏ nhiều tầng, đã bị phá bỏ trong các dự án xây dựng lại tương tự, bao gồm bất động sản Castle Vale quy mô lớn tại đông bắc của thành phố. S3: Tháng 9 năm 2003, tổ hợp mua sắm Bullring được khánh thành sau một dự án kéo dài ba năm, trong cùng năm này thành phố thất bại trong việc ứng cử làm thủ đô văn hoá châu Âu năm 2008. S4: Birmingham tiếp tục phát triển, đường vành đai nội thị bị phá bỏ do được cho là ngăn cản mở rộng trung tâm thành phố, sau đó một dự án cải tạo đô thị khổng lồ mang tên Big City được thực hiện. S5: Thành phố chịu tác động từ các vụ náo loạn lan tràn khắp toàn quốc vào tháng 8 năm 2011, dẫn đến thiệt hại quy mô lớn do tội phạm gây ra tại một số khu vực nội thị, và có ba người thiệt mạng tại khu vực Winson Green.",
+        "question": "Vì sao khu bất động sản Pype Hayes ngăn cản mở rộng?"
+    },
+    {
+        "id": "0071-0001-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Sao Kim hay Kim tinh (chữ Hán: 金星), còn gọi là sao Thái Bạch (太白), Thái Bạch Kim tinh (太白金星), là hành tinh thứ hai trong hệ Mặt Trời, tự quay quanh nó với chu kỳ 224,7 ngày Trái Đất. S2: Xếp sau Mặt Trăng, nó là thiên thể tự nhiên sáng nhất trong bầu trời tối, với cấp sao biểu kiến bằng −4.6, đủ sáng để tạo nên bóng trên mặt nước. S3: Bởi vì Sao Kim là hành tinh phía trong tính từ Trái Đất, nó không bao giờ xuất hiện trên bầu trời mà quá xa Mặt Trời: góc ly giác đạt cực đại bằng 47,8°. S4: Sao Kim đạt độ sáng lớn nhất ngay sát thời điểm hoàng hôn hoặc bình minh, do vậy mà dân gian còn gọi là sao Hôm, khi hành tinh này mọc lên lúc hoàng hôn, và sao Mai, khi hành tinh này mọc lên lúc bình minh.",
+        "question": "Tại sao Mặt Trời được gọi là sao Hôm?"
+    },
+    {
+        "id": "0071-0002-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Sao Kim được xếp vào nhóm hành tinh đất đá và đôi khi người ta còn coi nó là \"hành tinh chị em\" với Trái Đất do kích cỡ, gia tốc hấp dẫn, tham số quỹ đạo gần giống với Trái Đất. S2: Tuy nhiên, người ta đã chỉ ra rằng nó rất khác Trái Đất trên những mặt khác. S3: Sao Kim bị bao bọc bởi lớp mây dày có tính phản xạ cao chứa axít sunfuric, và khiến chúng ta không thể quan sát bề mặt của nó dưới bước sóng ánh sáng khả kiến. S4: Mật độ không khí trong khí quyển của nó lớn nhất trong số bốn hành tinh đất đá, thành phần chủ yếu là cacbon điôxít. S5: Áp suất khí quyển tại bề mặt hành tinh cao gấp 92 lần so với của Trái Đất. S6: Với nhiệt độ bề mặt trung bình bằng 735 K (462 °C), Sao Kim là hành tinh nóng nhất trong Hệ Mặt Trời. S7: Nó không có chu trình cacbon để đưa cacbon trở lại đá và đất trên bề mặt, do vậy không thể có một tổ chức sống hữu cơ nào có thể hấp thụ nó trong sinh khối. S8: Một số nhà khoa học từng cho rằng Sao Kim đã có những đại dương trong quá khứ, nhưng đã bốc hơi khi nhiệt độ hành tinh tăng lên do hiệu ứng nhà kính mất kiểm soát. S9: Nước có thể đã bị quang ly, và bởi vì không có từ quyển hành tinh, hiđrô tự do có thể thoát vào vũ trụ bởi tác động của gió Mặt Trời. S10: Toàn bộ bề mặt của Sao Kim là một hoang mạc khô cằn với đá và bụi và có lẽ vẫn còn núi lửa hoạt động trên hành tinh này.",
+        "question": "Tại sao Mặt Trời là \"hành tinh chị em\" với Trái Đất?"
+    },
+    {
+        "id": "0071-0004-0005",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Sự thiếu đi chứng cứ về những dòng chảy dung nham cũng như những miệng núi lửa (caldera) vẫn còn là một bí ẩn đối với các nhà khoa học. S2: Hành tinh này có một vài hố va chạm, và do đó bề mặt hành tinh còn tương đối trẻ, xấp xỉ khoảng 300–600 triệu năm tuổi. S3: Ngoài các hố va chạm, núi và thung lũng thường gặp trên các hành tinh đất đá, Sao Kim cũng có những nét đặc trưng riêng. S4: Một trong số đó là những địa hình dạng núi lửa phẳng gọi là \"farra\", nhìn giống như bánh đa với đường kính 20–50 km, và cao 100–1.000 m; hệ thống những vết nứt hướng về tâm hình cánh sao gọi là \"novae\"; những vết nứt gãy đặc trưng hướng về tâm và bao bởi những vết nứt đồng tâm giống như mạng nhện hay gọi là \"arachnoids\"; và \"coronae\", những đường nứt gãy vòng tròn đôi khi bao quanh chỗ lõm. S5: Những đặc trưng riêng này có nguồn gốc liên quan đến núi lửa.",
+        "question": "Tại sao arachnoids còn gọi là thung lũng?"
+    },
+    {
+        "id": "0071-0011-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Nghiên cứu của các nhà khoa học cho thấy hàng tỷ năm trước khí quyển của Sao Kim từng khá giống với khí quyển Trái Đất hơn so với ngày nay, và một số người giả thuyết đã tồn tại nước lỏng trên bề mặt hành tinh, nhưng sau chu kỳ từ 600 triệu đến vài tỷ năm, hiệu ứng nhà kính mất kiểm soát (runaway greenhouse effect) khiến bốc hơi hoàn toàn lượng nước này, và sinh ra lượng khí nhà kính tới mức giới hạn trong bầu khí quyển của nó. S2: Mặc dù những điều kiện vật lý trên hành tinh không còn thích hợp để duy trì những dạng sống nguyên thủy như của Trái Đất nhưng có thể trước đây chúng đã từng tồn tại, và khả năng có những dạng sống bậc thấp tồn tại trong trung tầng và thượng tầng khí quyển vẫn chưa bị bác bỏ.",
+        "question": "Tại sao hành tinh bị bốc hơi hoàn toàn?"
+    },
+    {
+        "id": "0071-0012-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Quán tính nhiệt (thermal inertia) và sự truyền nhiệt bởi gió trong khí quyển gần bề mặt cho thấy nhiệt độ bề mặt Sao Kim không biến đổi lớn giữa phía ngày và đêm, cho dù hành tinh có tốc độ tự quay cực thấp. S2: Tốc độ gió gần bề mặt là thấp, thổi với vận tốc vài kilômét trên giờ, nhưng do mật độ khí quyển gần bề mặt cao, luồng gió tác động một lực lớn lên những chướng ngại vật nó thổi qua, và vận chuyển bụi và đá nhỏ đi khắp bề mặt hành tinh. S3: Chỉ riêng điều này cũng khiến cho con người đi bộ trên bề mặt hành tinh này cũng rất khó khăn, ngay cả khi nhiệt độ, áp suất và sự thiếu hụt ôxy không còn là một vấn đề.",
+        "question": "Tại sao nhiệt độ tác động một lực lớn lên những vật cản trở?"
+    },
+    {
+        "id": "0071-0013-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Bên trên tầng khí quyển CO2 đậm đặc là những lớp mây chứa chủ yếu SO2 và những giọt axít sunfuric. S2: Những đám mây này phản xạ và tán xạ khoảng 90% ánh sáng Mặt Trời đẩy ngược chúng vào không gian vũ trụ, và ngăn cản các nhà khoa học quan sát bề mặt hành tinh này. S3: Các đám mây vĩnh cửu bao phủ toàn bộ Sao Kim có nghĩa rằng mặc dù Sao Kim gần Mặt Trời hơn so với Trái Đất, bề mặt hành tinh không được chiếu sáng nhiều. S4: Những cơn gió mạnh ở những đám mây trên cao với vận tốc 300 km/h có thể thổi đi vòng quanh hành tinh trong thời gian từ bốn đến năm ngày. S5: Những cơn gió trong khí quyển Sao Kim có tốc độ cao gấp 60 lần tốc độ tự quay của hành tinh này, trong khi đó những cơn gió mạnh nhất trên Trái Đất có tốc độ chỉ bằng 10% đến 20% tốc độ tự quay của nó.",
+        "question": "Tại sao Mặt Trời không được chiếu sáng nhiều?"
+    },
+    {
+        "id": "0071-0019-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Mọi hành tinh trong Hệ Mặt Trời quay trên quỹ đạo theo chiều ngược chiều kim đồng hồ khi nhìn từ trên cực bắc của Mặt Trời. S2: Hầu hết các hành tinh có chiều tự quay quanh trục của nó theo chiều ngược chiều kim đồng hồ, nhưng Sao Kim lại quay quanh trục cùng chiều kim đồng hồ (gọi là sự quay nghịch hành) với khoảng thời gian 243 ngày Trái Đất—tốc độ tự quay chậm nhất của mọi hành tinh trong Hệ Mặt Trời. S3: Do vậy một \"ngày\" (thời gian sao-sidereal day) trên Sao Kim dài hơn một \"năm\" của Sao Kim (243 ngày so với 224,7 ngày Trái Đất). S4: Tại đường xích đạo Sao Kim, tốc độ tự quay của nó bằng 6,5 km/h, trong khi tốc độ quay tại xích đạo của Trái Đất bằng 1.670 km/h. S5: Các nhà khoa học cũng nhận thấy tốc độ tự quay của Sao Kim đã chậm đi 6,5 phút trên một \"ngày\" Sao Kim kể từ khi tàu Magellan tới hành tinh tháng 10 năm 1990. S6: Bởi vì sự quay nghịch hành, độ dài một ngày Mặt Trời (solar day) trên Sao Kim ngắn hơn nhiều ngày sao (sidereal day), bằng 116,75 ngày Trái Đất (ngày mặt trời của Sao Kim ngắn hơn ngày mặt trời của Sao Thủy bằng 176 ngày Trái Đất); một năm Sao Kim bằng 1,92 ngày mặt trời Sao Kim. S7: Nếu một người có thể đứng trên Sao Kim và bầu khí quyển khá loãng, anh/chị ta sẽ thấy Mặt Trời mọc ở đằng tây và lặn ở đằng đông.",
+        "question": "Tại sao ngày trên mặt trăng lại dài hơn?"
+    },
+    {
+        "id": "0071-0020-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Sao Kim có thể đã hình thành từ một đám mây phân tử với chu kỳ quay và độ nghiêng trục quay khác, và nó đạt đến trạng thái hiện tại bởi vì sự thay đổi tốc độ sự tự quay một cách hỗn loạn do nhiễu loạn giữa các hành tinh và hiệu ứng thủy triều tác dụng lên khí quyển dày đặc của nó, sự thay đổi trở thành đáng kể sau thời gian hàng tỷ năm lịch sử. S2: Chu kỳ tự quay của Sao Kim thể hiện trạng thái cân bằng giữa hiện tượng khóa thủy triều do ảnh hưởng hấp dẫn của Mặt Trời, có xu hướng làm chậm sự tự quay của hành tinh, và bởi hiện tượng thủy triều trong khí quyển hành tinh do tác động nhiệt của bức xạ năng lượng Mặt Trời làm nóng bầu khí quyền dày của hành tinh trong quá khứ. S3: Một điểm kỳ lạ giữa chu kỳ quỹ đạo và chu kỳ tự quay của Sao Kim đó là khoảng thời gian trung bình 584 ngày giữa hai lần tiếp cận gần nhau với Trái Đất bằng gần như chính xác 5 ngày mặt trời Sao Kim. S4: Tuy nhiên, giả thuyết cộng hưởng quỹ đạo và sự tự quay của Sao Kim với Trái Đất đã bị bác bỏ.",
+        "question": "Tại sao có hiện tượng thủy triều trong đám mây hành tinh?"
+    },
+    {
+        "id": "0071-0021-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Sao Kim không có vệ tinh tự nhiên, mặc dù tiểu hành tinh 2002 VE68 hiện tại đang có mối liên hệ giả quỹ đạo với hành tinh này. S2: Bên cạnh giả vệ tinh này, nó cũng có hai vật thể cùng quay trên quỹ đạo, 2001 CK32 và 2012 XE133. S3: Trong thế kỷ XVII, nhà thiên văn Giovanni Cassini công bố ông đã phát hiện ra một vệ tinh quay quanh Sao Kim, mà ông đặt tên là Neith và đã có nhiều cố gắng quan sát và công bố trong suốt 200 năm sau đó, nhưng đa số những phát hiện kiểu này là do nhầm lẫn vệ tinh giả thuyết với một ngôi sao ở xa khi Sao Kim đến gần nó. S4: Trong một mô hình nghiên cứu của Alex Alemi David Stevenson năm 2006 về Hệ Mặt Trời sơ khai tại Học viện công nghệ California cho thấy Sao Kim có thể đã từng có ít nhất một Mặt Trăng hình thành từ sự va chạm giữa nó và một thiên thể khác hàng tỷ năm trước. S5: Khoảng thời gian 10 triệu năm sau cú va chạm, theo nghiên cứu của họ, một vụ va chạm khác xảy ra làm đảo ngược hướng tự quay của hành tinh và làm cho vệ tinh tự nhiên của Sao Kim dần dần theo thời gian tiến về phía hành tinh và cuối cùng va chạm vào Sao Kim. S6: Nếu cú va chạm sau sinh ra một Mặt Trăng khác, nó cũng sẽ bị rơi và hấp thụ theo như cách của vệ tinh trước. S7: Một phương án giải thích khác, do ảnh hưởng hấp dẫn thủy triều rất mạnh của Mặt Trời dẫn đến sự mất ổn định trong quỹ đạo của vệ tinh quay quanh Sao Kim hoặc Sao Thủy, nên theo thời gian hai hành tinh này hoặc hút và va chạm với vệ tinh hoặc vệ tinh bay thoát khỏi lực hút hấp dẫn của chúng.",
+        "question": "Tại sao những phát hiện về vệ tinh quay quanh sao Thủy là do nhầm lẫn?"
+    },
+    {
+        "id": "0071-0034-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Chương trình thám hiểm Sao Kim của Hoa Kỳ cũng khởi đầu bằng thất bại của tàu Mariner một trong lúc phóng. S2: Tàu Mariner 2 thành công hơn khi nó tồn tại được 109 ngày sau khi phóng lên quỹ đạo và ngày 14 tháng 12 năm 1962 nó trở thành phi vụ thám hiểm hành tinh đầu tiên thành công, khi tiếp cận đến Sao Kim ở khoảng cách 34.833 km. S3: Các thiết bị đo bức xạ vi ba và hồng ngoại cho thấy trong khí các đám mây trên cao của khí quyển Sao Kim rất lạnh thì nhiệt độ bề mặt dưới hành tinh rất nóng ít nhất 425 °C, xác nhận những kết quả quan sát trước đó trên Trái Đất và cuối cùng kết thúc mọi hi vọng của nhiều người về tồn tại một sự sống trên hành tinh này. S4: Tàu Mariner 2 cũng gửi về các số liệu khối lượng hành tinh và đơn vị hành tinh, nhưng nó đã không phát hiện thấy bất kỳ sự tồn tại nào của từ trường hành tinh hay vành đai bức xạ.",
+        "question": "Tại sao mọi hi vọng về sự sống trên Hoa Kỳ lại bị dập tắt?"
+    },
+    {
+        "id": "0074-0002-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Tổ chức này được thành lập dưới sự hậu thuẫn và được hỗ trợ tài chính, thiết bị và nhân sự bởi nhiều bộ phận dân cư tại miền Nam Việt Nam cũng như của chính phủ và quân đội của Việt Nam Dân chủ Cộng hòa. S2: Trước khi Chính phủ Cách mạng lâm thời Cộng hòa Miền Nam Việt Nam thành lập, Mặt trận Dân tộc Giải phóng miền Nam Việt Nam tồn tại như một chính thể và Ủy ban Trung ương hoạt động như là một chính phủ lâm thời, đại diện cho các vùng thuộc quyền kiểm soát, quản lý các vùng do Mặt trận quản lý. S3: Ban đầu, những người hoạt động trong lĩnh vực dân sự và chính trị Việt Minh vẫn được ở lại miền Nam để tham gia Tổng tuyển cử thống nhất đất nước được dự kiến diễn ra trong năm 1956 (Hiệp định Geneve quy định chỉ nhân viên quân sự là tập kết bắt buộc, còn cán bộ chính trị được ở nguyên tại chỗ để chuẩn bị Tổng tuyển cử). S4: Tuy nhiên, phía chính quyền Ngô Đình Diệm tiến hành đàn áp những người Việt Minh và ủng hộ Việt Minh. S5: Để phản kháng, các lực lượng Việt Minh tổ chức Phong trào Đồng khởi. S6: Sau này, do yêu cầu về việc huy động rộng rãi các thành phần xã hội khác nhau và ủng hộ rộng rãi của quốc tế chống Mỹ và Việt Nam cộng hòa, thực hành \"cách mạng dân tộc dân chủ nhân dân\" theo chủ trương của Đảng Lao động, Mặt trận Dân tộc Giải phóng miền Nam Việt Nam được thành lập. S7: Việc thành lập đã tạo vị thế mới cho lực lượng cách mạng ở miền Nam Việt Nam.",
+        "question": "Phong trào Việt Nam Dân chủ Cộng hòa nổ ra vì lý do gì?"
+    },
+    {
+        "id": "0074-0050-0004",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Mặt trận luôn cho rằng miền Nam chưa có độc lập, nên gọi đó là cuộc chiến tranh giải phóng. S2: Việt Nam dân chủ cộng hòa và sau này thì Nhà nước lại hay dùng từ Kháng chiến chống Mỹ, để khẳng định Việt Nam đã độc lập từ 1945, và chống các kẻ thù xâm lược một nước đã có chủ quyền, hay dùng từ cách mạng dân tộc dân chủ, hay cách mạng tư sản dân quyền, để chỉ một giai đoạn trong chính sách của Đảng cộng sản. S3: Giai đoạn cách mạng tiếp theo là cách mạng xã hội chủ nghĩa. S4: Đây là cách dùng từ theo quan điểm hai giai đoạn cách mạng của Lenin rút ra từ thực tiễn đấu tranh giành chính quyền tại Nga.",
+        "question": "Tại sao Mặt trận là gọi cuộc chiến tại miền Bắc là cuộc chiến tranh giải phóng?"
+    },
+    {
+        "id": "0075-0008-0005",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Vào khoảng thời gian đó, Arsaces đã củng cố các vùng đất của mình ở Parthia và Hyrcania bằng cách tận dụng các cuộc xâm lược của Seleukos tiến hành ở vùng lãnh thổ ở phía tây nhằm vào Ptolemaios III Euergetes (khoảng năm 246-222 trước Công nguyên) của Ai Cập. S2: Cuộc chiến này với nhà Ptolemaios, cuộc chiến tranh Syria lần thứ ba (246-241 trước Công nguyên), cũng cho phép Diodotos I nổi loạn và hình thành nên Vương quốc Hy Lạp-Bactria ở Trung Á. S3: Vị vua kế vị tiếp theo đó, Diodotus II, đã thành lập một liên minh với Arsaces nhằm chống lại vương quốc Seleukos, nhưng Arsaces đã tạm thời bị đánh đuổi khỏi Parthia bởi quân đội của Seleucus II Callinicus (khoảng năm 246-225 trước Công nguyên). S4: Sau một thời gian sống lưu vong giữa những bộ tộc du mục Apasiacae, Arsaces đã tiến hành một cuộc phản công và chiếm lại Parthia. S5: Vị vua kế vị của Seleukos II, Antiochus III Đại đế (cai trị: 222-187 trước Công nguyên), đã không thể ngay lập tức phản công bởi vì quân đội của ông ta đang phải tham gia vào việc dập tắt cuộc nổi loạn của Molon ở Media.",
+        "question": "Nguyên nhân thất bại của Antiochus II Đại đế trước cuộc phản công của Arsaces là gì?"
+    },
+    {
+        "id": "0076-0013-0008",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Sự gặp gỡ giữa những nhà thám hiểm châu Âu với người dân ở phần còn lại của thế giới thường dẫn đến sự xuất hiện những bệnh dịch khủng khiếp ở địa phương. S2: Bệnh tật đã giết toàn bộ dân bản địa (Guanche) tại Quần đảo Canary vào thế kỷ thứ 16. S3: Một nửa dân số người Hispaniola đã bị chết vì bệnh đậu mùa vào năm 1518. S4: Bệnh đậu mùa cũng tàn phá México vào những năm 1520, chỉ riêng người Tenochtitlán đã có hơn 150.000 người chết, gồm cả quốc vương, và Peru vào những năm 1530, nhờ đó hỗ trợ cho những người châu Âu đi chinh phục. S5: Bệnh sởi đã giết hơn hai triệu dân bản xứ México vào những năm 1600. S6: Vào năm 1618–1619, bệnh đậu mùa đã quét sạch 90% người bản xứ Mỹ tại Vịnh Massachusetts. S7: Dịch đậu mùa vào năm 1780–1782 và 1837–1838 đã dẫn đến sự sụp đổ và sụt giảm dân số khủng khiếp người da đỏ đồng bằng. S8: Một số người tin rằng tỷ lệ đến 95% người da đỏ bản xứ tại Tân Thế giới bị chết là do bệnh tật ở Cựu Thế giới truyền sang. S9: Qua nhiều thế kỷ, người châu Âu đã đạt được sự miễn dịch cao đối với loại bệnh này, trong khi người bản xứ không có khả năng như vậy.",
+        "question": "Người ta tin rằng tỷ lệ đến 90% người da đỏ bản xứ chết là do đâu?"
+    },
+    {
+        "id": "0083-0001-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Bạc Liêu là một tỉnh thuộc duyên hải vùng bằng sông Cửu Long, nằm trên bán đảo Cà Mau, miền đất cực Nam của Việt Nam. S2: Tỉnh Bạc Liêu được thành lập ngày 20 tháng 12 năm 1899 và chính thức hoạt động từ ngày 1 tháng 1 năm 1900. S3: Ngày 22 tháng 10 năm 1956, tỉnh Bạc Liêu bị giải thể nhập vào tỉnh Ba Xuyên. S4: Ngày 8 tháng 9 năm 1964, tỉnh Bạc Liêu được tái lập trở lại. S5: Tháng 2 năm 1976, tỉnh Bạc Liêu lại bị giải thể, nhập vào tỉnh Minh Hải. S6: Ngày 06 tháng 11 năm 1996, tỉnh Bạc Liêu được tái lập thêm lần nữa, chính thức đi vào hoạt động từ ngày 1 tháng 1 năm 1997 cho đến ngày nay. S7: Tỉnh Bạc Liêu từ khi thành hình đã lấy tên của con rạch Bạc Liêu (có giả thuyết cho rằng do Poanh Lieu mà ra, tức là nơi có Đạo quân Lào trú đóng thời xưa).",
+        "question": "Vì sao bán đảo được đặt tên là Bạc Liêu?"
+    },
+    {
+        "id": "0086-0004-0005",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Trong bối cảnh tranh chấp căng thẳng về phân chia chủ quyền vùng biển, đã có quan điểm của một số học giả – sử gia đề xuất đổi tên biển thành \"biển Đông Nam Á\" (\"Southeast Asia Sea\") hay biển Đông Nam châu Á (South East Asia Sea) - là một tên gọi trung lập. S2: Tên gọi này bắt nguồn từ việc khu vực kinh tế Đông Nam Á đang là thị trường năng động đang đà phát triển; các nước khu vực Đông Nam Á bao bọc hầu như toàn bộ chu vi của \"Biển Đông\" với tổng chiều dài bờ biển vào khoảng 130.000 km trong khi đường bờ biển của các tỉnh duyên hải phía nam Trung Quốc chỉ vào khoảng 2.800 km.",
+        "question": "Vì sao cái tên biển châu Á xuất hiện?"
+    },
+    {
+        "id": "0101-0021-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Đến thời Minh Vũ Tông, thế lực hoạn quan lại trỗi dậy, được quy là do Vũ Tông ham chơi mà lười chính sự. S2: Tuy nhiên, bản thân họa này chưa uy hiếp đến hoàng quyền, tuy có Bát hổ như Lưu Cẩn làm càn, song cuối cùng không như tình hình hoạn quan chuyên quyền cuối thời Đường, đám Lưu Cẩn cuối cùng vẫn bị Vũ Tông xử cực hình. S3: Vũ Tông ham chơi, cuối cùng khiến dòng Hiếu Tông tuyệt tự, khiến thống hệ Đại Minh lần thứ hai có việc dòng thứ nhập thành dòng chính. S4: Minh Vũ Tông đắm chìm trong vui thú khiến cho trong thời Chính Đức nhiều lần phát sinh chiến sự, các sự kiện trọng đại như Đại Diên Hãn của Thát Đát đem quân xâm phạm, An Hóa vương Chu Trí Phiên tại Ninh Hạ mưu phản, khởi nghĩa Lưu Lục-Lưu Thất tại Sơn Đông, Ninh vương Chu Thần Hào tại Giang Tây mưu phản. S5: Tuy nhiên, quân đội Đại Minh thời đó còn mạnh và có nhiều quan lại tài ba, tiêu biểu như Vương Dương Minh, nên quân Mông Cổ và các nhóm nổi dậy đều bị đánh tan. S6: Năm 1520, Minh Vũ Tông lấy cớ xuất chinh Giang Tây để xuống phương nam du ngoạn, trên đường về kinh thì bị rơi xuống nước khi đang đi thuyền nên nhiễm bệnh, sang năm 1521 thì từ trần.",
+        "question": "Vì sao Minh Vũ Tông đi xuất chinh Ninh Hạ về lại bị bệnh?"
+    },
+    {
+        "id": "0101-0032-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Trong thời gian Minh Hi Tông tại vị, chính trị càng hủ bại đen tối. S2: Minh Hi Tông do mất mẹ từ nhỏ nên có cảm tình đặc biệt với nhũ mẫu Khách thị. S3: Khách thị và hoạn quan Ngụy Trung Hiền hợp tác với nhau làm càn. S4: Thời kỳ ban đầu, Minh Hi Tông sử dụng lượng lớn người của Đông Lâm đảng, kết quả khiến Đông Lâm đảng và các đảng khác đấu tranh không ngừng, Minh Hi Tông do đó mất kiên nhẫn với triều chính, Ngụy Trung Hiền nhờ cơ hội này mà can dự chính trị, tập kết thế lực các đảng Tề-Sở-Chiết, hiệu là Yêm đảng. S5: Năm 1624, Yêm đảng khống chế nội các, Ngụy Trung Hiền càng thêm ngông cuồng, móng vuốt của ông ta trải khắp trung ương và địa phương. S6: Khi quyền thế tối thịnh, dưỡng tử của Ngụy Trung Hiền có thể thay thế hoàng đế tế Thái Miếu. S7: Toàn quốc đều có miếu thờ sống Ngụy Trung Hiền, còn có học giả Quốc tử giám thuộc Yêm đảng đề xuất Ngụy Trung Hiền sánh ngang Khổng Tử, cha của Ngụy Trung Hiền sánh ngang Khải Thánh công. S8: Ngụy Trung Hiền ra sức đả kích Đông Lâm đảng, mượn tam án \"Đĩnh kích, Hồng hoàn, Di cung\" làm cớ, sai đồng đảng ngụy tạo \"Đông Lâm đảng điểm tướng lục\" thượng báo triều đình. S9: Năm 1625, Minh Hi Tông hạ chiếu thiêu hủy thư viện toàn quốc, lượng lớn người thuộc Đông Lâm đảng bị vào tù, thậm chí bị xử tử. S10: Do yêm đảng có trình độ thấp kém, chính trị không được chỉnh trị, trong nước thường xuyên xảy ra mất mùa đói kém, dân biến không ngừng, ngoại hoạn vẫn tiếp tục, triều Minh bước vào tình cảnh hiểm nghèo. S11: Năm 1626, kho thuốc nổ của vương cung xưởng thuộc Công bộ tại góc tây nam Bắc Kinh phát nổ, tức Vương cung xưởng đại bạo tạc, khiến cho hơn hai vạn người tử thương. S12: Năm 1627, Minh Hi Tông không cẩn thận rơi xuống nước mà mắc bệnh trọng, không lâu sau vì thuốc của Hoắc Duy Hoa mà từ trần, em là Tín vương Chu Do Kiểm kế vị, tức Minh Tư Tông, niên hiệu Sùng Trinh.",
+        "question": "Nguyên nhân mà nhũ mẫu Khách thị lại có được cảm tình đặc biệt từ Ngụy Trung Hiền là gì?"
+    },
+    {
+        "id": "0101-0050-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Trước năm Hồng Vũ thứ 13 (1380), triều Minh còn kế tục chế độ giám sát của triều Nguyên, thiết lập \"Ngự sử đài\", có tả hữu ngự sử đại phu. S2: Sau đó, Chu Nguyên Chương phế bỏ Ngự sử đài. S3: Hai năm sau, Chu Nguyên Chương thiết lập cơ cấu giám sát mới là \"Đô sát viện\", bên dưới Đô sát viện thiết lập một số người làm \"Đô sát ngự sử\", phân tuần các tỉnh toàn quốc, gọi là Thập nhị đạo giám sát ngự sử. S4: Mỗi đạo có ba đến năm người là giám sát ngự sử, phạm vi nói chung là một tỉnh. S5: Tuy nhiên giám sát ngự sử đều trú tại kinh sự, có việc thì mang theo ấn xuất tuần, xong việc thì về kinh trả ấn. S6: Đến thời Minh mạt, giám sát ngự sử phân thành 13 đạo, tổng cộng có 110 người. S7: Đô sát viện và lục khoa đều có chức năng gián quan và chức trách báo cáo sự tình, cho nên gọi chung là \"khoa đạo ngôn quan\".",
+        "question": "Vì sao giám sát ngự sử được gọi chung là khoa đạo ngôn quan?"
+    },
+    {
+        "id": "0101-0055-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Những năm đầu, triều đình Minh thực thi thể chế triều cống, mậu dịch triều cống cho nhiều hơn nhận, nhiều người Nhật Bản giả làm sứ giả triều cống nhằm nhận được lợi ích. S2: Trên thực tế, Nhật Bản đang trong trạng thái cát cứ, không có chính quyền trung ương thống nhất, rất nhiều người Nhật Bản giả làm sứ giả triều cống sang Trung Quốc không thuộc quyền quản lý của chính phủ Nhật Bản, sau khi triều cống họ lưu lại cướp đoạt tại khu vực duyên hải của Trung Quốc, đây là Uy khấu thời Minh sơ. S3: Nhằm phòng chống Uy khấu, Minh Thái Tổ ban bố chính sách hải cấm. S4: Từ đó trở đi, nếu muốn sang Trung Quốc giao thương thì cần phải theo phương thức triều cống kiêm mậu dịch, ngoài ra còn có tác dụng thu phục kết giao các quốc gia xung quanh. S5: Chính sách quản chế mâu dịch nghiêm khắc của triều Minh khiến cho mậu dịch thông thường được tiến hành bí mật, chuyển thành mậu dịch buôn lậu. S6: Khu vực tập trung cảng mậu dịch khu vực chuyển từ Quảng Đông, Phúc Kiến sang các thuộc địa của phương Tây tại Đông Nam Á. S7: Do chính phủ Trung Quốc mất đi vai trò duy trì trật tự trên biển, các tập đoàn hải tặc hoành hành. S8: Do mậu dịch hàng hải vẫn phải tiến hành theo phương thức ngầm, lượng lớn đồ bạc từ châu Mỹ được đưa vào Trung Quốc, bạc bắt đầu đóng vai trò là tiền tệ phổ biến.",
+        "question": "Vì sao trong những năm đầu lại có tình trạng nhiều người giả làm sứ giả Nhật Bản sang các thuộc địa phương Tây?"
+    },
+    {
+        "id": "0102-0020-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Thời tiết trên Sao Hải Vương được đặc trưng bởi hệ thống những cơn bão cực mạnh, với tốc độ gió có khi lên tới gần 600 m/s— gần đạt tới tốc độ siêu thanh đối với dòng khí. S2: Khi theo dõi chuyển động của những đám mây vĩnh cửu, tốc độ gió thay đổi từ 20 m/s theo hướng đông sang 325 m/s theo hướng tây. S3: Ở những đám mây trên cao, tốc độ gió biến đổi từ 400 m/s dọc xích đạo và còn 250 m/s tại hai cực. S4: Hầu hết gió trên Sao Hải Vương thổi theo hướng ngược với chiều quay của hành tinh. S5: Và miền gió thổi theo hướng cùng chiều với chiều tự quay hành tinh ở những vĩ độ cao, ngược lại gió thổi theo hướng nghịch chiều quay tại vĩ độ thấp và xích đạo. S6: Sự khác nhau trong hướng gió thổi được cho là do hiệu ứng bề mặt và không phải do cơ chế hoạt động khí quyển ở phía dưới sâu. S7: Tại vĩ độ 70° Nam, tồn tại một luồng gió thổi với tốc độ 300 m/s.",
+        "question": "Yếu tố nào là nguyên nhân gây ra sự khắc nghiệt của nhiệt độ trên Sao Hải Vương?"
+    },
+    {
+        "id": "0104-0027-0006",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Sau Cách mạng Tân Hợi lật đổ triều đại Thanh, Trung Quốc rơi vào tình trạng cát cứ địa phương và hỗn chiến quân phiệt. S2: Năm 1913, nhằm đổi lấy viện trợ và thừa nhận của Nga cho Chính phủ Bắc Dương, Viên Thế Khải ký kết \"Hiệp ước Trung-Nga-Mông\". S3: Từ đó, thế lực người Nga xâm nhập Ngoại Mông Cổ. S4: Cùng năm, Chính phủ Bắc Dương nhằm giải quyết vấn đề quốc khố trống rỗng nên đã vay từ tổ chức ngân hàng của năm quốc gia Anh, Pháp, Đức, Nga, Nhật tổng cộng 25 triệu bảng, đồng thời đồng ý lấy thuế muối, thuế hải quan để thế chấp, giao công việc quản lý muối cho người ngoài quản lý, bị nhìn nhận là làm mất chủ quyền, quốc gia chịu nhục. S5: Ngày 29 tháng 5 năm 1914, Nhật Bản gây áp lực khiến Viên Thế Khải ký kết \"Biện pháp thi hành giảm thuế vận chuyển hàng hóa Trung-Nhật giữa Nam Mãn Châu và Triều Tiên\", thương nghiệp khu vực Đông Bắc do đó bị người Nhật lũng đoạn. S6: Sau Cách mạng Thứ hai, Viên Thế Khải sợ Nhật Bản viện trợ cho Tôn Trung Sơn, do đó đặc phái hai nhân vật là Tôn Bảo Kỳ, Lý Thịnh Đạc sang Nhật Bản điều đình, Nhật Bản nhân cơ hội này đề xuất quyền xây dựng năm tuyến đường sắt tại Đông Bắc làm yêu sách. S7: Tháng 7 năm 1914, Chiến tranh thế giới thứ nhất bùng phát, tháng 9 cùng năm Nhật Bản tuyên chiến với Đức. S8: Lúc đầu, Viên Thế Khải tuyên bố Trung Quốc trung lập, đồng thời cấm chỉ Đức và Nhật giao chiến trên lãnh thổ Trung Quốc, song do bị Nhật Bản uy hiếp nên sau đó phải thừa nhận miền đông tỉnh Sơn Đông là khu vực giao chiến. S9: Sau khi quân đội Nhật Bản đổ bộ tại Sơn Đông, họ không tập trung binh lực tiến công quân Đức mà hướng về phía tây chiếm lĩnh toàn tuyến đường sắt Sơn Đông từ Thanh Đảo đến Tế Nam. S10: Đương thời, Trung Quốc bị cô lập và không có viện trợ, Anh và Nga đều ngầm chấp thuận Nhật Bản xâm nhập Trung Quốc, Hoa Kỳ dù đồng tình với Trung Quốc song không muốn đối lập với Nhật Bản. S11: Ngày 7 tháng 1 năm 1915, Chính phủ Bắc Dương yêu cầu quân Nhật triệt thoái về nước, hoặc tạm thời lưu trú tại Thanh Đảo. S12: Nhật Bản thấy các quốc gia Âu Mỹ không rảnh để chú ý đến Viễn Đông, lại thấy được dã tâm xưng đế của Viên Thế Khải, ngày 8 tháng 1 công sứ Nhật Bản tại Trung Quốc đề xuất Yêu cầu 21 điều với Viên Thế Khải, quân Nhật chiếm lĩnh Thanh Đảo cho đến năm 1922. S13: Ngày 14 tháng 3 năm 1917, Trung Quốc và Đức đoạn tuyệt quan hệ, ngày 14 tháng 8 cùng năm Chính phủ Bắc Kinh ban bố \"Bố cáo Đại tổng thống\" của Phùng Quốc Chương, chính thức tuyên chiến với Đức, Áo. S14: Ngày 15 tháng 9 năm 1919, Trung Quốc tuyên bố kết thúc chiến tranh với Đức, song Trung Quốc với tư cách nước chiến thắng lại không bảo vệ lợi ích quốc gia tại Hội nghị hòa bình Paris, Trung Quốc yêu cầu thu hồi chủ quyền bán đảo Sơn Đông bị Đức cưỡng chiếm, song Anh, Pháp, Ý lại chuyển lợi ích của Đức cho Nhật Bản, dẫn tới Phong trào Ngũ Tứ. S15: Đại biểu Trung Quốc chỉ có thể cự tuyệt ký kết hòa ước để kháng nghị.",
+        "question": "Nguyên nhân mà Tôn Bảo Kỳ và Lý Thịnh Đạc được Viên Thế Khải cử đi Đức là gì?"
+    },
+    {
+        "id": "0106-0040-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Đảo Ireland có một thị trường điện đơn nhất. S2: Trong phần lớn thời gian, mạng lưới điện của Cộng hoà Ireland và Bắc Ireland hoàn toàn tách biệt. S3: Tuy nhiên, trong thời gian qua chúng được liên kết bằng ba tuyến và cũng được liên kết qua đảo Anh đến châu Âu lục địa. S4: Tình hình tại Bắc Ireland phức tạp do các công ty tư nhân không cung ứng đủ điện năng cho Điện lực Bắc Ireland (NIE). S5: Tại Cộng hoà Ireland, ESB thất bại trong việc hiện đại hoá các trạm điện và năng suất của các nhà máy điện ở mức tệ hại so với Tây Âu. S6: EirGrid xây dựng một tuyến truyền tải dòng một chiều cao áp giữa đảo Ireland và đảo Anh với công suất 500 MW.",
+        "question": "Tại sao tình hình tại châu Âu lại phức tạp?"
+    },
+    {
+        "id": "0136-0003-0007",
+        "is_answerable": false,
+        "answer": "",
+        "GES": "NULL",
+        "OES": [],
+        "context": "S1: Con người cũng là một động vật hoàn toàn di chuyển bằng hai chân sau, vì vậy, hai chi trước (được gọi là tay) có thể tự do linh động và dùng vào những việc như cầm nắm một vật, được hỗ trợ bằng ngón tay cái. S2: Tuy nhiên, cấu trúc bộ xương con người vẫn chưa hoàn toàn sẵn sàng cho việc giải phóng bằng hai tay, điều này khiến xương sống của con người cong lại thành dạng hình chữ S và tạo nên những khó khăn lúc về già. S3: Mặc dù con người có vẻ như không có nhiều lông so với những loài linh trưởng khác nhưng con người lại có rất nhiều lông mọc ở phía trên đầu (còn gọi là tóc), dưới nách và xung quanh cơ quan sinh dục hơn cả loài tinh tinh. S4: Điều khác biệt chính đó là lông của con người ngắn hơn và có ít màu sắc hơn, vì vậy khó thấy hơn.",
+        "question": "Nguyên nhân nào đã làm cho con người có lông cong lại thành chữ S?"
+    }
+]
